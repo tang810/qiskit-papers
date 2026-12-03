@@ -1,0 +1,55 @@
+\section{Uncertainty-induced strategy crossovers}
+\subsection{Criterion and its physical interpretation}
+For fixed controls define $r_i(\delta)=1-F_{0,i}(\delta)$. If $r_i$ is four times differentiable and $|r_i^{(4)}|\le M_i$ on the uncertainty interval, symmetry gives
+\begin{equation}
+ R_i(\sigma)=r_i(0)+\frac{\sigma^2}{6}r_i''(0)+\rho_i,
+ \qquad |\rho_i|\le\frac{M_i\sigma^4}{120}.
+ \label{eq:riskexpansion}
+\end{equation}
+Let $\Delta_0=r_R(0)-r_N(0)$ be the nominal cost of the ensemble waveform and $\Delta_2=r_N''(0)-r_R''(0)$ its sensitivity reduction. If both are positive, the leading nominal-to-robust crossing is
+\begin{equation}
+ \sigma_c^2=6\Delta_0/\Delta_2.
+ \label{eq:critical}
+\end{equation}
+At smaller uncertainty the nominal penalty dominates; at larger uncertainty reduced curvature can compensate it. Opposite or vanishing signs require direct evaluation rather than an assumed positive crossing. If both signs reverse, the possible crossing has the opposite direction. This argument compares selected waveforms, not globally optimized control classes.
+
+The fourth-order term matters. We estimate local fourth derivatives at two finite-difference scales and compare quadratic risks directly with Gaussian quadrature over the tested interval. An empirical validity rule requires, for both controls, a risk error no larger than $\max(10^{-7},0.1R_i)$. This defines a numerical validity range, not a rigorous global enclosure of $M_i$. Moreover, small risk errors do not by themselves bound a root displacement when the risk-difference slope is small.
+
+\subsection{Gaussian policy regions across time, bandwidth and distance}
+We construct locally optimized policy pairs at $L/w=0.5,1,2$, $\mathcal T=8,12,16$ and $\beta=0.5,1,2,4$. Each pair is reoptimized for its physical task, then frozen while scanning the depth halfwidth. Thus physical-task adaptation is included, but the waveforms are not retuned at every $\sigma$ in this figure. Of 36 tasks, 32 yield feasible policy pairs; four searches at $L/w=2,\mathcal T=8$ do not. Those cells mean that the search did not supply a pair, not that the physical task is impossible.
+
+Fifteen evaluated pairs have a crossing for $0<\sigma\le0.12$. At $\mathcal T=12,\beta=2$, independent refinement gives critical halfwidths approximately 0.900\%, 1.163\% and 1.813\% for $L/w=0.5,1,2$, respectively. The dependence is not a universal scaling law: for example, some other bandwidths have no crossing in the tested interval, and a different duration can alter that ordering.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{main3_gaussian_regions.png}\caption{Gaussian fixed-policy selection regions. Rows and columns are sampled uncertainty and bandwidth values, not a continuously resolved phase diagram. Crosses mark directly computed crossings. Gray denotes a numerical tie using $\max(5\times10^{-7},0.005\min_i R_i)$; white denotes an unresolved policy search. Hatching marks cells where both mean errors exceed 0.01.}\label{fig:regions}\end{figure}
+
+The criterion accurately predicts the small-error crossings for several geometries. At the reference $L/w=1,\mathcal T=12,\beta=2$, it gives about 1.1633\%, while refined propagation gives about 1.1631\%. Six boundaries, including a failure case, are independently checked with finer dynamics and higher quadrature order. The largest relative movement is approximately 0.17\%.
+
+The approximation is not reliable everywhere. At $L/w=2,\mathcal T=16,\beta=4$, it predicts a halfwidth near 17.5\%, outside its empirical validity range, whereas the directly refined crossing is near 7.91\%. Figure~\ref{fig:criterion} and the full crossing table retain this failure. Large errors and Gaussian anharmonicity require the complete risk calculation; a formal positive ratio in Eq.~\eqref{eq:critical} is not sufficient.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{main4_criterion.png}\caption{Left: a verified small-error risk crossing. Right: direct versus second-order thresholds across the library; the line is equality. Departures at larger error expose the finite domain of the approximation rather than being discarded.}\label{fig:criterion}\end{figure}
+
+\subsection{Fixed-policy choice versus uncertainty-specific retuning}
+The policy map addresses selection from a precomputed library. If the waveform is instead reoptimized for each $\sigma$, the optimization question changes. Since the nominal waveform is a feasible candidate in the same family, an exact risk minimum cannot exceed its risk. Retaining that feasible incumbent enforces the analogous inequality for the sampled training objective even under a finite search budget; independent validation is still required.
+
+We retune at $\sigma=0.005,0.02,0.08$, starting from the nominal control with a cap of 300 dynamics sweeps. Nine-node validation gives retuned risks approximately $7.04\times10^{-6}$, $2.00\times10^{-5}$ and $5.48\times10^{-5}$. The corresponding frozen nominal risks are $1.32\times10^{-5}$, $2.11\times10^{-4}$ and $3.52\times10^{-3}$. Thus a crossing between the original frozen nominal and ensemble controls is not a universal boundary between what nominal and robust optimization can achieve. Retuning incurs a new, uncertainty-dependent computation, documented separately in the SM.
+
+\subsection{Quantitative selection procedure}
+For the stated library, first exclude commands that fail physical feasibility or points with no available policy pair. For a known depth-error distribution, use Eq.~\eqref{eq:critical} only when its sign conditions and validated small-error range apply. Otherwise compare directly integrated risks. Check the absolute performance target as well as the winner: a lower-risk choice can still be unacceptable. If the uncertainty model differs, or online retuning is allowed, reevaluate the policies rather than transferring the sampled boundary unchanged.
+
+\section{Feasibility and performance bounds}
+For a prescribed smooth target $q_d$, the known delay-free one-pole actuator is inverted by $q_{\rm cmd}=q_d+\dot q_d/b$. Writing $\lambda=1/b$, its position, speed and acceleration constraints are
+\begin{equation}
+ \ell_j\le q_d^{(j)}+\lambda q_d^{(j+1)}\le u_j,\qquad j=0,1,2.
+ \label{eq:inversefeasibility}
+\end{equation}
+Their intersection gives an exact conditional feasibility interval for that specified construction. It is not the boundary of all transport strategies. For the degree-eleven auxiliary STA path, the computed threshold is about $\beta=1.765$ at $\mathcal T=8$ and $0.1719$ at $\mathcal T=12$.
+
+Fixed command speed and acceleration with stationary endpoints imply
+\begin{equation}
+ T\ge\begin{cases}2\sqrt{L/A_{\max}},&L\le V_{\max}^2/A_{\max},\\
+ L/V_{\max}+V_{\max}/A_{\max},&L>V_{\max}^2/A_{\max}.
+ \end{cases}
+\end{equation}
+At $L=L_{\rm ref}$ this gives $\mathcal T\ge4.6$. It constrains the specified command task, not arbitrary quantum operations. A separate bounded-force probability argument in the SM gives a Gaussian fidelity-only necessary bound without inferring exact mean-state endpoints from fidelity. It is weaker here because it ignores most command/actuator restrictions and permits a much larger set of dynamics.
+
+Feasible optimized controls give achieved upper limits, independently checked at fixed coefficients. For errors $10^{-2},10^{-3},10^{-4}$, the achieved duration values across the tested bandwidths are respectively about $7$--$7.5$, $9$ and $9$--$10$, leaving a substantial gap from 4.6. We therefore present implementable envelopes rather than a tight minimum-time theorem. A failed local search supplies no lower bound. The full pointwise convergence table, feasible-incumbent multi-start protocol and numerical tolerance qualifications are provided in the SM.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{main5_feasibility.png}\caption{Achieved fidelity-time samples, necessary/achieved duration brackets and inverse feasibility for a specified STA path. Lines between sampled controls are visual guides, not certified continuous optimal frontiers.}\label{fig:bounds}\end{figure}

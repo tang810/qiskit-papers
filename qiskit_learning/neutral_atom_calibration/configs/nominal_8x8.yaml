@@ -1,0 +1,21 @@
+array:
+  rows: 8
+  cols: 8
+  image_size_px: 256
+  spacing_px: 24.0
+  psf_sigma_px: 2.0
+  nominal_center_px: [128.0, 128.0]
+camera:
+  background_counts: 12.0
+  read_noise_std: 2.0
+  atom_amplitude: 180.0
+  saturation_counts: 500.0
+thresholds:
+  x_y_warning_px: 0.8
+  x_y_critical_px: 1.5
+  rotation_warning_deg: 0.25
+  rotation_critical_deg: 0.5
+  spacing_relative_warning: 0.01
+  min_occupancy: 0.85
+  min_snr: 5.0
+  max_saturated_fraction: 0.005

@@ -1,0 +1,9 @@
+{
+  "frames": 50,
+  "seed": 7,
+  "accepted": 49,
+  "rejected": 1,
+  "final_recommendation": "human_review_recommended",
+  "synthetic_only": true,
+  "hardware_control": "disabled"
+}

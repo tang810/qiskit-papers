@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "failures": [],
+  "gaussian_test_rows": 512,
+  "max_worst_sample_refinement_error": 2.2745151971870214e-06,
+  "scope": "Pilot integrity checks only; not scientific novelty/whole checklist acceptance"
+}

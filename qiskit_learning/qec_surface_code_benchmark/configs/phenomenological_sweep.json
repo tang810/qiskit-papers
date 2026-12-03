@@ -1,0 +1,8 @@
+{
+  "distances": [3, 5, 7],
+  "physical_error_rates": [0.0005, 0.001, 0.002, 0.004, 0.008, 0.012],
+  "rounds_factor": 1,
+  "shots": 20000,
+  "seed": 20261010,
+  "noise_model": "circuit_level_depolarizing"
+}

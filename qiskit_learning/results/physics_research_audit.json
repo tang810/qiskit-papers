@@ -1,0 +1,185 @@
+{
+  "benchmark": "Physics-aware AI research review for cold-atom Hall studies",
+  "case_count": 8,
+  "passed_cases": 8,
+  "all_cases_passed": true,
+  "warning": "Rule-based benchmark assists scientific review; expert review remains required.",
+  "verdicts": [
+    {
+      "case_id": "C01",
+      "title": "未验证的磁通奇对称",
+      "claim": "模型在未测负磁通下仍正确外推 Hall 响应。",
+      "expected_rule_ids": [
+        "PHYS-001"
+      ],
+      "actual_rule_ids": [
+        "PHYS-001"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "PHYS-001",
+          "severity": "high",
+          "problem": "磁通反转奇对称未被验证。",
+          "evidence": "主张 D_H(phi)=-D_H(-phi)，但没有正负磁通对照或硬约束。",
+          "required_fix": "加入 flux-reflected 数据增广或独立 ±phi 测试。",
+          "acceptance_test": "负磁通预测与正磁通预测之和在容差内为零。"
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "title": "近零电流的病态比值",
+      "claim": "所有点均可直接计算 D_H=P_y/J_x。",
+      "expected_rule_ids": [
+        "NUM-002"
+      ],
+      "actual_rule_ids": [
+        "NUM-002"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "NUM-002",
+          "severity": "critical",
+          "problem": "Hall 比值在近零纵向电流处病态。",
+          "evidence": "min |J_x|=0.0002 小于稳定阈值。",
+          "required_fix": "剔除/重测低电流点并记录剔除规则；不得直接报告 P_y/J_x。",
+          "acceptance_test": "所有纳入拟合的点满足 |J_x| >= 预注册阈值。"
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "title": "处理后纵轴误用",
+      "claim": "Fig. 3 的处理后曲线证明裸 D_H 的普适公式。",
+      "expected_rule_ids": [
+        "DATA-003"
+      ],
+      "actual_rule_ids": [
+        "DATA-003"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "DATA-003",
+          "severity": "critical",
+          "problem": "处理后 observable 被当作裸 Hall imbalance 使用。",
+          "evidence": "observable_transform='tilde_ty_over_ty_times_Delta_H'。",
+          "required_fix": "保留处理因子；改用匹配该 observable 的参考，或仅做探索性拟合。",
+          "acceptance_test": "图表、JSON 与结论均标注 transform，且不与裸 D_H 阈值混用。"
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "title": "有限尺寸夸大",
+      "claim": "三 rung ED 证明热力学极限普适性。",
+      "expected_rule_ids": [
+        "PHYS-004"
+      ],
+      "actual_rule_ids": [
+        "PHYS-004"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "PHYS-004",
+          "severity": "critical",
+          "problem": "有限小体系被外推为热力学普适结论。",
+          "evidence": "系统只有 3 rungs。",
+          "required_fix": "改为有限尺寸压力测试，或加入尺寸收敛/DMRG/TDVP 对照。",
+          "acceptance_test": "结论明确限制于有限体系，或提供多尺寸收敛证据。"
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "title": "挑选随机种子",
+      "claim": "主动学习稳定优于随机。",
+      "expected_rule_ids": [
+        "STAT-005"
+      ],
+      "actual_rule_ids": [
+        "STAT-005"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "STAT-005",
+          "severity": "high",
+          "problem": "报告的随机种子少于已评估种子，存在 cherry-picking 风险。",
+          "evidence": "evaluated=20，reported=1。",
+          "required_fix": "报告所有 seed、均值、样本标准差和失败率。",
+          "acceptance_test": "结果文件含完整 seed 级 CSV，汇总与原始行数一致。"
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "title": "盲测泄漏",
+      "claim": "模型在未见数据上泛化良好。",
+      "expected_rule_ids": [
+        "STAT-006"
+      ],
+      "actual_rule_ids": [
+        "STAT-006"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "STAT-006",
+          "severity": "critical",
+          "problem": "盲测完整性无法成立。",
+          "evidence": "输入哈希变化，或 holdout 在模型选择之后才冻结。",
+          "required_fix": "在调参前冻结测试窗口与文件 SHA-256；内容变化后重新冻结。",
+          "acceptance_test": "评估脚本验证 manifest SHA-256 与不重叠 train/test 分区。"
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "title": "高漂移下的过度主张",
+      "claim": "平台导向主动学习总是最优。",
+      "expected_rule_ids": [
+        "ROB-007"
+      ],
+      "actual_rule_ids": [
+        "ROB-007"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "ROB-007",
+          "severity": "high",
+          "problem": "高漂移条件下将单一平台策略表述为无条件最优。",
+          "evidence": "drift_amplitude=0.06，但未比较 variance/hybrid。",
+          "required_fix": "并列运行主动、最大方差、hybrid 和随机策略。",
+          "acceptance_test": "报告所有策略的达标率、时间到精度与置信区间。"
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "title": "单位未声明",
+      "claim": "扫描结果可直接比较。",
+      "expected_rule_ids": [
+        "NUM-008"
+      ],
+      "actual_rule_ids": [
+        "NUM-008"
+      ],
+      "passed": true,
+      "findings": [
+        {
+          "rule_id": "NUM-008",
+          "severity": "medium",
+          "problem": "控制量或观测量的单位/无量纲化未声明。",
+          "evidence": "无法判断 U、t、tau 和 observable 是否处于相同约定。",
+          "required_fix": "声明 t_x=1 的无量纲化、tau 单位和所有缩放因子。",
+          "acceptance_test": "输入 schema 与图轴明确写出单位或无量纲约定。"
+        }
+      ]
+    }
+  ]
+}

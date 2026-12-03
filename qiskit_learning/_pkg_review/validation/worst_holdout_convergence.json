@@ -1,0 +1,58 @@
+[
+  {
+    "strategy": "minimum_jerk",
+    "index": 17,
+    "original_fidelity": 0.8804477233138074,
+    "refined_fidelity": 0.8804477013747354,
+    "difference": 2.1939072003540616e-08,
+    "norm": [
+      1.0000000000007119
+    ],
+    "max_edge_population": 3.52728965302933e-26,
+    "absorbed_probability": [
+      -7.118750033896504e-13
+    ]
+  },
+  {
+    "strategy": "sta",
+    "index": 95,
+    "original_fidelity": 0.8841897689936393,
+    "refined_fidelity": 0.8841877499496332,
+    "difference": 2.0190440060963155e-06,
+    "norm": [
+      1.000000000000776
+    ],
+    "max_edge_population": 4.189394361274491e-25,
+    "absorbed_probability": [
+      -7.760458942129844e-13
+    ]
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "index": 95,
+    "original_fidelity": 0.8728468731399797,
+    "refined_fidelity": 0.8728445986247825,
+    "difference": 2.2745151971870214e-06,
+    "norm": [
+      1.000000000000785
+    ],
+    "max_edge_population": 4.1280942828258606e-25,
+    "absorbed_probability": [
+      -7.849276784099857e-13
+    ]
+  },
+  {
+    "strategy": "robust_gaussian",
+    "index": 125,
+    "original_fidelity": 0.9796997369158406,
+    "refined_fidelity": 0.9796993194383435,
+    "difference": 4.17477497016705e-07,
+    "norm": [
+      1.0000000000006959
+    ],
+    "max_edge_population": 1.4083859280368391e-25,
+    "absorbed_probability": [
+      -6.958877918350481e-13
+    ]
+  }
+]

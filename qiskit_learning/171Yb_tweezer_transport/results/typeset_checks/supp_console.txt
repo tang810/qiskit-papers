@@ -1,0 +1,14 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+! I can't find file `../results/typeset_checks'.
+<*> ../results/typeset_checks 
+                              supplement.tex
+(Press Enter to retry, or Control-C to exit)
+Please type another input file name
+! Emergency stop.
+<*> ../results/typeset_checks 
+                              supplement.tex
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on D:\ferrite\qiskit_learning\171Yb_tweezer_transport\paper\
+texput.log.

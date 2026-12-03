@@ -1,0 +1,274 @@
+[
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "family": "mj",
+    "audit": {
+      "feasible": true,
+      "vmax": 3.732265464462259,
+      "amax": 1.436549589950431,
+      "qmin": 0.0,
+      "qmax": 15.924332814266506
+    },
+    "gaussian_error": 0.9991130245005467,
+    "harmonic_excitation_at_design_frequencies": [
+      9.361095692412187,
+      4.39724663181383
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "family": "sta",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.646262050338688,
+      "amax": 1.973977438396446,
+      "qmin": 0.0,
+      "qmax": 15.924332814265767
+    },
+    "gaussian_error": 0.023105727204215998,
+    "harmonic_excitation_at_design_frequencies": [
+      0.28680127864084226,
+      0.3889136705671888
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "family": "inverse",
+    "audit": {
+      "feasible": true,
+      "vmax": 3.485744591798401,
+      "amax": 3.1384015382052155,
+      "qmin": 0.0,
+      "qmax": 16.154861789004546
+    },
+    "gaussian_error": 0.1108685845068117,
+    "harmonic_excitation_at_design_frequencies": [
+      0.5212672750671368,
+      0.4793605459895857
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "family": "fourier2014",
+    "audit": {
+      "feasible": false,
+      "vmax": 9.622020785686303,
+      "amax": 15.30451905584762,
+      "qmin": 0.0,
+      "qmax": 16.838628313011846
+    },
+    "gaussian_error": 0.0008641309529899832,
+    "harmonic_excitation_at_design_frequencies": [
+      1.5302291672506574e-19,
+      1.5256783357080917e-19
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "family": "mj",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.488176976309949,
+      "amax": 0.6384664846197374,
+      "qmin": 0.0,
+      "qmax": 15.924332814266506
+    },
+    "gaussian_error": 0.01563841830385415,
+    "harmonic_excitation_at_design_frequencies": [
+      0.007861505383156265,
+      0.10396813031891242
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "family": "sta",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.540013989094092,
+      "amax": 0.5818361188403287,
+      "qmin": 0.0,
+      "qmax": 15.924332814267643
+    },
+    "gaussian_error": 0.0009131634741761374,
+    "harmonic_excitation_at_design_frequencies": [
+      0.04237769236667757,
+      0.01772782140857087
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "family": "inverse",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.6351966983704975,
+      "amax": 0.7130587288530036,
+      "qmin": 0.0,
+      "qmax": 15.961145781218136
+    },
+    "gaussian_error": 0.003552228022681403,
+    "harmonic_excitation_at_design_frequencies": [
+      0.10873623242344355,
+      0.058853249386353786
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "family": "fourier2014",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.59689528934004,
+      "amax": 1.1348807963631469,
+      "qmin": 0.0,
+      "qmax": 16.0087308868492
+    },
+    "gaussian_error": 0.0028894776400840705,
+    "harmonic_excitation_at_design_frequencies": [
+      1.71297643275589e-19,
+      2.0390491391899768e-19
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "family": "mj",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.488176976309949,
+      "amax": 0.6384664846197374,
+      "qmin": 0.0,
+      "qmax": 15.924332814266506
+    },
+    "gaussian_error": 0.04458580411098778,
+    "harmonic_excitation_at_design_frequencies": [
+      0.014846293613316151,
+      0.08564525092878447
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "family": "sta",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.540013989094092,
+      "amax": 0.5818361188403287,
+      "qmin": 0.0,
+      "qmax": 15.924332814267643
+    },
+    "gaussian_error": 0.02694493373374829,
+    "harmonic_excitation_at_design_frequencies": [
+      0.022750366583454723,
+      0.041134012152437734
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "family": "inverse",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.7491737122815607,
+      "amax": 0.8386752943481124,
+      "qmin": 0.0,
+      "qmax": 16.17645843026654
+    },
+    "gaussian_error": 0.0035522280223112546,
+    "harmonic_excitation_at_design_frequencies": [
+      0.10873623241989634,
+      0.0588532493858104
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "family": "fourier2014",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.7786439874214843,
+      "amax": 1.7423695783823263,
+      "qmin": 0.0,
+      "qmax": 16.30407805315842
+    },
+    "gaussian_error": 0.002889477638618021,
+    "harmonic_excitation_at_design_frequencies": [
+      1.8173914531591539e-19,
+      2.1605076794630313e-19
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "family": "mj",
+    "audit": {
+      "feasible": true,
+      "vmax": 1.8661327322311294,
+      "amax": 0.35913739748760776,
+      "qmin": 0.0,
+      "qmax": 15.924332814266506
+    },
+    "gaussian_error": 0.06915260187348138,
+    "harmonic_excitation_at_design_frequencies": [
+      0.12301778350911627,
+      0.018736650130528484
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "family": "sta",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.1431367953348435,
+      "amax": 0.43563626439535597,
+      "qmin": 0.0,
+      "qmax": 15.924332814266364
+    },
+    "gaussian_error": 4.853109289659763e-05,
+    "harmonic_excitation_at_design_frequencies": [
+      0.0009874077277885354,
+      0.00017294863294175264
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "family": "inverse",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.305515422065252,
+      "amax": 0.5011498647178314,
+      "qmin": 0.0,
+      "qmax": 15.933462059319622
+    },
+    "gaussian_error": 7.048747677729228e-05,
+    "harmonic_excitation_at_design_frequencies": [
+      0.007334736518432231,
+      0.0008555157828979093
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "family": "fourier2014",
+    "audit": {
+      "feasible": true,
+      "vmax": 2.157577479458439,
+      "amax": 0.4506239599244566,
+      "qmin": 0.0,
+      "qmax": 15.938624469299533
+    },
+    "gaussian_error": 0.000378233151809404,
+    "harmonic_excitation_at_design_frequencies": [
+      4.8920176702764206e-20,
+      4.6994991423789516e-20
+    ]
+  }
+]

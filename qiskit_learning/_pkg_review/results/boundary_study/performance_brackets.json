@@ -1,0 +1,86 @@
+[
+  {
+    "bandwidth": 0.5,
+    "epsilon": 0.01,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 7.5,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 0.5,
+    "epsilon": 0.001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 0.5,
+    "epsilon": 0.0001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 1,
+    "epsilon": 0.01,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 7.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 1,
+    "epsilon": 0.001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 1,
+    "epsilon": 0.0001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 2,
+    "epsilon": 0.01,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 7.5,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 2,
+    "epsilon": 0.001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 2,
+    "epsilon": 0.0001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 10.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 4,
+    "epsilon": 0.01,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 7.5,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 4,
+    "epsilon": 0.001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 9.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  },
+  {
+    "bandwidth": 4,
+    "epsilon": 0.0001,
+    "necessary_time_lower": 4.6,
+    "achieved_time_upper": 10.0,
+    "scope": "Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved"
+  }
+]

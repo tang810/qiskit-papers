@@ -1,0 +1,30 @@
+{
+  "uniform_sigma_refined": 0.011630893368439754,
+  "uniform_sigma_original": 0.011630435796653881,
+  "root_relative_change": 3.934106963049957e-05,
+  "normal_standard_deviation_refined": 0.0067143673165202065,
+  "uniform_standard_deviation": 0.006715099417184526,
+  "variance_matched_distribution_difference": 0.00010903494399513982,
+  "grid": {
+    "n": 1536,
+    "steps": 4800
+  },
+  "comparison": [
+    {
+      "uniform_halfwidth": 0.005815446684219877,
+      "nominal_risk": 1.782929153356352e-05,
+      "robust_risk": 6.855723841198305e-05
+    },
+    {
+      "uniform_halfwidth": 0.011630893368439754,
+      "nominal_risk": 7.134549524090806e-05,
+      "robust_risk": 7.134551853429644e-05
+    },
+    {
+      "uniform_halfwidth": 0.02326178673687951,
+      "nominal_risk": 0.00028614925481804305,
+      "robust_risk": 8.299416844495087e-05
+    }
+  ],
+  "limitations": "Fixed selected waveforms; static depth uncertainty; this is a conditional risk crossover, not a universal phase transition"
+}

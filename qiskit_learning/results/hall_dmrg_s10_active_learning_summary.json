@@ -1,0 +1,11 @@
+{
+  "source": "Zenodo 7485725 Fig. S10B, tube average 25k",
+  "dmrg_reference_points": 31,
+  "candidate_controls": 81,
+  "budget": 30,
+  "declared_synthetic_observation_error_at_100_shots": 0.05,
+  "active_validation_rmse": 0.014026212408408137,
+  "random_validation_rmse": 0.01866554782284944,
+  "result": "active_advantage",
+  "warning": "DMRG zero-temperature numerical reference plus injected planning noise; not experimental validation."
+}

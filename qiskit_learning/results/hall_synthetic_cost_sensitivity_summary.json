@@ -1,0 +1,180 @@
+{
+  "source": "Zenodo 7485725 Fig. S10B DMRG + synthetic operations-model sensitivity scan",
+  "seeds": 10,
+  "target_rmse": 0.03,
+  "failure_probabilities": [
+    0.0,
+    0.06,
+    0.15
+  ],
+  "drift_amplitudes": [
+    0.0,
+    0.025,
+    0.06
+  ],
+  "warning": "Failure, drift and elapsed time are synthetic assumptions, not laboratory observations.",
+  "conditions": {
+    "failure_0_drift_0": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 195.45652173913044
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 207.7826086956522
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 195.45652173913044
+      },
+      "random": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 332.80434782608694
+      }
+    },
+    "failure_0_drift_0.025": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 265.8913043478261
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 271.17391304347825
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 262.3695652173913
+      },
+      "random": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 405.00000000000006
+      }
+    },
+    "failure_0_drift_0.06": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 434.9347826086957
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 420.8478260869566
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 390.9130434782609
+      },
+      "random": {
+        "target_reached_rate": 0.3,
+        "mean_minutes_to_target": 405.0
+      }
+    },
+    "failure_0.06_drift_0": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 206.0217391304348
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 214.82608695652175
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 206.0217391304348
+      },
+      "random": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 390.91304347826093
+      }
+    },
+    "failure_0.06_drift_0.025": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 278.2173913043478
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 283.50000000000006
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 274.69565217391306
+      },
+      "random": {
+        "target_reached_rate": 0.9,
+        "mean_minutes_to_target": 428.47826086956525
+      }
+    },
+    "failure_0.06_drift_0.06": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 452.5434782608696
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 427.8913043478261
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 420.8478260869565
+      },
+      "random": {
+        "target_reached_rate": 0.3,
+        "mean_minutes_to_target": 475.4347826086957
+      }
+    },
+    "failure_0.15_drift_0": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 216.5869565217391
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 218.3478260869565
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 216.5869565217391
+      },
+      "random": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 417.3260869565218
+      }
+    },
+    "failure_0.15_drift_0.025": {
+      "active": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 287.0217391304348
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 283.50000000000006
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 283.50000000000006
+      },
+      "random": {
+        "target_reached_rate": 0.8,
+        "mean_minutes_to_target": 433.6141304347826
+      }
+    },
+    "failure_0.15_drift_0.06": {
+      "active": {
+        "target_reached_rate": 0.9,
+        "mean_minutes_to_target": 459.78260869565224
+      },
+      "variance": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 427.8913043478261
+      },
+      "hybrid": {
+        "target_reached_rate": 1.0,
+        "mean_minutes_to_target": 431.4130434782609
+      },
+      "random": {
+        "target_reached_rate": 0.2,
+        "mean_minutes_to_target": 554.6739130434783
+      }
+    }
+  }
+}

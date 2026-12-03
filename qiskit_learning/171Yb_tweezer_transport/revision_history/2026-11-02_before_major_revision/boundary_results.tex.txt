@@ -1,0 +1,71 @@
+\section{Fixed-hardware extension: risk crossovers and performance brackets}
+\label{sec:extension}
+\subsection{Frozen physical constraints and numerical checks}
+The extension replaces the pilot's duration-scaled constraints by fixed limits. In oscillator units these are $V_{\max}=5.308111$, $A_{\max}=3.317569$ and $q_{\rm cmd}\in[-0.2L_{\rm ref},2.2L_{\rm ref}]$, with $L_{\rm ref}/w=1$. All commands start and end at the requested positions with zero endpoint speed and acceleration. The actuator angular bandwidth is $b$, in units of $\omega_0$, and delay in the training scenarios is fixed in physical units rather than scaled with $T$. The model remains an assumed one-pole response, not a calibration of the apparatus in Ref.~\cite{li}.
+
+We archive 96 primary local searches on $\omega_0T\in\{5,6,8,10,12,16\}$ and $b/\omega_0\in\{0.5,1,2,4\}$, including nominal and ensemble objectives and two initializations. Twelve additional nominal duration points refine the achieved envelope. A zero-overlap plateau sometimes yields a small gradient and apparent optimizer convergence; such a result is retained as a failed candidate, never an impossibility certificate. The exact discrete Strang adjoint through the linear actuator was checked against independent finite differences. Doubling the propagation resolution at twelve selected points changes infidelity by at most $9.6\times10^{-8}$. All 108 primary polynomial commands pass a continuous-polynomial Bernstein convex-hull enclosure with a conservative floating-point guard; directed-rounding interval certification is not claimed.
+
+\subsection{A predictive, conditional strategy crossover}
+Fix two controls before varying the error distribution. Let $r_i(\delta)=1-F_{0,i}(\delta)$, where $\delta$ is a static multiplicative trap-depth error and all other perturbations are held nominal. For a symmetric uniform distribution on $[-\sigma,\sigma]$,
+\begin{equation}
+ R_i(\sigma)=r_i(0)+\frac{\sigma^2}{6}r_i''(0)+O(\sigma^4).
+\end{equation}
+Writing $\Delta_0=r_R(0)-r_N(0)$ and $\Delta_2=r_N''(0)-r_R''(0)$, the leading crossover is
+\begin{equation}
+ \sigma_c^2=\frac{6\Delta_0}{\Delta_2},\qquad \Delta_0>0,\quad\Delta_2>0.
+ \label{eq:crossover}
+\end{equation}
+The sign conditions matter. A positive nominal cost penalty without reduced error curvature predicts no beneficial small-error crossover. This is a bias--sensitivity comparison derived by Taylor expansion, not a new universal control principle.
+
+At $\omega_0T=12$ and $b/\omega_0=2$, the frozen pair has $\Delta_0\simeq6.76272\times10^{-5}$ and $\Delta_2\simeq2.99863$. Equation~\eqref{eq:crossover} predicts $\sigma_c=0.01163255$. Full Gaussian propagation, quadrature root finding and independent refinement give $\sigma_c=0.01163089$. The root changes by only $3.94\times10^{-5}$ relatively upon refinement. A Gaussian error distribution gives a critical standard deviation of $0.00671437$, within $0.011\%$ of the variance-matched uniform value $\sigma_c/\sqrt{3}$. These are static-distribution, fixed-control results, not experimentally calibrated risk.
+
+At half this uniform halfwidth, nominal and robust mean errors are $1.783\times10^{-5}$ and $6.856\times10^{-5}$; at twice the halfwidth they are $2.861\times10^{-4}$ and $8.299\times10^{-5}$. In contrast, at $b/\omega_0=1$ the selected robust control has greater depth-error curvature, and no crossover occurs over the tested interval. Robustness against a combined training ensemble therefore does not guarantee robustness against each constituent error separately. We check the approximation by two differentiation scales, 9/17-node quadrature and refined propagation; a rigorous fourth-derivative remainder enclosure remains absent.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig7.png}\caption{Left: Gaussian risk and the quadratic prediction for frozen controls. Right: feasible inverse-actuator bandwidth for a specified degree-eleven STA target under fixed command limits. Neither curve is a universal phase boundary.}\end{figure}
+
+\subsection{Inverse feasibility and necessary versus achieved time}
+For a known delay-free one-pole actuator, a desired path $q_d$ is tracked exactly by $q_{\rm cmd}=q_d+\dot q_d/b$. Thus finite bandwidth alone need not cause irreducible excitation. With $\lambda=1/b$, the common command constraints become
+\begin{equation}
+ \ell_j\le q_d^{(j)}(t)+\lambda q_d^{(j+1)}(t)\le u_j,
+ \qquad j=0,1,2.
+\end{equation}
+Every inequality restricts $\lambda$ to an interval or half-line. Their intersection gives a necessary and sufficient feasibility criterion for this prescribed inverse-compensated path. It is not a feasibility test for every control. Polynomial extrema give the continuous-time criterion in exact arithmetic; numerical root tolerance is explicitly retained. The specified degree-eleven construction requires approximately $b/\omega_0\ge1.76501$ at $\omega_0T=8$, and $b/\omega_0\ge0.17194$ at $\omega_0T=12$.
+
+The rest-to-rest command kinematic bound under the frozen speed and acceleration limits is $\omega_0T\ge4.6$. To avoid incorrectly inferring mean-state boundary conditions from fidelity, we additionally derive a conservative fidelity-only bound for the Gaussian problem. Suppose $|F(x,t)|\le F_{\max}$ and the initial state has finite $X_0=\|x\psi_0\|$ and $P_0=\|p\psi_0\|$. The Heisenberg equations and the triangle inequality give
+\begin{equation}
+ \|x\psi_T\|\le X_0+\frac{P_0}{m}T+\frac{F_{\max}}{2m}T^2.
+\end{equation}
+Let $p_{\rm tar}(R)$ be target probability in $[L-R,L+R]$ for $0<R<L$. If $F_0\ge1-\epsilon$, trace distance bounds the corresponding actual probability below by $p_{\rm tar}(R)-\sqrt\epsilon$. Hence
+\begin{equation}
+ X_0+\frac{P_0}{m}T+\frac{F_{\max}}{2m}T^2
+ \ge (L-R)\sqrt{\max\{0,p_{\rm tar}(R)-\sqrt\epsilon\}}.
+ \label{eq:probabilitybound}
+\end{equation}
+For the Gaussian trap $F_{\max}=2U_0e^{-1/2}/w$. Equation~\eqref{eq:probabilitybound} gives a necessary bound without final mean-position or mean-velocity assumptions. It is weaker than the command bound in this benchmark. A separate reachable-set support calculation bounds harmonic-model infidelity only and is never transferred to Gaussian fidelity. These applications of elementary bounds do not establish first-in-literature priority.
+
+\begin{center}\begin{tabular}{cccc}\toprule
+$b/\omega_0$ & error $\le10^{-2}$ & error $\le10^{-3}$ & error $\le10^{-4}$\\\midrule
+0.5 & $[4.6,7.5]$ & $[4.6,9]$ & $[4.6,9]$\\
+1 & $[4.6,7]$ & $[4.6,9]$ & $[4.6,9]$\\
+2 & $[4.6,7.5]$ & $[4.6,9]$ & $[4.6,10]$\\
+4 & $[4.6,7.5]$ & $[4.6,9]$ & $[4.6,10]$\\\bottomrule
+\end{tabular}\end{center}
+Each interval brackets the minimum feasible $\omega_0T$ by a necessary lower limit and an actually achieved candidate upper limit. The gap is unresolved. The upper limits are algorithm-dependent achievements; their bandwidth ordering need not be monotone. They do not assert that every longer duration or every other optimizer succeeds.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig8.png}\caption{Fixed-hardware achieved performance and necessary/achievable time brackets. Failed searches are not interpreted as excluded regions.}\end{figure}
+
+\subsection{Source-aware fair comparisons and negative results}
+The comparison has three distinct levels. First, we implement common-setting parameter-family adapters: six polynomial variables, six randomized Sinc variables, and the source-equation 17-variable auxiliary/residual family of Ref.~\cite{wang}. All share the same Yb Hamiltonian, fixed depth, actuator, physical command limits, endpoint requirements, evaluation time and 32 frozen perturbation samples. Nominal and ensemble training are compared separately. They use the same local optimizer and iteration cap, while objective calls and propagation costs are reported individually. The Sinc adapter is one randomized basis block, not the full dCRAB superiteration procedure of Ref.~\cite{pagano}. The 17-variable adapter uses a smooth stationary-endpoint reference and a wider common coefficient safeguard, rather than imposing the source paper's narrower coefficient box. Joint depth modulation is excluded for every common-setting family. These adaptations are not author-optimizer reproductions.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig9.png}\caption{Matched physical-task comparisons. No family dominates all settings. Different parameter counts and logged optimization costs remain visible qualifications.}\end{figure}
+
+Second, the frequency-zero construction of Ref.~\cite{guery} is implemented with endpoint order increased to satisfy the shared command acceleration conditions; its design-frequency harmonic benchmark passes. The public quintic-auxiliary STA reference of Ref.~\cite{wang} is independently propagated at the published Rb parameters: its infidelity is approximately $0.997008$ at $30.5\,\mu$s and $0.999178$ at $28.5\,\mu$s. A coarse fast-case grid aliases and is rejected; the enlarged momentum grid stabilizes the result. Author optimized coefficients are not inferred from plots, so the reported optimized $10^{-7}$ errors are not claimed reproduced. The pickup/release setting of Ref.~\cite{cicali} changes the Hamiltonian and controls and cannot be ranked against this single-well fixed-depth task without a separate benchmark.
+
+Third, we download and checksum the public archive for Ref.~\cite{pagano,zenodo}. Archived optimized waveforms are independently propagated at three durations, two resolutions and the documented thermal Uhlmann metric; held-word and interpolation conventions and two mass approximations are also checked. Discrepancies remain. For example, at total duration $25\,\mu$s the archive gives mean error $9.54\times10^{-5}$ while the refined linearly interpolated replay gives about $8.26\times10^{-3}$. This is an unresolved reproduction discrepancy, not evidence that the source result is wrong. The linked source repository currently redirects to login, and its project API returns 404. The user selected completion of publicly verifiable work without that source; exact author-code replay is therefore explicitly uncompleted.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig11.png}\caption{Author-data audit and public STA reference. Archived results, independent repropagation and inaccessible optimized coefficients are kept distinct.}\end{figure}
+
+There are substantive counterexamples to universal superiority. At $\omega_0T=16,b/\omega_0=2$, the nominal 17-variable adaptation has smaller held-out mean error than this polynomial ensemble control. At $\omega_0T=12,b/\omega_0=1$, the polynomial ensemble control has greater held-out mean error than its nominal counterpart. These outcomes are retained in the dataset and constrain the claims.
+
+\subsection{Distance and thermal extensions}
+Distance checks include $L/w=0.5$ and $2$ under the same physical limits, with durations through $\omega_0T=24$. Conditional thermal evaluation propagates all 101 negative-energy states of the numerical stationary box at $0.2$, $2$ and $10\,\mu$K. At $10\,\mu$K the nominal and ensemble controls give same-state probabilities about $0.7211$ and $0.8436$, while bound populations remain above $0.997$. Preserving motion and retaining atoms remain distinct tasks. Near-threshold finite-box bound states require further domain checks before interpreting the high-temperature results as continuum-converged device predictions.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig10.png}\caption{Distance and all-numerical-bound-input thermal extensions. Missing feasible searches are not impossibility statements.}\end{figure}

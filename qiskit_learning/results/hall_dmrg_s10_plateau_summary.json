@@ -1,0 +1,176 @@
+{
+  "source": "Zenodo 7485725 Fig. S10B, zero-temperature DMRG tube average 25k",
+  "endpoint": "first U reaching 90% of finite-window tail-median reference",
+  "density_interpretation": "n=1 normalized planning slice; released curve does not identify a density axis",
+  "uniform_baseline": "equal-spaced candidate controls at the same measurement budget",
+  "tail_median_reference": 1.0491934834137953,
+  "true_onset_on_201_point_grid": 1.74965517251,
+  "seeds": 20,
+  "posterior_samples_per_fit": 200,
+  "warning": "DMRG numerical reference plus injected planning noise; not experimental validation.",
+  "active": {
+    "10": {
+      "mean_absolute_onset_error": 0.24039655172225,
+      "sample_std": 0.26020014428798904,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "15": {
+      "mean_absolute_onset_error": 0.144896551723,
+      "sample_std": 0.10811689117060709,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "20": {
+      "mean_absolute_onset_error": 0.18112068965375,
+      "sample_std": 0.09283613402833939,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "25": {
+      "mean_absolute_onset_error": 0.17453448275724998,
+      "sample_std": 0.0862053194041338,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "30": {
+      "mean_absolute_onset_error": 0.16794827586074995,
+      "sample_std": 0.07844006658087954,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    }
+  },
+  "variance": {
+    "10": {
+      "mean_absolute_onset_error": 0.23381034482574997,
+      "sample_std": 0.2603755699909021,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "15": {
+      "mean_absolute_onset_error": 0.20087931034324996,
+      "sample_std": 0.16754166821557262,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "20": {
+      "mean_absolute_onset_error": 0.184413793102,
+      "sample_std": 0.15049234341991954,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "25": {
+      "mean_absolute_onset_error": 0.20087931034324996,
+      "sample_std": 0.14567440936449066,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "30": {
+      "mean_absolute_onset_error": 0.16136206896425,
+      "sample_std": 0.12177219839484564,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    }
+  },
+  "hybrid": {
+    "10": {
+      "mean_absolute_onset_error": 0.24039655172225,
+      "sample_std": 0.26020014428798904,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "15": {
+      "mean_absolute_onset_error": 0.144896551723,
+      "sample_std": 0.10811689117060709,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "20": {
+      "mean_absolute_onset_error": 0.17453448275725,
+      "sample_std": 0.10528177200941655,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "25": {
+      "mean_absolute_onset_error": 0.16136206896425,
+      "sample_std": 0.08932687869364873,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "30": {
+      "mean_absolute_onset_error": 0.158068965516,
+      "sample_std": 0.07214828171218282,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    }
+  },
+  "random": {
+    "10": {
+      "mean_absolute_onset_error": 1.1789310344735004,
+      "sample_std": 1.505363317286082,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "15": {
+      "mean_absolute_onset_error": 0.33918965516975,
+      "sample_std": 0.606381125735412,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "20": {
+      "mean_absolute_onset_error": 0.22063793103274998,
+      "sample_std": 0.4095144685368785,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "25": {
+      "mean_absolute_onset_error": 0.20087931034325002,
+      "sample_std": 0.4079504711269324,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "30": {
+      "mean_absolute_onset_error": 0.11525862068875,
+      "sample_std": 0.07363603167225957,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    }
+  },
+  "uniform": {
+    "10": {
+      "mean_absolute_onset_error": 0.09549999999925003,
+      "sample_std": 0.05437427171303583,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "15": {
+      "mean_absolute_onset_error": 0.10208620689575003,
+      "sample_std": 0.05437427171303583,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "20": {
+      "mean_absolute_onset_error": 0.09879310344750003,
+      "sample_std": 0.054479140222636176,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "25": {
+      "mean_absolute_onset_error": 0.09879310344750003,
+      "sample_std": 0.054479140222636176,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    },
+    "30": {
+      "mean_absolute_onset_error": 0.09879310344750003,
+      "sample_std": 0.054479140222636176,
+      "finite_estimate_rate": 1.0,
+      "mean_posterior_no_onset_fraction": 0.0
+    }
+  },
+  "active_win_rate_vs_uniform_at_30": 0.15,
+  "variance_win_rate_vs_uniform_at_30": 0.15,
+  "hybrid_win_rate_vs_uniform_at_30": 0.1,
+  "random_win_rate_vs_uniform_at_30": 0.4,
+  "hybrid_switch_count": 15
+}

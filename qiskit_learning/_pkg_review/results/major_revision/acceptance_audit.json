@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "summary": {
+    "parameter_tasks": 36,
+    "evaluated_pairs": 32,
+    "crossing_pairs": 15,
+    "unresolved_pairs": 4,
+    "root_checks": 6,
+    "max_root_refinement_shift": 0.001696865770354309,
+    "equal_budget_searches": 60,
+    "test_scenarios": 64,
+    "starts_per_setting": 5,
+    "convergence_tasks": 12,
+    "convergence_rows": 60,
+    "thermal_boxes": 6,
+    "disclaimer": "Statistics and region maps are conditional on the specified finite local-search library and uncertainty model"
+  },
+  "checks": [
+    "36 tasks, 32 evaluated pairs and 15 crossing pairs",
+    "60 distinct searches; every search at most 240 dynamics sweeps",
+    "all 60 selected search outputs feasible with 64 paired test errors",
+    "five result tables and five new main figures present"
+  ],
+  "sha256": {
+    "budget_runs.json": "7b59da23bbbc6aa96130c61604350eb4aeca0586b59dea0a1f2641cd19fb00a2",
+    "budget_test_scenarios.json": "309c68fbceec5f0373a09e44415b4db7acac93a77cd20d1cff3e241b0a57507b",
+    "digital_realization.json": "d62b5ab03a83bd0f5991cf532b764b1f02a2bf14105459d8d9ab746d00ba6f30",
+    "equal_budget_curves.json": "20061fe8a849cf0768636ef2e7acf3c961bc8e2da0865a9c0d8692c06635993d",
+    "multistart_summary.json": "ae35c3c7958099d5ca4efa9b1cebed3fd3f5484d7844896dddc85b40e70ccd01",
+    "phase_policies.json": "c5732e6c1fe862defcf0146a74cf73f6eedb76053702c6048f44d047000f1986",
+    "phase_risks.json": "8769fa6662fb3f0bc228f5f1f975006b1614985d64ca0d3d1f8a3187d031dc71",
+    "phase_root_validation.json": "bf3de10237ced65a313cc0b1d3f748a1091dd9cbb7bf57159e590f4f4dd7af9c",
+    "physical_sensitivity.json": "63075956e4de68c1f05a00160042fabfe36ea52a011045f8f5a7b78f6a51a9a5",
+    "pointwise_convergence.json": "54ac80b5f0bbdf104dd4072e5eeaca178713a0a84672e5a7a0006cdf60281e59",
+    "protocol.json": "089df700ddcd735b8273f9a1c3a35c70c5402e94a3c1b668e302dc049bc5582a",
+    "retuned_policies.json": "fbbecaf9f7d85596b865ecdae9eededc7947b95c95ec32277cfc1aedb40879ad",
+    "risk_bootstrap_intervals.json": "92d3a97ed34ee1493f8a233777951205cec02a9a8229ed008f2669530537a7ab",
+    "summary.json": "192fa8e43dc2a84cedd7352a8ab76a7a70c3c6bb23128f325f675a24cba82792",
+    "thermal_domain_convergence.json": "1db19249d2dbe51a07715722c9b7333b9cb38206d560a97dd299600c0d5debaf"
+  }
+}

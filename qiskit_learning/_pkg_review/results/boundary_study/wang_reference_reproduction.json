@@ -1,0 +1,78 @@
+[
+  {
+    "duration_us": 30.5,
+    "n": 8192,
+    "steps": 6400,
+    "error": 0.9970073539423059,
+    "mass_kg": 1.4431606e-25,
+    "omega": 565486.6776461628,
+    "depth_J": 1.1045192e-26,
+    "waist_m": 9.78446132391954e-07,
+    "distance_m": 1.26e-05,
+    "norm": [
+      1.0000000000017766
+    ],
+    "max_edge_population": 1.1635849264173853e-12,
+    "absorbed_probability": [
+      -1.7765788840051755e-12
+    ],
+    "scope": "Published quintic-auxiliary STA reference only; optimized author coefficients unavailable in inspected article"
+  },
+  {
+    "duration_us": 30.5,
+    "n": 16384,
+    "steps": 9600,
+    "error": 0.9970080647749276,
+    "mass_kg": 1.4431606e-25,
+    "omega": 565486.6776461628,
+    "depth_J": 1.1045192e-26,
+    "waist_m": 9.78446132391954e-07,
+    "distance_m": 1.26e-05,
+    "norm": [
+      1.0000000000032427
+    ],
+    "max_edge_population": 1.3157186500098909e-25,
+    "absorbed_probability": [
+      -3.2427394103251572e-12
+    ],
+    "scope": "Published quintic-auxiliary STA reference only; optimized author coefficients unavailable in inspected article"
+  },
+  {
+    "duration_us": 28.5,
+    "n": 8192,
+    "steps": 6400,
+    "error": 0.9929647959862836,
+    "mass_kg": 1.4431606e-25,
+    "omega": 565486.6776461628,
+    "depth_J": 1.1045192e-26,
+    "waist_m": 9.78446132391954e-07,
+    "distance_m": 1.26e-05,
+    "norm": [
+      1.000000000001852
+    ],
+    "max_edge_population": 0.03349745946182668,
+    "absorbed_probability": [
+      -1.852074049679686e-12
+    ],
+    "scope": "Published quintic-auxiliary STA reference only; optimized author coefficients unavailable in inspected article"
+  },
+  {
+    "duration_us": 28.5,
+    "n": 16384,
+    "steps": 9600,
+    "error": 0.9991778831860293,
+    "mass_kg": 1.4431606e-25,
+    "omega": 565486.6776461628,
+    "depth_J": 1.1045192e-26,
+    "waist_m": 9.78446132391954e-07,
+    "distance_m": 1.26e-05,
+    "norm": [
+      1.0000000000032332
+    ],
+    "max_edge_population": 9.873840766395219e-11,
+    "absorbed_probability": [
+      -3.233191492313381e-12
+    ],
+    "scope": "Published quintic-auxiliary STA reference only; optimized author coefficients unavailable in inspected article"
+  }
+]

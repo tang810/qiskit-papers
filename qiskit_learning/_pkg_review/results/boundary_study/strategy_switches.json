@@ -1,0 +1,697 @@
+[
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "uncertainty": "depth multiplicative delta ~ Uniform[-sigma,sigma]; other errors fixed nominal",
+    "nominal_record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 6.807616914628056e-09,
+      "iterations": 22,
+      "objective_calls": 27,
+      "scenario_propagations": 27,
+      "seconds": 1.7393732001073658,
+      "coeff": [
+        -0.0022263016678441255,
+        0.007936234331142994,
+        0.004860964486500505,
+        -0.16947220464471985,
+        -0.003225888793745806,
+        -0.06922019817143804
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.5093841105624883,
+        "amax": 0.5661632837612451,
+        "qmin": 0.0,
+        "qmax": 15.924332814265684
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999999930420229,
+        "error": 6.9579770833883e-09,
+        "norm": 1.0000000000003493,
+        "edge": 6.346212820235933e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999999930420229,
+          "error": 6.9579770833883e-09,
+          "norm": 1.0000000000003493,
+          "edge": 6.346212820235933e-26
+        }
+      ]
+    },
+    "robust_record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": true,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 4.43006226457839e-05,
+      "iterations": 25,
+      "objective_calls": 30,
+      "scenario_propagations": 90,
+      "seconds": 5.7924112000036985,
+      "coeff": [
+        -0.039790766779775284,
+        -0.031235367908606582,
+        0.06743697647893061,
+        -0.23627914689890728,
+        -0.3475218341307597,
+        -0.5
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.4424908108109378,
+        "amax": 0.8858381493028755,
+        "qmin": 0.0,
+        "qmax": 15.92433281424241
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999323634923224,
+        "error": 6.763650767760421e-05,
+        "norm": 1.0000000000003524,
+        "edge": 6.4935664314322e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999323634923224,
+          "error": 6.763650767760421e-05,
+          "norm": 1.0000000000003524,
+          "edge": 6.4935664314322e-26
+        },
+        {
+          "fidelity": 0.9999602982055178,
+          "error": 3.9701794482205344e-05,
+          "norm": 1.0000000000003548,
+          "edge": 2.0252978274806927e-25
+        },
+        {
+          "fidelity": 0.9999744241062933,
+          "error": 2.5575893706664132e-05,
+          "norm": 1.0000000000003486,
+          "edge": 3.945012621003256e-27
+        }
+      ]
+    },
+    "nominal_errors": [
+      6.921567319295718e-09,
+      6.763411912091843e-05
+    ],
+    "curvatures": {
+      "0.002": [
+        3.161152708042181,
+        0.16252175483177922
+      ],
+      "0.004": [
+        3.1615841256382726,
+        0.1628103446019158
+      ]
+    },
+    "predicted_sigma": 0.011632546861536416,
+    "roots": [
+      {
+        "sigma": 0.011630435796653881,
+        "risk9": [
+          7.133607004555992e-05,
+          7.133993187552098e-05
+        ],
+        "risk17": [
+          7.133607004554564e-05,
+          7.1339931876745e-05
+        ],
+        "quadrature_error": 1.2240235951546663e-15,
+        "prediction_relative_error": 0.00018151210491541129
+      }
+    ],
+    "curve": [
+      {
+        "sigma": 0,
+        "nominal_risk": 6.921567319295718e-09,
+        "robust_risk": 6.763411912091843e-05
+      },
+      {
+        "sigma": 0.002,
+        "nominal_risk": 2.1143183566782438e-06,
+        "robust_risk": 6.774244130727087e-05
+      },
+      {
+        "sigma": 0.005,
+        "nominal_risk": 1.3180038943072407e-05,
+        "robust_risk": 6.831239535874747e-05
+      },
+      {
+        "sigma": 0.01,
+        "nominal_risk": 5.2726348382602283e-05,
+        "robust_risk": 7.036526297158321e-05
+      },
+      {
+        "sigma": 0.02,
+        "nominal_risk": 0.0002113155573570079,
+        "robust_risk": 7.884744754461083e-05
+      },
+      {
+        "sigma": 0.04,
+        "nominal_risk": 0.0008521112968767838,
+        "robust_risk": 0.00011711577071073939
+      },
+      {
+        "sigma": 0.08,
+        "nominal_risk": 0.0035167001047385045,
+        "robust_risk": 0.0003401274496720034
+      },
+      {
+        "sigma": 0.12,
+        "nominal_risk": 0.008304785436537915,
+        "robust_risk": 0.0009641547420586059
+      },
+      {
+        "sigma": 0.16,
+        "nominal_risk": 0.015684674550212576,
+        "robust_risk": 0.0023787393287406445
+      }
+    ],
+    "refined_checks": [
+      {
+        "which": 0,
+        "delta": -0.04,
+        "coarse": 0.003134888570254346,
+        "refined": 0.003135253076731459
+      },
+      {
+        "which": 0,
+        "delta": 0,
+        "coarse": 6.921567319295718e-09,
+        "refined": 6.998343682340646e-09
+      },
+      {
+        "which": 0,
+        "delta": 0.04,
+        "coarse": 0.0020142832139735667,
+        "refined": 0.00201418411865939
+      },
+      {
+        "which": 1,
+        "delta": -0.04,
+        "coarse": 0.00024130733123306491,
+        "refined": 0.000241376185103781
+      },
+      {
+        "which": 1,
+        "delta": 0,
+        "coarse": 6.763411912091843e-05,
+        "refined": 6.76388152851537e-05
+      },
+      {
+        "which": 1,
+        "delta": 0.04,
+        "coarse": 0.0002155703854415103,
+        "refined": 0.00021555438644660363
+      }
+    ],
+    "criterion": "sigma_c^2=6*(r_R(0)-r_N(0))/(r_N_second-r_R_second); requires positive ratio and controlled O(sigma^4) remainder"
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "uncertainty": "depth multiplicative delta ~ Uniform[-sigma,sigma]; other errors fixed nominal",
+    "nominal_record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 1.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 7.560543971996125e-07,
+      "iterations": 22,
+      "objective_calls": 26,
+      "scenario_propagations": 26,
+      "seconds": 1.702088100137189,
+      "coeff": [
+        -0.03294808143239412,
+        0.028844183795937343,
+        0.023078955181356824,
+        -0.08036707568672995,
+        0.005141567719772899,
+        -0.034706887241857984
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.5811528765409264,
+        "amax": 0.6632969350069592,
+        "qmin": 0.0,
+        "qmax": 15.924332814266272
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999992442823964,
+        "error": 7.557176036065982e-07,
+        "norm": 1.0000000000003595,
+        "edge": 5.29260880449564e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999992442823964,
+          "error": 7.557176036065982e-07,
+          "norm": 1.0000000000003595,
+          "edge": 5.29260880449564e-26
+        }
+      ]
+    },
+    "robust_record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 1.0,
+      "family": "poly",
+      "robust": true,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0006360429002049139,
+      "iterations": 27,
+      "objective_calls": 31,
+      "scenario_propagations": 93,
+      "seconds": 5.945971200009808,
+      "coeff": [
+        -0.03992796054909369,
+        0.05922165700734084,
+        -0.12878416110065768,
+        -0.40716511405890027,
+        0.5,
+        0.49999999999999994
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.645413619125847,
+        "amax": 0.8916825851517096,
+        "qmin": 0.0,
+        "qmax": 15.931639384002976
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9988055626700966,
+        "error": 0.0011944373299034305,
+        "norm": 1.000000000000358,
+        "edge": 5.33702382349269e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9988055626700966,
+          "error": 0.0011944373299034305,
+          "norm": 1.000000000000358,
+          "edge": 5.33702382349269e-26
+        },
+        {
+          "fidelity": 0.9995910030022941,
+          "error": 0.0004089969977059127,
+          "norm": 1.0000000000003555,
+          "edge": 2.11448708772443e-25
+        },
+        {
+          "fidelity": 0.9996952539384395,
+          "error": 0.0003047460615605013,
+          "norm": 1.0000000000003568,
+          "edge": 3.721195201550066e-27
+        }
+      ]
+    },
+    "nominal_errors": [
+      7.557204899644177e-07,
+      0.0011943055888312681
+    ],
+    "curvatures": {
+      "0.002": [
+        2.5648495157459816,
+        4.323108512088725
+      ],
+      "0.004": [
+        2.5652575109877396,
+        4.323417976299926
+      ]
+    },
+    "predicted_sigma": null,
+    "roots": [],
+    "curve": [
+      {
+        "sigma": 0,
+        "nominal_risk": 7.557204899644177e-07,
+        "robust_risk": 0.001194305588831268
+      },
+      {
+        "sigma": 0.002,
+        "nominal_risk": 2.465583899857753e-06,
+        "robust_risk": 0.0011971876336638973
+      },
+      {
+        "sigma": 0.005,
+        "nominal_risk": 1.1444151779389813e-05,
+        "robust_risk": 0.0012123197229320984
+      },
+      {
+        "sigma": 0.01,
+        "nominal_risk": 4.353494117361987e-05,
+        "robust_risk": 0.0012663814613766053
+      },
+      {
+        "sigma": 0.02,
+        "nominal_risk": 0.00017228027411915568,
+        "robust_risk": 0.0014829181288937912
+      },
+      {
+        "sigma": 0.04,
+        "nominal_risk": 0.0006933600269415872,
+        "robust_risk": 0.0023536794373722743
+      },
+      {
+        "sigma": 0.08,
+        "nominal_risk": 0.002874166761615889,
+        "robust_risk": 0.005909203291680698
+      },
+      {
+        "sigma": 0.12,
+        "nominal_risk": 0.0068426600372711675,
+        "robust_risk": 0.012081634072860909
+      },
+      {
+        "sigma": 0.16,
+        "nominal_risk": 0.013062264223289936,
+        "robust_risk": 0.021198182405004123
+      }
+    ],
+    "refined_checks": [
+      {
+        "which": 0,
+        "delta": -0.04,
+        "coarse": 0.002577586922494657,
+        "refined": 0.002578054071696423
+      },
+      {
+        "which": 0,
+        "delta": 0,
+        "coarse": 7.557204899644177e-07,
+        "refined": 7.557263566049244e-07
+      },
+      {
+        "which": 0,
+        "delta": 0.04,
+        "coarse": 0.0016141778899627646,
+        "refined": 0.0016139915086141876
+      },
+      {
+        "which": 1,
+        "delta": -0.04,
+        "coarse": 0.008433550951905566,
+        "refined": 0.008434610882935178
+      },
+      {
+        "which": 1,
+        "delta": 0,
+        "coarse": 0.0011943055888312681,
+        "refined": 0.0011945643850420629
+      },
+      {
+        "which": 1,
+        "delta": 0.04,
+        "coarse": 0.0009374725061288558,
+        "refined": 0.000937217755004216
+      }
+    ],
+    "criterion": "sigma_c^2=6*(r_R(0)-r_N(0))/(r_N_second-r_R_second); requires positive ratio and controlled O(sigma^4) remainder"
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "uncertainty": "depth multiplicative delta ~ Uniform[-sigma,sigma]; other errors fixed nominal",
+    "nominal_record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0018641616068936218,
+      "iterations": 37,
+      "objective_calls": 42,
+      "scenario_propagations": 42,
+      "seconds": 2.723750199889764,
+      "coeff": [
+        0.019354058919341,
+        -0.24808785917853182,
+        -0.11914912145844649,
+        -0.5,
+        0.5,
+        -0.49999999999999983
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.8274512616697223,
+        "amax": 3.017134747637651,
+        "qmin": 0.0,
+        "qmax": 15.92433281427144
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9981353121200274,
+        "error": 0.0018646878799726263,
+        "norm": 1.0000000000003406,
+        "edge": 5.607274018808842e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9981353121200274,
+          "error": 0.0018646878799726263,
+          "norm": 1.0000000000003406,
+          "edge": 5.607274018808842e-26
+        }
+      ]
+    },
+    "robust_record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": true,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.10314970064748046,
+      "iterations": 27,
+      "objective_calls": 32,
+      "scenario_propagations": 96,
+      "seconds": 6.09739420004189,
+      "coeff": [
+        0.028737343214946396,
+        -0.24621731552930104,
+        -0.016126331105122602,
+        -0.49999999999999967,
+        0.5,
+        -0.4999999999999996
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.7833486157602394,
+        "amax": 3.25649289445451,
+        "qmin": 0.0,
+        "qmax": 15.924332814271517
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9969502375161903,
+        "error": 0.003049762483809726,
+        "norm": 1.0000000000003397,
+        "edge": 5.648749684430874e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9969502375161903,
+          "error": 0.003049762483809726,
+          "norm": 1.0000000000003397,
+          "edge": 5.648749684430874e-26
+        },
+        {
+          "fidelity": 0.8210409816358215,
+          "error": 0.1789590183641785,
+          "norm": 1.0000000000003342,
+          "edge": 2.0919006922850817e-25
+        },
+        {
+          "fidelity": 0.8725503729029541,
+          "error": 0.12744962709704588,
+          "norm": 1.00000000000035,
+          "edge": 4.445858361414081e-27
+        }
+      ]
+    },
+    "nominal_errors": [
+      0.0018646208374331064,
+      0.00304952597937147
+    ],
+    "curvatures": {
+      "0.002": [
+        41.45090862894829,
+        41.71867409186181
+      ],
+      "0.004": [
+        41.445746785988284,
+        41.71326787670571
+      ]
+    },
+    "predicted_sigma": null,
+    "roots": [],
+    "curve": [
+      {
+        "sigma": 0,
+        "nominal_risk": 0.0018646208374331064,
+        "robust_risk": 0.00304952597937147
+      },
+      {
+        "sigma": 0.002,
+        "nominal_risk": 0.0018922552353818332,
+        "robust_risk": 0.003077338909353936
+      },
+      {
+        "sigma": 0.005,
+        "nominal_risk": 0.0020373132416234914,
+        "robust_risk": 0.0032233331396748746
+      },
+      {
+        "sigma": 0.01,
+        "nominal_risk": 0.0025550679463025596,
+        "robust_risk": 0.0037444168601154884
+      },
+      {
+        "sigma": 0.02,
+        "nominal_risk": 0.0046212557903834535,
+        "robust_risk": 0.005823693259287742
+      },
+      {
+        "sigma": 0.04,
+        "nominal_risk": 0.012809131283736012,
+        "robust_risk": 0.014060362475192578
+      },
+      {
+        "sigma": 0.08,
+        "nominal_risk": 0.04435772371868796,
+        "robust_risk": 0.04575199591879461
+      },
+      {
+        "sigma": 0.12,
+        "nominal_risk": 0.09287832118098834,
+        "robust_risk": 0.09435953023670399
+      },
+      {
+        "sigma": 0.16,
+        "nominal_risk": 0.15305871951622796,
+        "robust_risk": 0.1544419799245083
+      }
+    ],
+    "refined_checks": [
+      {
+        "which": 0,
+        "delta": -0.04,
+        "coarse": 0.03691789749526464,
+        "refined": 0.03692029636107197
+      },
+      {
+        "which": 0,
+        "delta": 0,
+        "coarse": 0.0018646208374331064,
+        "refined": 0.0018647525459160041
+      },
+      {
+        "which": 0,
+        "delta": 0.04,
+        "coarse": 0.03204274050883649,
+        "refined": 0.032041203657061645
+      },
+      {
+        "which": 1,
+        "delta": -0.04,
+        "coarse": 0.04704819894525514,
+        "refined": 0.047050941320537665
+      },
+      {
+        "which": 1,
+        "delta": 0,
+        "coarse": 0.00304952597937147,
+        "refined": 0.0030499905602850985
+      },
+      {
+        "which": 1,
+        "delta": 0.04,
+        "coarse": 0.02466026252337028,
+        "refined": 0.024658976618987083
+      }
+    ],
+    "criterion": "sigma_c^2=6*(r_R(0)-r_N(0))/(r_N_second-r_R_second); requires positive ratio and controlled O(sigma^4) remainder"
+  }
+]

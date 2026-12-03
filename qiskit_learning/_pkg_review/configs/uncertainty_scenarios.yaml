@@ -1,0 +1,19 @@
+schema_version: 1
+classification: scenario_assumptions_not_instrument_measurements
+nominal:
+  bandwidth_over_omega0: 2.0
+  delay_over_duration: 0.0
+  sample_period_over_duration: 0.0
+  position_quantum_over_waist: 0.0
+training:
+  frequency_ratio: [0.94, 1.0, 1.06]
+  bandwidth_multiplier: [0.8, 1.2]
+  delay_over_duration: [0.0, 0.012]
+test:
+  seed: 20261028
+  count: 128
+  frequency_ratio_uniform: [0.92, 1.08]
+  bandwidth_multiplier_uniform: [0.75, 1.25]
+  delay_over_duration_uniform: [0.0, 0.015]
+  correlation: independent_static_per_shot
+not_yet_modeled: [measured_noise_PSD, correlated_drift, physical_AOD_response, galvo_resonances]

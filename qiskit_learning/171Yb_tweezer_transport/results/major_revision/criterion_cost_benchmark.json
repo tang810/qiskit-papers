@@ -1,0 +1,61 @@
+{
+  "task": [
+    0.75,
+    12.0,
+    2.0
+  ],
+  "grid": {
+    "n": 1024,
+    "steps": 2400,
+    "quadrature": 11
+  },
+  "local_forward_trajectories": 14,
+  "minimal_single_stencil_trajectories": 6,
+  "scan_forward_trajectories": 154,
+  "unique_scan_trajectories_if_reused": 122,
+  "direct_root_extra_trajectories": [
+    110,
+    110,
+    110
+  ],
+  "trials": [
+    {
+      "prediction": 0.010222310269561795,
+      "local_seconds": 1.0050842000055127,
+      "scan_seconds": 10.97168459999375,
+      "root": 0.01022131799933753,
+      "root_calls": 5,
+      "root_seconds": 7.905834799981676
+    },
+    {
+      "scan_seconds": 10.960012400057167,
+      "root": 0.01022131799933753,
+      "root_calls": 5,
+      "root_seconds": 7.850623000005726,
+      "prediction": 0.010222310269561795,
+      "local_seconds": 1.0158667999785393
+    },
+    {
+      "prediction": 0.010222310269561795,
+      "local_seconds": 0.9970000999746844,
+      "scan_seconds": 11.335344800027087,
+      "root": 0.01022131799933753,
+      "root_calls": 5,
+      "root_seconds": 7.8436270000529476
+    }
+  ],
+  "medians": {
+    "local_seconds": 1.0050842000055127,
+    "scan_seconds": 10.97168459999375,
+    "root_seconds": 7.850623000005726
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+  },
+  "scope": "Retrospective matched-grid timing, warm cached eigenstates, includes command/setup and propagation; excludes common control training, cold eigensolver setup and independent finer-grid validation. Batched wall time is not proportional to trajectory counts.",
+  "common_training_sweeps": 312,
+  "common_training_recorded_seconds": 11.654336499981582
+}

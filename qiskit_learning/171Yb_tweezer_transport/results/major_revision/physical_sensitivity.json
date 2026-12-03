@@ -1,0 +1,298 @@
+[
+  {
+    "scenario": "nominal",
+    "strategy": "nominal",
+    "risk": 0.0002113212093078865,
+    "parameters": {},
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5504932327512506e-13,
+    "final_edge_population": 3.861576131226467e-26
+  },
+  {
+    "scenario": "nominal",
+    "strategy": "robust",
+    "risk": 7.885073372323554e-05,
+    "parameters": {},
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.523847880160247e-13,
+    "final_edge_population": 3.651899364956409e-26
+  },
+  {
+    "scenario": "depth_0.8",
+    "strategy": "nominal",
+    "risk": 0.1577278898454477,
+    "parameters": {
+      "depth_scale": 0.8
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5837999234900053e-13,
+    "final_edge_population": 4.572872856043652e-25
+  },
+  {
+    "scenario": "depth_0.8",
+    "strategy": "robust",
+    "risk": 0.043929315757905395,
+    "parameters": {
+      "depth_scale": 0.8
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5282887722587475e-13,
+    "final_edge_population": 4.706994323813808e-25
+  },
+  {
+    "scenario": "depth_1.2",
+    "strategy": "nominal",
+    "risk": 0.017775535558623705,
+    "parameters": {
+      "depth_scale": 1.2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.4727776210274897e-13,
+    "final_edge_population": 5.875176469532176e-27
+  },
+  {
+    "scenario": "depth_1.2",
+    "strategy": "robust",
+    "risk": 0.0036112469009487573,
+    "parameters": {
+      "depth_scale": 1.2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5638159090467525e-13,
+    "final_edge_population": 5.851613068593088e-27
+  },
+  {
+    "scenario": "waist_0.8",
+    "strategy": "nominal",
+    "risk": 0.0018134260095770043,
+    "parameters": {
+      "waist_scale": 0.8
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.559375016948252e-13,
+    "final_edge_population": 2.2118868793390733e-26
+  },
+  {
+    "scenario": "waist_0.8",
+    "strategy": "robust",
+    "risk": 0.11834269812573894,
+    "parameters": {
+      "waist_scale": 0.8
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.708144902248023e-13,
+    "final_edge_population": 2.0228355679230568e-26
+  },
+  {
+    "scenario": "waist_1.2",
+    "strategy": "nominal",
+    "risk": 0.44148436218744475,
+    "parameters": {
+      "waist_scale": 1.2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.6570746431152656e-13,
+    "final_edge_population": 7.399094771175837e-25
+  },
+  {
+    "scenario": "waist_1.2",
+    "strategy": "robust",
+    "risk": 0.20038469946051451,
+    "parameters": {
+      "waist_scale": 1.2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5438318946034997e-13,
+    "final_edge_population": 7.668038696899934e-25
+  },
+  {
+    "scenario": "bandwidth_0.5",
+    "strategy": "nominal",
+    "risk": 0.5879895251764633,
+    "parameters": {
+      "bandwidth": 0.5
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.6570746431152656e-13,
+    "final_edge_population": 4.3291002271204435e-26
+  },
+  {
+    "scenario": "bandwidth_0.5",
+    "strategy": "robust",
+    "risk": 0.7127578268175085,
+    "parameters": {
+      "bandwidth": 0.5
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.68816088780477e-13,
+    "final_edge_population": 4.422926664244315e-26
+  },
+  {
+    "scenario": "bandwidth_1",
+    "strategy": "nominal",
+    "risk": 0.027183093956588827,
+    "parameters": {
+      "bandwidth": 1
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5704772471945034e-13,
+    "final_edge_population": 4.059650992746629e-26
+  },
+  {
+    "scenario": "bandwidth_1",
+    "strategy": "robust",
+    "risk": 0.054902345208624054,
+    "parameters": {
+      "bandwidth": 1
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5926817076870066e-13,
+    "final_edge_population": 3.821019951813422e-26
+  },
+  {
+    "scenario": "bandwidth_2",
+    "strategy": "nominal",
+    "risk": 0.0002113212093078865,
+    "parameters": {
+      "bandwidth": 2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5504932327512506e-13,
+    "final_edge_population": 3.861576131226467e-26
+  },
+  {
+    "scenario": "bandwidth_2",
+    "strategy": "robust",
+    "risk": 7.885073372323554e-05,
+    "parameters": {
+      "bandwidth": 2
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.523847880160247e-13,
+    "final_edge_population": 3.651899364956409e-26
+  },
+  {
+    "scenario": "bandwidth_4",
+    "strategy": "nominal",
+    "risk": 0.000815162938175973,
+    "parameters": {
+      "bandwidth": 4
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.490541189421492e-13,
+    "final_edge_population": 4.240150339806166e-26
+  },
+  {
+    "scenario": "bandwidth_4",
+    "strategy": "robust",
+    "risk": 0.001853878690782078,
+    "parameters": {
+      "bandwidth": 4
+    },
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5016434196677437e-13,
+    "final_edge_population": 4.221627488254784e-26
+  },
+  {
+    "scenario": "static_in_preparation_and_transport",
+    "strategy": "nominal",
+    "risk": 0.0002113212093078865,
+    "interpretation": "Initial state is actual ground",
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.5504932327512506e-13,
+    "final_edge_population": 3.861576131226467e-26
+  },
+  {
+    "scenario": "static_in_preparation_and_transport",
+    "strategy": "robust",
+    "risk": 7.885073372323554e-05,
+    "interpretation": "Initial state is actual ground",
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.523847880160247e-13,
+    "final_edge_population": 3.651899364956409e-26
+  },
+  {
+    "scenario": "transport_only_depth_quench",
+    "strategy": "nominal",
+    "risk": 0.00021612209147958735,
+    "interpretation": "Initial nominal ground, sudden depth error at t=0, final target actual ground",
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.539391002504999e-13,
+    "final_edge_population": 2.776087523559438e-26
+  },
+  {
+    "scenario": "transport_only_depth_quench",
+    "strategy": "robust",
+    "risk": 8.212596895167691e-05,
+    "interpretation": "Initial nominal ground, sudden depth error at t=0, final target actual ground",
+    "n": 1024,
+    "steps": 2400,
+    "margin": 32,
+    "dt": 0.005,
+    "norm_error": 3.568256801145253e-13,
+    "final_edge_population": 2.7743778479320656e-26
+  }
+]

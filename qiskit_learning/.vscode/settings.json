@@ -1,0 +1,32 @@
+{
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.outDir": "%DIR%/out",
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+  "latex-workshop.latex.recipe.default": "PDFLaTeX × 2",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "PDFLaTeX × 2",
+      "tools": ["pdflatex", "pdflatex"]
+    },
+    {
+      "name": "XeLaTeX × 2",
+      "tools": ["xelatex", "xelatex"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": ["-interaction=nonstopmode", "-synctex=1", "-output-directory=%OUTDIR%", "%DOC%"]
+    },
+    {
+      "name": "xelatex",
+      "command": "xelatex",
+      "args": ["-interaction=nonstopmode", "-synctex=1", "-output-directory=%OUTDIR%", "%DOC%"]
+    }
+  ],
+  "files.exclude": {
+    "**/out": true
+  }
+}

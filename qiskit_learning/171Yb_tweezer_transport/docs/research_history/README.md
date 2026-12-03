@@ -1,0 +1,3 @@
+# Research history excluded from the formal supplement
+
+The original excluded section is preserved in excluded_historical_supplement.tex. It references the existing files results/figures/fig2.png, fig3.png, fig4.png, fig5.png, fig6.png, fig9.png and fig11.png. These records document superseded pilot assumptions, same-iteration comparisons and unresolved external-data replay; they are not figures of the final supplementary manuscript or evidence for the main superiority claims. The underlying source and results remain in this release for provenance. No external author code is redistributed or executed by the current reproduction entry point.

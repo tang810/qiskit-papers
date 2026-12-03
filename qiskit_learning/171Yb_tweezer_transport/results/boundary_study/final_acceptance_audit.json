@@ -1,0 +1,11 @@
+{
+  "public_scope_audit_passed": true,
+  "failures": [],
+  "primary_searches": 96,
+  "refined_points": 12,
+  "comparison_entries": 24,
+  "verified_uniform_crossover": 0.011630893368439754,
+  "author_2024_full_reproduction_passed": false,
+  "author_2024_status": "UNRESOLVED: source login required; public archive replay discrepancies preserved",
+  "scope": "User-authorized public verifiable work; no first-priority or global-optimality acceptance inferred"
+}

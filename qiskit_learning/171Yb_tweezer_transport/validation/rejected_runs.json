@@ -1,0 +1,37 @@
+[
+  {
+    "duration": 8.0,
+    "strategy": "robust_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 6.426011845430768,
+      "acceleration_max": 7.464631513440911,
+      "feasible": false
+    },
+    "harmonic_excitation": 0.002227920401739742,
+    "harmonic_fidelity": 0.9977745595708495,
+    "holdout_mean_error": 0.012217634831798614,
+    "holdout_mean_error_ci95": [
+      0.009900464767299083,
+      0.014788232704123848
+    ],
+    "holdout_tail10_mean": 0.04502874192210923,
+    "worst_sample_error": 0.07718626644364746,
+    "gaussian": {
+      "ground_fidelity": 0.9929005783687213,
+      "state_preserving_fidelity": 0.9929005783687213,
+      "bound_survival": 1.000000000000316,
+      "mean_norm": 1.0000000000003202,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003202
+      ],
+      "max_edge_population": 2.136235582605269e-29,
+      "absorbed_probability": [
+        -3.2018832030189515e-13
+      ]
+    }
+  }
+]

@@ -1,0 +1,1326 @@
+[
+  {
+    "T": 8.0,
+    "bw": 0.5,
+    "record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 0.5,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0015379687027798905,
+      "iterations": 32,
+      "objective_calls": 36,
+      "scenario_propagations": 36,
+      "seconds": 2.4483666999731213,
+      "coeff": [
+        0.17158531663451507,
+        -0.20350035768106384,
+        0.5,
+        0.28835235593285935,
+        0.49999999999999045,
+        -0.35223016051797557
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 3.3963870439892574,
+        "amax": 3.31099019240666,
+        "qmin": 0.0,
+        "qmax": 16.440873124720916
+      },
+      "start_mode": "constrained harmonic warm start",
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9984622255508679,
+        "error": 0.0015377744491320566,
+        "norm": 1.0000000000003493,
+        "edge": 6.000849447438731e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9984622255508679,
+          "error": 0.0015377744491320566,
+          "norm": 1.0000000000003493,
+          "edge": 6.000849447438731e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 0.001537774450020457,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 5.383471446407384e-13,
+        "final_edge_population": 3.189911155644764e-26,
+        "absolute_change_from_finest": 2.365855977792819e-08
+      },
+      {
+        "error": 0.001537774449138496,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 3.426148253993233e-13,
+        "final_edge_population": 4.011492074495465e-26,
+        "absolute_change_from_finest": 2.3657677816757428e-08
+      },
+      {
+        "error": 0.0015377744495842505,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 1.0258460747536446e-13,
+        "final_edge_population": 6.32397338444065e-26,
+        "absolute_change_from_finest": 2.3658123571301815e-08
+      },
+      {
+        "error": 0.0015377507914617894,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0016666666666666668,
+        "norm_error": 2.8976820942716586e-13,
+        "final_edge_population": 6.303779828231441e-26,
+        "absolute_change_from_finest": 1.1102230246251565e-15
+      },
+      {
+        "error": 0.0015377507914606792,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0016666666666666668,
+        "norm_error": 2.864375403532904e-13,
+        "final_edge_population": 2.411784578534574e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 8.0,
+    "bw": 1.0,
+    "record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 1.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0010571467085572772,
+      "iterations": 44,
+      "objective_calls": 48,
+      "scenario_propagations": 48,
+      "seconds": 3.1905944000463933,
+      "coeff": [
+        0.05563253762333705,
+        -0.2017034647972965,
+        0.2527710896541495,
+        -0.5,
+        0.12326250945645928,
+        -0.4999999999999996
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.947080229537491,
+        "amax": 3.3109319386992464,
+        "qmin": 0.0,
+        "qmax": 15.924332814259744
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9989426547395526,
+        "error": 0.0010573452604474287,
+        "norm": 1.0000000000003348,
+        "edge": 5.866875190664729e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9989426547395526,
+          "error": 0.0010573452604474287,
+          "norm": 1.0000000000003348,
+          "edge": 5.866875190664729e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 0.0010573452613281686,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 5.451195050909519e-13,
+        "final_edge_population": 3.310962002133081e-26,
+        "absolute_change_from_finest": 2.448116698250402e-08
+      },
+      {
+        "error": 0.0010573452604414335,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 3.4083846855992306e-13,
+        "final_edge_population": 2.52890969513138e-26,
+        "absolute_change_from_finest": 2.448205371763379e-08
+      },
+      {
+        "error": 0.0010573452608945155,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 1.1268763699945339e-13,
+        "final_edge_population": 5.722695394600009e-26,
+        "absolute_change_from_finest": 2.448160063561744e-08
+      },
+      {
+        "error": 0.0010573697425153572,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0016666666666666668,
+        "norm_error": 3.111955138024314e-13,
+        "final_edge_population": 5.74021008345432e-26,
+        "absolute_change_from_finest": 2.020605904817785e-14
+      },
+      {
+        "error": 0.0010573697424951511,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0016666666666666668,
+        "norm_error": 2.893241202173158e-13,
+        "final_edge_population": 1.9112125016696014e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 8.0,
+    "bw": 2.0,
+    "record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0018641616068936218,
+      "iterations": 37,
+      "objective_calls": 42,
+      "scenario_propagations": 42,
+      "seconds": 2.723750199889764,
+      "coeff": [
+        0.019354058919341,
+        -0.24808785917853182,
+        -0.11914912145844649,
+        -0.5,
+        0.5,
+        -0.49999999999999983
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.8274512616697223,
+        "amax": 3.017134747637651,
+        "qmin": 0.0,
+        "qmax": 15.92433281427144
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9981353121200274,
+        "error": 0.0018646878799726263,
+        "norm": 1.0000000000003406,
+        "edge": 5.607274018808842e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9981353121200274,
+          "error": 0.0018646878799726263,
+          "norm": 1.0000000000003406,
+          "edge": 5.607274018808842e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 0.0018646878808654677,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 5.518918655411653e-13,
+        "final_edge_population": 3.3971747481923166e-26,
+        "absolute_change_from_finest": 6.466599800081241e-08
+      },
+      {
+        "error": 0.0018646878799719602,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 3.4150460237469815e-13,
+        "final_edge_population": 2.4663959543225014e-26,
+        "absolute_change_from_finest": 6.466689150830263e-08
+      },
+      {
+        "error": 0.0018646878804351452,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 1.2256862191861728e-13,
+        "final_edge_population": 5.1224145298593404e-26,
+        "absolute_change_from_finest": 6.466642832325675e-08
+      },
+      {
+        "error": 0.001864752546915649,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0016666666666666668,
+        "norm_error": 3.29625216011209e-13,
+        "final_edge_population": 5.127234361703864e-26,
+        "absolute_change_from_finest": 5.218048215738236e-14
+      },
+      {
+        "error": 0.0018647525468634685,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0016666666666666668,
+        "norm_error": 2.7566837701442637e-13,
+        "final_edge_population": 1.5250403098831777e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 8.0,
+    "bw": 4.0,
+    "record": {
+      "duration": 8.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 4.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 0.0025029543598363846,
+      "iterations": 27,
+      "objective_calls": 32,
+      "scenario_propagations": 32,
+      "seconds": 2.1465620999224484,
+      "coeff": [
+        0.008519286958605345,
+        -0.25833042609598617,
+        -0.1490179228254235,
+        -0.4999999999999999,
+        0.4225981543339654,
+        -0.4999999999999997
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.7890671220598406,
+        "amax": 2.845402154047494,
+        "qmin": 0.0,
+        "qmax": 15.924332814268968
+      },
+      "start_mode": "constrained harmonic warm start",
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9974962662413531,
+        "error": 0.0025037337586468755,
+        "norm": 1.0000000000003442,
+        "edge": 5.70454880041299e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9974962662413531,
+          "error": 0.0025037337586468755,
+          "norm": 1.0000000000003442,
+          "edge": 5.70454880041299e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 0.0025037337595428255,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 5.517808432387028e-13,
+        "final_edge_population": 3.375240054422076e-26,
+        "absolute_change_from_finest": 9.571922054973925e-08
+      },
+      {
+        "error": 0.0025037337586508723,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 3.4017233474514796e-13,
+        "final_edge_population": 2.675300937777808e-26,
+        "absolute_change_from_finest": 9.572011250291723e-08
+      },
+      {
+        "error": 0.0025037337591201636,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.0033333333333333335,
+        "norm_error": 1.3078427230084344e-13,
+        "final_edge_population": 4.1043181005338685e-26,
+        "absolute_change_from_finest": 9.571964321164472e-08
+      },
+      {
+        "error": 0.0025038294788390925,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0016666666666666668,
+        "norm_error": 3.476108290101365e-13,
+        "final_edge_population": 4.1062020419369934e-26,
+        "absolute_change_from_finest": 7.571721027943568e-14
+      },
+      {
+        "error": 0.0025038294787633752,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0016666666666666668,
+        "norm_error": 2.7045032879868813e-13,
+        "final_edge_population": 1.1818638772079005e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 10.0,
+    "bw": 0.5,
+    "record": {
+      "duration": 10.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 0.5,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 5.828383809802773e-06,
+      "iterations": 24,
+      "objective_calls": 28,
+      "scenario_propagations": 28,
+      "seconds": 1.8488563001155853,
+      "coeff": [
+        0.10345990423719308,
+        0.019005898330438337,
+        0.3582451217165074,
+        0.41765733415012063,
+        0.3024056031825013,
+        0.19112474634879367
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 3.054457343542083,
+        "amax": 1.8653211918717716,
+        "qmin": 0.0,
+        "qmax": 16.684269523982728
+      },
+      "start_mode": "constrained harmonic warm start",
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999941683001895,
+        "error": 5.831699810499025e-06,
+        "norm": 1.0000000000003626,
+        "edge": 6.396751221037537e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999941683001895,
+          "error": 5.831699810499025e-06,
+          "norm": 1.0000000000003626,
+          "edge": 6.396751221037537e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 5.831700680469787e-06,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 5.064837438339964e-13,
+        "final_edge_population": 3.178400142442937e-26,
+        "absolute_change_from_finest": 5.635304445306133e-10
+      },
+      {
+        "error": 5.8316998067242665e-06,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 3.6637359812630166e-13,
+        "final_edge_population": 4.222699601972271e-26,
+        "absolute_change_from_finest": 5.644041900509933e-10
+      },
+      {
+        "error": 5.831700286784702e-06,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 1.1357581541915351e-13,
+        "final_edge_population": 6.559211321929162e-26,
+        "absolute_change_from_finest": 5.639241296151454e-10
+      },
+      {
+        "error": 5.832264185157143e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.3925306180672123e-13,
+        "final_edge_population": 6.577656049769049e-26,
+        "absolute_change_from_finest": 2.5757174171303632e-14
+      },
+      {
+        "error": 5.8322642109143175e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.6401103525586223e-13,
+        "final_edge_population": 7.730787032493172e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 10.0,
+    "bw": 1.0,
+    "record": {
+      "duration": 10.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 1.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 2.177028492811317e-06,
+      "iterations": 24,
+      "objective_calls": 28,
+      "scenario_propagations": 28,
+      "seconds": 1.7968800000380725,
+      "coeff": [
+        0.021435533175666967,
+        -0.04474711872827015,
+        0.10785619365936183,
+        -0.3365319204585271,
+        -0.006559240462276613,
+        -0.09608671839330798
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.8457159473319393,
+        "amax": 1.0987236841764059,
+        "qmin": 0.0,
+        "qmax": 15.924332814266238
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999978217877039,
+        "error": 2.178212296088944e-06,
+        "norm": 1.00000000000036,
+        "edge": 6.49927518448631e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999978217877039,
+          "error": 2.178212296088944e-06,
+          "norm": 1.00000000000036,
+          "edge": 6.49927518448631e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 2.1782131645053937e-06,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 5.073719222536965e-13,
+        "final_edge_population": 3.2845443136058683e-26,
+        "absolute_change_from_finest": 2.16400231067837e-10
+      },
+      {
+        "error": 2.1782122974212115e-06,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 3.5837999234900053e-13,
+        "final_edge_population": 3.763275230015849e-26,
+        "absolute_change_from_finest": 2.1726731525006926e-10
+      },
+      {
+        "error": 2.1782127808123164e-06,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 1.2456702336294256e-13,
+        "final_edge_population": 5.716341196954277e-26,
+        "absolute_change_from_finest": 2.1678392414514747e-10
+      },
+      {
+        "error": 2.1784295529680975e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.581268532253489e-13,
+        "final_edge_population": 5.694798367151547e-26,
+        "absolute_change_from_finest": 1.176836406102666e-14
+      },
+      {
+        "error": 2.1784295647364615e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.6856294965682537e-13,
+        "final_edge_population": 8.947953378681125e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 10.0,
+    "bw": 2.0,
+    "record": {
+      "duration": 10.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 5.052416646167401e-07,
+      "iterations": 29,
+      "objective_calls": 35,
+      "scenario_propagations": 35,
+      "seconds": 2.280464200070128,
+      "coeff": [
+        0.0035640770645583067,
+        -0.06889950844474721,
+        0.023879528906616522,
+        -0.5,
+        -0.01605943790350405,
+        -0.16848922410223058
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.766577556303673,
+        "amax": 1.170533240806293,
+        "qmin": 0.0,
+        "qmax": 15.92433281426503
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999994942011157,
+        "error": 5.057988843315542e-07,
+        "norm": 1.00000000000035,
+        "edge": 5.773635204519594e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999994942011157,
+          "error": 5.057988843315542e-07,
+          "norm": 1.00000000000035,
+          "edge": 5.773635204519594e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 5.057997520818702e-07,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 5.170308625679354e-13,
+        "final_edge_population": 3.682603110522997e-26,
+        "absolute_change_from_finest": 1.0732770228116806e-10
+      },
+      {
+        "error": 5.057988827772419e-07,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 3.5127456499139953e-13,
+        "final_edge_population": 3.1821958719374534e-26,
+        "absolute_change_from_finest": 1.0819700690944956e-10
+      },
+      {
+        "error": 5.05799373939908e-07,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 1.389999226830696e-13,
+        "final_edge_population": 5.368921946626351e-26,
+        "absolute_change_from_finest": 1.0770584424335539e-10
+      },
+      {
+        "error": 5.05907096881586e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.8321789358187743e-13,
+        "final_edge_population": 5.378606864746817e-26,
+        "absolute_change_from_finest": 1.709743457922741e-14
+      },
+      {
+        "error": 5.059070797841514e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.639000129533997e-13,
+        "final_edge_population": 1.0062568139234634e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 10.0,
+    "bw": 4.0,
+    "record": {
+      "duration": 10.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 4.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 2.3883949329395193e-07,
+      "iterations": 23,
+      "objective_calls": 28,
+      "scenario_propagations": 28,
+      "seconds": 1.820567199960351,
+      "coeff": [
+        0.0005245061362976819,
+        -0.07601179113967405,
+        0.003531788994148974,
+        -0.5,
+        -0.0028068995698646132,
+        -0.20894653308083366
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.7437294804379064,
+        "amax": 1.1792550051481498,
+        "qmin": 0.0,
+        "qmax": 15.924332814264222
+      },
+      "start_mode": "constrained harmonic warm start",
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999997606481142,
+        "error": 2.393518857557453e-07,
+        "norm": 1.0000000000003528,
+        "edge": 5.910102339233356e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999997606481142,
+          "error": 2.393518857557453e-07,
+          "norm": 1.0000000000003528,
+          "edge": 5.910102339233356e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 2.3935275816899804e-07,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 5.191402863147232e-13,
+        "final_edge_population": 3.206444235590821e-26,
+        "absolute_change_from_finest": 9.391953881277004e-11
+      },
+      {
+        "error": 2.3935188930845896e-07,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 3.4861002973229915e-13,
+        "final_edge_population": 3.2189952747013916e-26,
+        "absolute_change_from_finest": 9.478839935184169e-11
+      },
+      {
+        "error": 2.393523773625006e-07,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.004166666666666667,
+        "norm_error": 1.389999226830696e-13,
+        "final_edge_population": 5.24841631432308e-26,
+        "absolute_change_from_finest": 9.430034531021647e-11
+      },
+      {
+        "error": 2.394467232269548e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.992051051364797e-13,
+        "final_edge_population": 5.22367984059128e-26,
+        "absolute_change_from_finest": 4.551914400963142e-14
+      },
+      {
+        "error": 2.394466777078108e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0020833333333333333,
+        "norm_error": 2.5213164889237305e-13,
+        "final_edge_population": 1.1084007358463774e-26,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 12.0,
+    "bw": 0.5,
+    "record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 0.5,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": false,
+      "message": "Iteration limit reached",
+      "objective": 8.588867108083598e-06,
+      "iterations": 45,
+      "objective_calls": 49,
+      "scenario_propagations": 49,
+      "seconds": 3.1505096000619233,
+      "coeff": [
+        0.1603144050797812,
+        0.03626777275214716,
+        0.299082123701257,
+        -0.5,
+        0.4999999999999928,
+        -0.14429865107781786
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.608174605426209,
+        "amax": 1.451094846961561,
+        "qmin": 0.0,
+        "qmax": 16.042854059000373
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.999991444440078,
+        "error": 8.55555992196333e-06,
+        "norm": 1.0000000000003462,
+        "edge": 6.680479511270842e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.999991444440078,
+          "error": 8.55555992196333e-06,
+          "norm": 1.0000000000003462,
+          "edge": 6.680479511270842e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 8.555560825684871e-06,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 5.566658245470535e-13,
+        "final_edge_population": 2.5704890923634884e-26,
+        "absolute_change_from_finest": 4.0202977613645885e-09
+      },
+      {
+        "error": 8.555559921297196e-06,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 3.4705571749782393e-13,
+        "final_edge_population": 1.5401536819506038e-26,
+        "absolute_change_from_finest": 4.019393373688729e-09
+      },
+      {
+        "error": 8.555560411793728e-06,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 1.4310774787418268e-13,
+        "final_edge_population": 4.924334223702498e-26,
+        "absolute_change_from_finest": 4.019883870221008e-09
+      },
+      {
+        "error": 8.551540477741426e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0025,
+        "norm_error": 2.611244553918368e-13,
+        "final_edge_population": 4.901190312302123e-26,
+        "absolute_change_from_finest": 5.0182080713057076e-14
+      },
+      {
+        "error": 8.551540527923507e-06,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0025,
+        "norm_error": 3.0964120156795616e-13,
+        "final_edge_population": 8.935316166521635e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 12.0,
+    "bw": 1.0,
+    "record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 1.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 7.560543971996125e-07,
+      "iterations": 22,
+      "objective_calls": 26,
+      "scenario_propagations": 26,
+      "seconds": 1.702088100137189,
+      "coeff": [
+        -0.03294808143239412,
+        0.028844183795937343,
+        0.023078955181356824,
+        -0.08036707568672995,
+        0.005141567719772899,
+        -0.034706887241857984
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.5811528765409264,
+        "amax": 0.6632969350069592,
+        "qmin": 0.0,
+        "qmax": 15.924332814266272
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999992442823964,
+        "error": 7.557176036065982e-07,
+        "norm": 1.0000000000003595,
+        "edge": 5.29260880449564e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999992442823964,
+          "error": 7.557176036065982e-07,
+          "norm": 1.0000000000003595,
+          "edge": 5.29260880449564e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 7.55718485567769e-07,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 5.21027665456586e-13,
+        "final_edge_population": 3.274585263292958e-26,
+        "absolute_change_from_finest": 8.977929510933791e-12
+      },
+      {
+        "error": 7.557176051609105e-07,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 3.5771385853422544e-13,
+        "final_edge_population": 2.8316726617598027e-26,
+        "absolute_change_from_finest": 9.85833636946154e-12
+      },
+      {
+        "error": 7.557180750072945e-07,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 1.1146639167236572e-13,
+        "final_edge_population": 4.134464351172775e-26,
+        "absolute_change_from_finest": 9.388489985440174e-12
+      },
+      {
+        "error": 7.557273371538997e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0025,
+        "norm_error": 1.9961809982760315e-13,
+        "final_edge_population": 4.1540652396052376e-26,
+        "absolute_change_from_finest": 1.2634338020234281e-13
+      },
+      {
+        "error": 7.557274634972799e-07,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0025,
+        "norm_error": 3.2385205628315816e-13,
+        "final_edge_population": 8.99918631055959e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 12.0,
+    "bw": 2.0,
+    "record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 2.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 1,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 6.807616914628056e-09,
+      "iterations": 22,
+      "objective_calls": 27,
+      "scenario_propagations": 27,
+      "seconds": 1.7393732001073658,
+      "coeff": [
+        -0.0022263016678441255,
+        0.007936234331142994,
+        0.004860964486500505,
+        -0.16947220464471985,
+        -0.003225888793745806,
+        -0.06922019817143804
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.5093841105624883,
+        "amax": 0.5661632837612451,
+        "qmin": 0.0,
+        "qmax": 15.924332814265684
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999999930420229,
+        "error": 6.9579770833883e-09,
+        "norm": 1.0000000000003493,
+        "edge": 6.346212820235933e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999999930420229,
+          "error": 6.9579770833883e-09,
+          "norm": 1.0000000000003493,
+          "edge": 6.346212820235933e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 6.958862597272741e-09,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 5.353495424742505e-13,
+        "final_edge_population": 2.648480981315899e-26,
+        "absolute_change_from_finest": 4.057421065795097e-11
+      },
+      {
+        "error": 6.95797885974514e-09,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 3.47499806707674e-13,
+        "final_edge_population": 1.730635727448652e-26,
+        "absolute_change_from_finest": 4.1457948185552596e-11
+      },
+      {
+        "error": 6.958454701333494e-09,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 1.2745360322696797e-13,
+        "final_edge_population": 4.7689338204645877e-26,
+        "absolute_change_from_finest": 4.0982106597198253e-11
+      },
+      {
+        "error": 6.999346213731883e-09,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0025,
+        "norm_error": 2.289279876777073e-13,
+        "final_edge_population": 4.786447792255313e-26,
+        "absolute_change_from_finest": 9.059419880941277e-14
+      },
+      {
+        "error": 6.999436807930692e-09,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0025,
+        "norm_error": 3.1807889655510735e-13,
+        "final_edge_population": 8.844243069675252e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  },
+  {
+    "T": 12.0,
+    "bw": 4.0,
+    "record": {
+      "duration": 12.0,
+      "distance": 15.924332814266547,
+      "bandwidth": 4.0,
+      "family": "poly",
+      "robust": false,
+      "seed": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "objective": 1.0683093298879953e-08,
+      "iterations": 13,
+      "objective_calls": 17,
+      "scenario_propagations": 17,
+      "seconds": 1.105641599977389,
+      "coeff": [
+        -0.0006186147036014243,
+        0.005845193437050094,
+        1.4141337551034025e-05,
+        -0.17675900417564328,
+        -0.000513644869794705,
+        -0.07262042420351306
+      ],
+      "audit": {
+        "feasible": true,
+        "vmax": 2.5036942110154095,
+        "amax": 0.5578846769241549,
+        "qmin": 0.0,
+        "qmax": 15.924332814265725
+      },
+      "grid": {
+        "n": 768,
+        "steps": 900
+      },
+      "constraints": {
+        "vmax": 5.308110938088849,
+        "amax": 3.3175693363055307,
+        "qmin": -3.1848665628533097,
+        "qmax": 35.033532191386406
+      },
+      "nominal_refined": {
+        "fidelity": 0.9999999889465663,
+        "error": 1.105343372387324e-08,
+        "norm": 1.0000000000003466,
+        "edge": 6.436715697537245e-26
+      },
+      "training_refined": [
+        {
+          "fidelity": 0.9999999889465663,
+          "error": 1.105343372387324e-08,
+          "norm": 1.0000000000003466,
+          "edge": 6.436715697537245e-26
+        }
+      ]
+    },
+    "runs": [
+      {
+        "error": 1.1054321680248336e-08,
+        "n": 768,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 5.402345237826012e-13,
+        "final_edge_population": 2.451383701320921e-26,
+        "absolute_change_from_finest": 6.890399362191602e-11
+      },
+      {
+        "error": 1.1053437498631524e-08,
+        "n": 1024,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 3.4305891460917337e-13,
+        "final_edge_population": 1.4839368544024905e-26,
+        "absolute_change_from_finest": 6.978817523872749e-11
+      },
+      {
+        "error": 1.1053920445647236e-08,
+        "n": 1536,
+        "steps": 2400,
+        "margin": 32,
+        "dt": 0.005,
+        "norm_error": 1.3933298959045715e-13,
+        "final_edge_population": 4.585638394308367e-26,
+        "absolute_change_from_finest": 6.930522822301555e-11
+      },
+      {
+        "error": 1.1123148624392343e-08,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 32,
+        "dt": 0.0025,
+        "norm_error": 2.4091839634365897e-13,
+        "final_edge_population": 4.6010099122278995e-26,
+        "absolute_change_from_finest": 7.704947790898586e-14
+      },
+      {
+        "error": 1.1123225673870252e-08,
+        "n": 1536,
+        "steps": 4800,
+        "margin": 48,
+        "dt": 0.0025,
+        "norm_error": 3.164135620181696e-13,
+        "final_edge_population": 8.994712674161518e-27,
+        "absolute_change_from_finest": 0.0
+      }
+    ]
+  }
+]

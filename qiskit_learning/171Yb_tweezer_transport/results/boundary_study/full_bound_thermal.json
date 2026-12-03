@@ -1,0 +1,164 @@
+[
+  {
+    "strategy": "nominal",
+    "temperature_uK": 0.2,
+    "cutoff": 16,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.9999996623082844,
+    "bound_survival": 1.0000000000003615,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 0.2,
+    "cutoff": 32,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.9999996623082844,
+    "bound_survival": 1.0000000000003615,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 0.2,
+    "cutoff": 101,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.9999996623082844,
+    "bound_survival": 1.0000000000003615,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 2.0,
+    "cutoff": 16,
+    "coverage": 0.9999844598623931,
+    "same_state_fidelity": 0.9937501316811799,
+    "bound_survival": 1.0000000000003826,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 2.0,
+    "cutoff": 32,
+    "coverage": 0.9999999991902891,
+    "same_state_fidelity": 0.9937361098933473,
+    "bound_survival": 1.0000000000003824,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 2.0,
+    "cutoff": 101,
+    "coverage": 1.0000000000000002,
+    "same_state_fidelity": 0.9937361091025123,
+    "bound_survival": 0.9999999999998767,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 10.0,
+    "cutoff": 16,
+    "coverage": 0.8792893975279432,
+    "same_state_fidelity": 0.8113151735793818,
+    "bound_survival": 1.000000000000433,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 10.0,
+    "cutoff": 32,
+    "coverage": 0.9808904523800855,
+    "same_state_fidelity": 0.7348756799026253,
+    "bound_survival": 1.0000000000004392,
+    "bound_count": 101
+  },
+  {
+    "strategy": "nominal",
+    "temperature_uK": 10.0,
+    "cutoff": 101,
+    "coverage": 1.0000000000000002,
+    "same_state_fidelity": 0.7211214091541644,
+    "bound_survival": 0.9975257851267044,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 0.2,
+    "cutoff": 16,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.999932288747861,
+    "bound_survival": 1.0000000000003584,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 0.2,
+    "cutoff": 32,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.999932288747861,
+    "bound_survival": 1.0000000000003584,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 0.2,
+    "cutoff": 101,
+    "coverage": 0.9999999999999997,
+    "same_state_fidelity": 0.999932288747861,
+    "bound_survival": 1.0000000000003584,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 2.0,
+    "cutoff": 16,
+    "coverage": 0.9999844598623931,
+    "same_state_fidelity": 0.9991449911603667,
+    "bound_survival": 1.0000000000003755,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 2.0,
+    "cutoff": 32,
+    "coverage": 0.9999999991902891,
+    "same_state_fidelity": 0.999132494568684,
+    "bound_survival": 1.0000000000003755,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 2.0,
+    "cutoff": 101,
+    "coverage": 1.0000000000000002,
+    "same_state_fidelity": 0.9991324937739957,
+    "bound_survival": 1.0000000000002842,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 10.0,
+    "cutoff": 16,
+    "coverage": 0.8792893975279432,
+    "same_state_fidelity": 0.9470482597269934,
+    "bound_survival": 1.000000000000429,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 10.0,
+    "cutoff": 32,
+    "coverage": 0.9808904523800855,
+    "same_state_fidelity": 0.8597104439906331,
+    "bound_survival": 1.000000000000437,
+    "bound_count": 101
+  },
+  {
+    "strategy": "robust",
+    "temperature_uK": 10.0,
+    "cutoff": 101,
+    "coverage": 1.0000000000000002,
+    "same_state_fidelity": 0.843626832970982,
+    "bound_survival": 0.9980979815296804,
+    "bound_count": 101
+  }
+]

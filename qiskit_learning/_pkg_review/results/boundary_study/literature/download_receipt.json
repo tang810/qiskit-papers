@@ -1,0 +1,10 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.12526758",
+  "archive_url": "https://zenodo.org/api/records/12526758/files/data_transport.zip/content",
+  "filename": "Pagano2024_data_transport.zip",
+  "bytes": 23646664,
+  "md5_expected_and_verified": "a31c7f926305411562f85e32b32e4ac0",
+  "access_date": "2026-10-29",
+  "source_code_status": "Linked GitLab repository redirects to sign-in; API 404. No authentication attempted.",
+  "redistribution": "External archive omitted from compact deliverable; reproduction script fetches and verifies it. Independent results and source attribution included."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "total_time_us": 19.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 1,
+    "expected_error": 0.014506419030576923,
+    "error": 0.08430052118576853,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 19.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 4,
+    "expected_error": 0.014506419030576923,
+    "error": 0.04310618882560679,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 19.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 1,
+    "expected_error": 0.014506419030576923,
+    "error": 0.09579589317961568,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 19.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 4,
+    "expected_error": 0.014506419030576923,
+    "error": 0.05084765088284459,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 25.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 1,
+    "expected_error": 9.535603525349381e-05,
+    "error": 0.010519954332849857,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 25.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 4,
+    "expected_error": 9.535603525349381e-05,
+    "error": 0.0057867575543343215,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 25.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 1,
+    "expected_error": 9.535603525349381e-05,
+    "error": 0.01288064641583173,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 25.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 4,
+    "expected_error": 9.535603525349381e-05,
+    "error": 0.007253090477047612,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 31.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 1,
+    "expected_error": 5.095767786261818e-06,
+    "error": 0.002115879133953462,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 31.0,
+    "mass_kg": 1.46e-25,
+    "subdivision": 4,
+    "expected_error": 5.095767786261818e-06,
+    "error": 0.002480241839933513,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 31.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 1,
+    "expected_error": 5.095767786261818e-06,
+    "error": 0.0026943582506166277,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  },
+  {
+    "total_time_us": 31.0,
+    "mass_kg": 1.461274378608e-25,
+    "subdivision": 4,
+    "expected_error": 5.095767786261818e-06,
+    "error": 0.0031035252853878967,
+    "convention": "Each archived pulse entry held for total_time/number_entries; 10us hold average"
+  }
+]

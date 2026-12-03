@@ -1,0 +1,98 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(supplement.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(iopjournal.cls
+Document Class: iopjournal 2024/01/31 IOP Publishing journal article LaTeX temp
+late
+
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\fancyhdr.sty) (D:\MiKTeX\tex/latex/xcolor\xcolor.sty
+(D:\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(D:\MiKTeX\tex/latex/graphics-def\pdftex.def)
+(D:\MiKTeX\tex/latex/graphics\mathcolor.ltx))
+(D:\MiKTeX\tex/latex/graphics\graphicx.sty
+(D:\MiKTeX\tex/latex/graphics\keyval.sty)
+(D:\MiKTeX\tex/latex/graphics\graphics.sty
+(D:\MiKTeX\tex/latex/graphics\trig.sty)
+(D:\MiKTeX\tex/latex/graphics-cfg\graphics.cfg)))
+(D:\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(D:\MiKTeX\tex/latex/base\size12.clo))
+(D:\MiKTeX\tex/latex/hyperref\hyperref.sty
+(D:\MiKTeX\tex/generic/iftex\iftex.sty)
+(D:\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)
+(D:\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty)
+(D:\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+(D:\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(D:\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+(D:\MiKTeX\tex/generic/infwarerr\infwarerr.sty)))
+(D:\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(D:\MiKTeX\tex/latex/hyperref\nameref.sty
+(D:\MiKTeX\tex/latex/refcount\refcount.sty)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\gettitlestring.sty
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\kvoptions.sty))) (D:\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\stringenc.sty) (D:\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\intcalc.sty) (D:\MiKTeX\tex/latex/hyperref\puenc.def)
+(D:\MiKTeX\tex/latex/url\url.sty)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\bitset.sty
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\bigintcalc.sty))) (D:\MiKTeX\tex/latex/hyperref\hpdftex.def
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\rerunfilecheck.sty (D:\MiKTeX\tex/latex/base\atveryend-ltx.sty)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\depe
+ndencies\uniquecounter.sty)))) (D:\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(D:\MiKTeX\tex/latex/amsmath\amstext.sty
+(D:\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(D:\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(D:\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(D:\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(D:\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+(D:\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(D:\MiKTeX\tex/latex/tools\longtable.sty)
+(D:\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def)
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\supp
+lement.aux) (D:\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (D:\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+(D:\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg))
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <18> not available
+(Font)              size <17.28> substituted on input line 17.
+
+
+LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <18> not available
+(Font)              size <17.28> substituted on input line 17.
+
+(D:\MiKTeX\tex/latex/amsfonts\umsa.fd) (D:\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1{D:/MiKTeXData/fonts/map/pdftex/pdftex.map}] (revision_tables/starts.tex
+ignored error: Infinite glue shrinkage found in box being split [2])
+(revision_tables/tails.tex) [3] (revision_tables/paired_full.tex)
+ignored error: Infinite glue shrinkage found in box being split [4]
+(revision_tables/crossings.tex [5]) (revision_tables/curvature_full.tex)
+ignored error: Infinite glue shrinkage found in box being split [6]
+(revision_tables/holdout_full.tex) [7] (revision_tables/convergence.tex
+[8]
+ignored error: Infinite glue shrinkage found in box being split [9])
+(revision_tables/thermal.tex
+ignored error: Infinite glue shrinkage found in box being split [10]) [11]
+[12] [13]
+(D:\ferrite\qiskit_learning\171Yb_tweezer_transport\results\typeset_checks\supp
+lement.aux)
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 0.72pt have occurred.
+
+ )
+pdfTeX warning: \pdfdraftmode enabled, not changing output pdf
+Transcript written on D:\ferrite\qiskit_learning\171Yb_tweezer_transport\result
+s\typeset_checks\supplement.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

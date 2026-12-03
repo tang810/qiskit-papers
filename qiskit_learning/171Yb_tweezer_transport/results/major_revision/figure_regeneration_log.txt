@@ -1,0 +1,15 @@
+{
+  "parameter_tasks": 36,
+  "evaluated_pairs": 32,
+  "crossing_pairs": 15,
+  "unresolved_pairs": 4,
+  "root_checks": 6,
+  "max_root_refinement_shift": 0.001696865770354309,
+  "equal_budget_searches": 60,
+  "test_scenarios": 64,
+  "starts_per_setting": 5,
+  "convergence_tasks": 12,
+  "convergence_rows": 60,
+  "thermal_boxes": 6,
+  "disclaimer": "Statistics and region maps are conditional on the specified finite local-search library and uncertainty model"
+}

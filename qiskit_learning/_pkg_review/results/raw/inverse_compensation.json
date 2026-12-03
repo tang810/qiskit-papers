@@ -1,0 +1,212 @@
+[
+  {
+    "duration": 8.0,
+    "bandwidth": 0.5,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 19.565143602233274,
+      "velocity_max": 6.505149411550315,
+      "acceleration_max": 7.965869404095404,
+      "feasible": false
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.8891314154947578,
+    "max_actual_minus_ideal": 5.899061170988595e-06
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 1.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 17.019974548893487,
+      "velocity_max": 4.3368862752490855,
+      "acceleration_max": 4.63585520013533,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.8891314154940209,
+    "max_actual_minus_ideal": 6.273145668145297e-06
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 16.15485921199801,
+      "velocity_max": 3.4857386052043133,
+      "acceleration_max": 3.1383537640637837,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.8891314154926392,
+    "max_actual_minus_ideal": 7.0883020439893585e-06
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 4.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.956709495158906,
+      "velocity_max": 3.2324459668446437,
+      "acceleration_max": 2.5969327417309396,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.889131415488047,
+    "max_actual_minus_ideal": 8.977684179400924e-06
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 8.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.927590960644475,
+      "velocity_max": 3.1697568506356744,
+      "acceleration_max": 2.4461541373677065,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.8891314154698194,
+    "max_actual_minus_ideal": 1.35759535428992e-05
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 0.5,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 17.189180077171432,
+      "velocity_max": 3.1294624415947325,
+      "acceleration_max": 1.2528161950342565,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9964477719775509,
+    "max_actual_minus_ideal": 4.189636355622639e-06
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 16.17645843026567,
+      "velocity_max": 2.7491715565815866,
+      "acceleration_max": 0.8386706360219431,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9964477719775573,
+    "max_actual_minus_ideal": 4.997420045782519e-06
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.961145651922408,
+      "velocity_max": 2.6351946121302205,
+      "acceleration_max": 0.7130570171176576,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9964477719774955,
+    "max_actual_minus_ideal": 7.0180628108929e-06
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 4.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.92831125057579,
+      "velocity_max": 2.604781968326897,
+      "acceleration_max": 0.6890727340591596,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9964477719770889,
+    "max_actual_minus_ideal": 1.1784275119275378e-05
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 8.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924674499474072,
+      "velocity_max": 2.597036725842461,
+      "acceleration_max": 0.6842424477371267,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9964477719753867,
+    "max_actual_minus_ideal": 2.214438112257966e-05
+  },
+  {
+    "duration": 20.0,
+    "bandwidth": 0.5,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 16.28775741999474,
+      "velocity_max": 2.216476317246787,
+      "acceleration_max": 0.481112945201545,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9999988030829867,
+    "max_actual_minus_ideal": 6.959192128785929e-06
+  },
+  {
+    "duration": 20.0,
+    "bandwidth": 1.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.957074337260199,
+      "velocity_max": 2.0176769216190493,
+      "acceleration_max": 0.39163460885163204,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9999988030829863,
+    "max_actual_minus_ideal": 8.978456594643802e-06
+  },
+  {
+    "duration": 20.0,
+    "bandwidth": 2.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.927284060469885,
+      "velocity_max": 1.9600441399125756,
+      "acceleration_max": 0.36719583977600223,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9999988030829858,
+    "max_actual_minus_ideal": 1.3562356828700217e-05
+  },
+  {
+    "duration": 20.0,
+    "bandwidth": 4.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.9245791837012,
+      "velocity_max": 1.9449444598533105,
+      "acceleration_max": 0.36114756562568573,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9999988030829907,
+    "max_actual_minus_ideal": 2.382327700622966e-05
+  },
+  {
+    "duration": 20.0,
+    "bandwidth": 8.0,
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924351256369505,
+      "velocity_max": 1.941121750247543,
+      "acceleration_max": 0.3596704828304098,
+      "feasible": true
+    },
+    "harmonic_fidelity": 1.0,
+    "gaussian_fidelity": 0.9999988030829832,
+    "max_actual_minus_ideal": 4.562320979140111e-05
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "scale": 0.5,
+    "T": 12.0,
+    "bw": 2.0,
+    "coarse_root": 0.009004631065368253,
+    "refined_root": 0.009000915256719694,
+    "relative_shift": 0.0004128256452348145,
+    "quadrature_difference": 1.1140360757861198e-15,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.009005175946208996,
+    "prediction_relative_error": 0.00047336180463654494
+  },
+  {
+    "scale": 0.5,
+    "T": 16.0,
+    "bw": 0.5,
+    "coarse_root": 0.0277429135289598,
+    "refined_root": 0.027734807213615827,
+    "relative_shift": 0.0002922794913099056,
+    "quadrature_difference": 6.616343757592791e-16,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.027690752075022366,
+    "prediction_relative_error": 0.0015884422146562767
+  },
+  {
+    "scale": 1.0,
+    "T": 12.0,
+    "bw": 2.0,
+    "coarse_root": 0.011630249700564687,
+    "refined_root": 0.011630784347070799,
+    "relative_shift": 4.59682245116285e-05,
+    "quadrature_difference": 5.86445378613883e-17,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.011632083723717416,
+    "prediction_relative_error": 0.00011171874637531773
+  },
+  {
+    "scale": 1.0,
+    "T": 16.0,
+    "bw": 4.0,
+    "coarse_root": 0.01080294980838243,
+    "refined_root": 0.010806748108811532,
+    "relative_shift": 0.0003514748739267587,
+    "quadrature_difference": 3.5748400852069146e-16,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.010794844665761734,
+    "prediction_relative_error": 0.0011014824191278316
+  },
+  {
+    "scale": 2.0,
+    "T": 12.0,
+    "bw": 2.0,
+    "coarse_root": 0.018124888511857146,
+    "refined_root": 0.01813061623507439,
+    "relative_shift": 0.0003159144257966831,
+    "quadrature_difference": 1.9719265825259014e-16,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.01812997612416636,
+    "prediction_relative_error": 3.530552407758966e-05
+  },
+  {
+    "scale": 2.0,
+    "T": 16.0,
+    "bw": 4.0,
+    "coarse_root": 0.07893809009611787,
+    "refined_root": 0.07907226511617789,
+    "relative_shift": 0.001696865770354309,
+    "quadrature_difference": 2.589676181287935e-16,
+    "n": 1024,
+    "steps": 2400,
+    "prediction": 0.1747058508025265,
+    "prediction_relative_error": 1.209445379436618
+  }
+]

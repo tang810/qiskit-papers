@@ -1,0 +1,109 @@
+{
+  "rabi": {
+    "kind": "rabi",
+    "source": "synthetic_digital_twin",
+    "qc": {
+      "status": "accepted",
+      "failed_fraction": 0.0,
+      "min_shots": 400,
+      "reasons": []
+    },
+    "input_sha256": "ef6442c9f73ee9f5c298c7ec2f82b064e5768b2248df5a648b3b217eba30f90e",
+    "hardware_control": "disabled",
+    "recommendation": "continue_calibration",
+    "fit": {
+      "rabi_frequency_mhz": {
+        "value": 0.08183616481069912,
+        "std": 0.000189782005450691
+      },
+      "contrast": {
+        "value": 0.8783282430564531,
+        "std": 0.017308931228360414
+      },
+      "offset": {
+        "value": 0.0611132661138136,
+        "std": 0.010556214293660918
+      }
+    },
+    "reduced_chi2": 0.21649594240274803,
+    "next_measurement": {
+      "time_us": 39.75,
+      "reason": "maximum local predictive variance",
+      "requires_human_approval": true
+    }
+  },
+  "ramsey": {
+    "kind": "ramsey",
+    "source": "synthetic_digital_twin",
+    "qc": {
+      "status": "accepted",
+      "failed_fraction": 0.0,
+      "min_shots": 400,
+      "reasons": []
+    },
+    "input_sha256": "8571af8acee4d00e7d4e635b8075e6e6fc0f9a3306e52af6c0d53db7462a3d72",
+    "hardware_control": "disabled",
+    "recommendation": "continue_calibration",
+    "fit": {
+      "detuning_mhz": {
+        "value": 0.017902876139225796,
+        "std": 0.00013763335053497883
+      },
+      "t2_us": {
+        "value": 76.59821977580691,
+        "std": 6.916226163324726
+      },
+      "contrast": {
+        "value": 0.9086964379541183,
+        "std": 0.042382848863143384
+      },
+      "offset": {
+        "value": 0.04119387860367319,
+        "std": 0.02328882091005337
+      }
+    },
+    "reduced_chi2": 0.5046577101597742,
+    "next_measurement": {
+      "time_us": 0.0,
+      "reason": "maximum local predictive variance",
+      "requires_human_approval": true
+    }
+  },
+  "echo": {
+    "kind": "echo",
+    "source": "synthetic_digital_twin",
+    "qc": {
+      "status": "accepted",
+      "failed_fraction": 0.0,
+      "min_shots": 400,
+      "reasons": []
+    },
+    "input_sha256": "78c177db99fe73bb9887dd34d024c46028da3a0cb8bc4e374008972ad9116ba0",
+    "hardware_control": "disabled",
+    "recommendation": "continue_calibration",
+    "fit": {
+      "detuning_mhz": {
+        "value": 0.017977232455845357,
+        "std": 7.36325697989439e-05
+      },
+      "t2_us": {
+        "value": 159.76576215239675,
+        "std": 17.77770110163391
+      },
+      "contrast": {
+        "value": 0.8436509347252845,
+        "std": 0.03667287800637639
+      },
+      "offset": {
+        "value": 0.07414447829107026,
+        "std": 0.02035577225490098
+      }
+    },
+    "reduced_chi2": 0.4690881798083902,
+    "next_measurement": {
+      "time_us": 0.0,
+      "reason": "maximum local predictive variance",
+      "requires_human_approval": true
+    }
+  }
+}

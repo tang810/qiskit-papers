@@ -1,0 +1,187 @@
+[
+  {
+    "task": "(0.75, 12, 2)",
+    "prediction": 0.010222310269561795,
+    "direct_root": 0.01022090832969376,
+    "relative_prediction_error": 0.00013716392152376023,
+    "bracket_hit": true,
+    "refined_shift": 4.0081529992852446e-05,
+    "sampled_validity_prefix": 0.04,
+    "quadratic_residuals": [
+      {
+        "sigma": 0,
+        "absolute_residual": [
+          0.0,
+          0.0
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.005,
+        "absolute_residual": [
+          8.359276786076933e-11,
+          5.700540216870562e-11
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.01,
+        "absolute_residual": [
+          1.4710350083127499e-08,
+          1.003484019045713e-08
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.02,
+        "absolute_residual": [
+          2.994573879646392e-07,
+          2.044136799424337e-07
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.04,
+        "absolute_residual": [
+          5.041256095984705e-06,
+          3.450411615851222e-06
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.08,
+        "absolute_residual": [
+          8.123461677706206e-05,
+          5.6199520187574624e-05
+        ],
+        "individual_risk_valid": false
+      },
+      {
+        "sigma": 0.12,
+        "absolute_residual": [
+          0.00040814607649051603,
+          0.00028752384744219566
+        ],
+        "individual_risk_valid": false
+      }
+    ]
+  },
+  {
+    "task": "(1.25, 14, 3)",
+    "prediction": 0.028527679315918097,
+    "direct_root": 0.028409195793397114,
+    "relative_prediction_error": 0.00417060459516851,
+    "bracket_hit": true,
+    "refined_shift": 9.215326561532475e-05,
+    "sampled_validity_prefix": 0.04,
+    "quadratic_residuals": [
+      {
+        "sigma": 0,
+        "absolute_residual": [
+          1.0339757656912846e-25,
+          5.421010862427522e-20
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.005,
+        "absolute_residual": [
+          1.3848148106002296e-10,
+          3.3793691152708694e-11
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.01,
+        "absolute_residual": [
+          2.4373410657370446e-08,
+          5.9522959455749445e-09
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.02,
+        "absolute_residual": [
+          4.963671278321937e-07,
+          1.2142778038889209e-07
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.04,
+        "absolute_residual": [
+          8.369590692704752e-06,
+          2.061642648805e-06
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.08,
+        "absolute_residual": [
+          0.00013571985979075733,
+          3.436173890797278e-05
+        ],
+        "individual_risk_valid": false
+      },
+      {
+        "sigma": 0.12,
+        "absolute_residual": [
+          0.0006887813941598674,
+          0.0001824750838847386
+        ],
+        "individual_risk_valid": false
+      }
+    ]
+  },
+  {
+    "task": "(0.75, 8, 1.5)",
+    "prediction": null,
+    "direct_root": null,
+    "relative_prediction_error": null,
+    "bracket_hit": null,
+    "refined_shift": null,
+    "sampled_validity_prefix": 0.04,
+    "quadratic_residuals": [
+      {
+        "sigma": 0,
+        "absolute_residual": [
+          5.421010862427522e-20,
+          2.168404344971009e-19
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.005,
+        "absolute_residual": [
+          4.0954458953908895e-10,
+          4.5674497582519347e-10
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.01,
+        "absolute_residual": [
+          7.208311639120626e-08,
+          8.038361581138437e-08
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.02,
+        "absolute_residual": [
+          1.4680254289251536e-06,
+          1.6367403068750022e-06
+        ],
+        "individual_risk_valid": true
+      },
+      {
+        "sigma": 0.04,
+        "absolute_residual": [
+          2.475614817535384e-05,
+          2.7579088868004767e-05
+        ],
+        "individual_risk_valid": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,502 @@
+{
+  "synthetic_only": true,
+  "rows": [
+    {
+      "seed": 0,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08178908811596318,
+      "absolute_error": 0.00021091188403682404
+    },
+    {
+      "seed": 0,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 85.08692663621149,
+      "absolute_error": 7.086926636211487
+    },
+    {
+      "seed": 0,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 152.39153943997647,
+      "absolute_error": 7.391539439976469
+    },
+    {
+      "seed": 1,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08175477099524335,
+      "absolute_error": 0.000245229004756653
+    },
+    {
+      "seed": 1,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 87.1679762107195,
+      "absolute_error": 9.167976210719502
+    },
+    {
+      "seed": 1,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 156.27425593920722,
+      "absolute_error": 11.274255939207222
+    },
+    {
+      "seed": 2,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08208554534033731,
+      "absolute_error": 8.554534033730632e-05
+    },
+    {
+      "seed": 2,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 71.93517691028012,
+      "absolute_error": 6.06482308971988
+    },
+    {
+      "seed": 2,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 131.8607482996283,
+      "absolute_error": 13.139251700371688
+    },
+    {
+      "seed": 3,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08201963305479595,
+      "absolute_error": 1.9633054795950566e-05
+    },
+    {
+      "seed": 3,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 80.36621691020237,
+      "absolute_error": 2.3662169102023682
+    },
+    {
+      "seed": 3,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 132.22353710062453,
+      "absolute_error": 12.776462899375474
+    },
+    {
+      "seed": 4,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08205489317721482,
+      "absolute_error": 5.489317721481257e-05
+    },
+    {
+      "seed": 4,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 70.97622043983317,
+      "absolute_error": 7.02377956016683
+    },
+    {
+      "seed": 4,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 143.37393314422937,
+      "absolute_error": 1.626066855770631
+    },
+    {
+      "seed": 5,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08218595435498495,
+      "absolute_error": 0.00018595435498494628
+    },
+    {
+      "seed": 5,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 82.07375644596009,
+      "absolute_error": 4.073756445960086
+    },
+    {
+      "seed": 5,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 140.3395407104739,
+      "absolute_error": 4.660459289526102
+    },
+    {
+      "seed": 6,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08186281127260199,
+      "absolute_error": 0.00013718872739801324
+    },
+    {
+      "seed": 6,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 69.32089811178592,
+      "absolute_error": 8.679101888214078
+    },
+    {
+      "seed": 6,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 140.47101686158075,
+      "absolute_error": 4.52898313841925
+    },
+    {
+      "seed": 7,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08233979727837858,
+      "absolute_error": 0.000339797278378573
+    },
+    {
+      "seed": 7,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 84.18026187680015,
+      "absolute_error": 6.180261876800145
+    },
+    {
+      "seed": 7,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 151.8259763720538,
+      "absolute_error": 6.825976372053788
+    },
+    {
+      "seed": 8,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08218344140729258,
+      "absolute_error": 0.00018344140729258107
+    },
+    {
+      "seed": 8,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 80.61792409131671,
+      "absolute_error": 2.6179240913167092
+    },
+    {
+      "seed": 8,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 152.56856198625624,
+      "absolute_error": 7.568561986256242
+    },
+    {
+      "seed": 9,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08216041459017918,
+      "absolute_error": 0.00016041459017918092
+    },
+    {
+      "seed": 9,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 84.820274572121,
+      "absolute_error": 6.820274572120994
+    },
+    {
+      "seed": 9,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 133.35295555650936,
+      "absolute_error": 11.647044443490643
+    },
+    {
+      "seed": 10,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08199987675301304,
+      "absolute_error": 1.2324698696331016e-07
+    },
+    {
+      "seed": 10,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 71.49270677986623,
+      "absolute_error": 6.507293220133775
+    },
+    {
+      "seed": 10,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 169.86802355594182,
+      "absolute_error": 24.868023555941818
+    },
+    {
+      "seed": 11,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08183616481069912,
+      "absolute_error": 0.0001638351893008816
+    },
+    {
+      "seed": 11,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 76.59821977580691,
+      "absolute_error": 1.4017802241930895
+    },
+    {
+      "seed": 11,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 159.76576215239675,
+      "absolute_error": 14.765762152396746
+    },
+    {
+      "seed": 12,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08217724782632616,
+      "absolute_error": 0.00017724782632615177
+    },
+    {
+      "seed": 12,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 73.53385841111695,
+      "absolute_error": 4.466141588883048
+    },
+    {
+      "seed": 12,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 154.44657588850546,
+      "absolute_error": 9.446575888505464
+    },
+    {
+      "seed": 13,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08181734911117251,
+      "absolute_error": 0.00018265088882749025
+    },
+    {
+      "seed": 13,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 91.95166459955654,
+      "absolute_error": 13.951664599556537
+    },
+    {
+      "seed": 13,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 146.32532757130747,
+      "absolute_error": 1.3253275713074686
+    },
+    {
+      "seed": 14,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08197680961695035,
+      "absolute_error": 2.3190383049653818e-05
+    },
+    {
+      "seed": 14,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 77.34161655003639,
+      "absolute_error": 0.6583834499636083
+    },
+    {
+      "seed": 14,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 141.8882920235011,
+      "absolute_error": 3.1117079764989057
+    },
+    {
+      "seed": 15,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.081977656613637,
+      "absolute_error": 2.2343386363005147e-05
+    },
+    {
+      "seed": 15,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 70.00086139881223,
+      "absolute_error": 7.9991386011877665
+    },
+    {
+      "seed": 15,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 139.26418276238277,
+      "absolute_error": 5.735817237617226
+    },
+    {
+      "seed": 16,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08180836624880022,
+      "absolute_error": 0.00019163375119977955
+    },
+    {
+      "seed": 16,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 88.27771711761405,
+      "absolute_error": 10.277717117614046
+    },
+    {
+      "seed": 16,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 146.34039427653127,
+      "absolute_error": 1.3403942765312706
+    },
+    {
+      "seed": 17,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.081964810374897,
+      "absolute_error": 3.5189625103002053e-05
+    },
+    {
+      "seed": 17,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 78.30530876346928,
+      "absolute_error": 0.30530876346928437
+    },
+    {
+      "seed": 17,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 121.66324892908483,
+      "absolute_error": 23.33675107091517
+    },
+    {
+      "seed": 18,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08226890422138937,
+      "absolute_error": 0.00026890422138936554
+    },
+    {
+      "seed": 18,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 81.46324361377876,
+      "absolute_error": 3.463243613778758
+    },
+    {
+      "seed": 18,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 153.0586190241065,
+      "absolute_error": 8.058619024106491
+    },
+    {
+      "seed": 19,
+      "kind": "rabi",
+      "parameter": "rabi_frequency_mhz",
+      "truth": 0.082,
+      "estimate": 0.08204210109422364,
+      "absolute_error": 4.210109422363162e-05
+    },
+    {
+      "seed": 19,
+      "kind": "ramsey",
+      "parameter": "t2_us",
+      "truth": 78.0,
+      "estimate": 78.93656002732469,
+      "absolute_error": 0.9365600273246883
+    },
+    {
+      "seed": 19,
+      "kind": "echo",
+      "parameter": "t2_us",
+      "truth": 145.0,
+      "estimate": 140.8532658634098,
+      "absolute_error": 4.146734136590197
+    }
+  ],
+  "summary": {
+    "rabi": {
+      "n_seeds": 20,
+      "mean_absolute_error": 0.0001365114216072383,
+      "max_absolute_error": 0.000339797278378573
+    },
+    "ramsey": {
+      "n_seeds": 20,
+      "mean_absolute_error": 5.502413624376834,
+      "max_absolute_error": 13.951664599556537
+    },
+    "echo": {
+      "n_seeds": 20,
+      "mean_absolute_error": 8.878715747742913,
+      "max_absolute_error": 24.868023555941818
+    }
+  }
+}

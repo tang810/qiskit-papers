@@ -1,0 +1,346 @@
+{
+  "passed": true,
+  "harmonic_absolute_fidelity_error": 1.9631224323912733e-07,
+  "norm_error": 3.643751966819764e-13,
+  "convergence": {
+    "minimum_jerk": {
+      "time_error": 2.52497324937373e-07,
+      "space_error": 2.1316282072803006e-14,
+      "domain_error": 5.573319583618286e-14
+    },
+    "sta": {
+      "time_error": 1.8451702521460334e-07,
+      "space_error": 1.7319479184152442e-14,
+      "domain_error": 5.3179682879545e-14
+    }
+  },
+  "stationary_fd_error": 0.0003783875637779488,
+  "coverage": "Ground-state ideal trajectories only; not full checklist gate A",
+  "rows": [
+    {
+      "model": "harmonic",
+      "n": 512,
+      "steps": 600,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9956531231478379,
+      "harmonic_exact": 0.9956562645552036,
+      "norm": [
+        1.0000000000001268
+      ],
+      "max_edge_population": 7.594328274105973e-30,
+      "absorbed_probability": [
+        -1.2678746941219288e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 512,
+      "steps": 600,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9999999992287048,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000001308
+      ],
+      "max_edge_population": 7.383480401462276e-30,
+      "absorbed_probability": [
+        -1.3078427230084344e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 1024,
+      "steps": 1200,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9956550458250882,
+      "harmonic_exact": 0.9956558310953737,
+      "norm": [
+        1.00000000000017
+      ],
+      "max_edge_population": 1.7600885593544794e-29,
+      "absorbed_probability": [
+        -1.7008616737257398e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 1024,
+      "steps": 1200,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9999999999519378,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000001645
+      ],
+      "max_edge_population": 2.034747824179748e-29,
+      "absorbed_probability": [
+        -1.645350522494482e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 1024,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9956555264132799,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.0000000000003524
+      ],
+      "max_edge_population": 3.3395516217617236e-29,
+      "absorbed_probability": [
+        -3.523847880160247e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 1024,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9999999999973501,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000003644
+      ],
+      "max_edge_population": 3.246037961747966e-29,
+      "absorbed_probability": [
+        -3.643751966819764e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9956555264132576,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.0000000000003324
+      ],
+      "max_edge_population": 3.723028922314725e-29,
+      "absorbed_probability": [
+        -3.3240077357277187e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9999999999973186,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.000000000000333
+      ],
+      "max_edge_population": 3.863151168594645e-29,
+      "absorbed_probability": [
+        -3.3306690738754696e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 24,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9956555264132064,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.000000000000281
+      ],
+      "max_edge_population": 2.431802094180862e-29,
+      "absorbed_probability": [
+        -2.8110846983508964e-13
+      ]
+    },
+    {
+      "model": "harmonic",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 24,
+      "kind": "sta",
+      "fidelity": 0.9999999999972708,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000002855
+      ],
+      "max_edge_population": 2.765430648744131e-29,
+      "absorbed_probability": [
+        -2.8554936193359026e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 512,
+      "steps": 600,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9989521523996673,
+      "harmonic_exact": 0.9956562645552036,
+      "norm": [
+        1.00000000000013
+      ],
+      "max_edge_population": 1.3953656862768318e-24,
+      "absorbed_probability": [
+        -1.2989609388114332e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 512,
+      "steps": 600,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9992286497593108,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000001286
+      ],
+      "max_edge_population": 1.3942774071194518e-24,
+      "absorbed_probability": [
+        -1.2856382625159313e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 1024,
+      "steps": 1200,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9989531630301683,
+      "harmonic_exact": 0.9956558310953737,
+      "norm": [
+        1.000000000000168
+      ],
+      "max_edge_population": 1.929437097993034e-24,
+      "absorbed_probability": [
+        -1.680877659282487e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 1024,
+      "steps": 1200,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9992279125456632,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000001674
+      ],
+      "max_edge_population": 1.9287341414273772e-24,
+      "absorbed_probability": [
+        -1.674216321134736e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 1024,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9989534155274933,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.0000000000003608
+      ],
+      "max_edge_population": 1.9565871793838668e-24,
+      "absorbed_probability": [
+        -3.608224830031759e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 1024,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.999227728028638,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000003644
+      ],
+      "max_edge_population": 1.9543231595199665e-24,
+      "absorbed_probability": [
+        -3.643751966819764e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "minimum_jerk",
+      "fidelity": 0.998953415527472,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.0000000000003373
+      ],
+      "max_edge_population": 6.434647017528157e-25,
+      "absorbed_probability": [
+        -3.3728575488112256e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 16,
+      "kind": "sta",
+      "fidelity": 0.9992277280286207,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000003435
+      ],
+      "max_edge_population": 6.4218950480175085e-25,
+      "absorbed_probability": [
+        -3.4350300381902343e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 24,
+      "kind": "minimum_jerk",
+      "fidelity": 0.9989534155274162,
+      "harmonic_exact": 0.9956557227254497,
+      "norm": [
+        1.0000000000002853
+      ],
+      "max_edge_population": 2.7795720598591996e-25,
+      "absorbed_probability": [
+        -2.8532731732866523e-13
+      ]
+    },
+    {
+      "model": "gaussian",
+      "n": 2048,
+      "steps": 2400,
+      "margin": 24,
+      "kind": "sta",
+      "fidelity": 0.9992277280285675,
+      "harmonic_exact": 1.0,
+      "norm": [
+        1.0000000000002933
+      ],
+      "max_edge_population": 2.7736450957829868e-25,
+      "absorbed_probability": [
+        -2.9332092310596636e-13
+      ]
+    }
+  ],
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  }
+}

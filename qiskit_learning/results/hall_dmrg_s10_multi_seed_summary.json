@@ -1,0 +1,58 @@
+{
+  "active": {
+    "6": {
+      "mean_rmse": 0.3086376055081485,
+      "sample_std": 0.16465699474308929
+    },
+    "10": {
+      "mean_rmse": 0.05454883277112854,
+      "sample_std": 0.041480855508672136
+    },
+    "15": {
+      "mean_rmse": 0.02234305005726035,
+      "sample_std": 0.006456271553990658
+    },
+    "20": {
+      "mean_rmse": 0.01785255311761632,
+      "sample_std": 0.004390353844141047
+    },
+    "25": {
+      "mean_rmse": 0.015153276846944522,
+      "sample_std": 0.003582043011006034
+    },
+    "30": {
+      "mean_rmse": 0.014678885682701176,
+      "sample_std": 0.0033297232001703314
+    }
+  },
+  "random": {
+    "6": {
+      "mean_rmse": 0.3086376055081485,
+      "sample_std": 0.16465699474308929
+    },
+    "10": {
+      "mean_rmse": 0.1560509927105757,
+      "sample_std": 0.12023914658523865
+    },
+    "15": {
+      "mean_rmse": 0.07999895359713172,
+      "sample_std": 0.07291533301876532
+    },
+    "20": {
+      "mean_rmse": 0.03222042274188742,
+      "sample_std": 0.016214854527079946
+    },
+    "25": {
+      "mean_rmse": 0.022827875929675858,
+      "sample_std": 0.00807773726267058
+    },
+    "30": {
+      "mean_rmse": 0.018322309419605266,
+      "sample_std": 0.004379238588617695
+    }
+  },
+  "source": "Zenodo 7485725 Fig. S10B, zero-temperature DMRG tube average 25k",
+  "seeds": 20,
+  "active_win_rate_at_30": 0.75,
+  "warning": "DMRG numerical reference plus injected planning noise; not experimental validation."
+}

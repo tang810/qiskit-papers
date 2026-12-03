@@ -1,0 +1,225 @@
+{
+  "input_path": "data\\processed\\zenodo_7485725_fig3_experiment.csv",
+  "sha256": "f71a7f480b3d5c6234acc203eca0e8fa055902da16802af416e9e565461512ae",
+  "total_rows": 6,
+  "valid_rows": 0,
+  "strict_prospective": true,
+  "passed": false,
+  "issues": [
+    {
+      "row": 1,
+      "field": "header",
+      "message": "missing required columns: calibration_id, quality_flag, raw_data_uri, run_id, source, timestamp_utc"
+    },
+    {
+      "row": 2,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 2,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 2,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 2,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 2,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 2,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 2,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    },
+    {
+      "row": 3,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 3,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 3,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 3,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 3,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 3,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 3,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    },
+    {
+      "row": 4,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 4,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 4,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 4,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 4,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 4,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 4,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    },
+    {
+      "row": 5,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 5,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 5,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 5,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 5,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 5,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 5,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    },
+    {
+      "row": 6,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 6,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 6,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 6,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 6,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 6,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 6,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    },
+    {
+      "row": 7,
+      "field": "shots",
+      "message": "must be a positive integer"
+    },
+    {
+      "row": 7,
+      "field": "source",
+      "message": "must be prospective_experiment in strict mode"
+    },
+    {
+      "row": 7,
+      "field": "run_id",
+      "message": "must identify the apparatus run"
+    },
+    {
+      "row": 7,
+      "field": "timestamp_utc",
+      "message": "must be an ISO-8601 timestamp"
+    },
+    {
+      "row": 7,
+      "field": "calibration_id",
+      "message": "must identify the calibration used"
+    },
+    {
+      "row": 7,
+      "field": "raw_data_uri",
+      "message": "must link to immutable raw data"
+    },
+    {
+      "row": 7,
+      "field": "quality_flag",
+      "message": "must be accepted after human quality review"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+schema_version: 1
+species: 171Yb
+mass_u:
+  value: 170.9363302
+  uncertainty: 0.0000022
+  source: https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Yb
+  classification: literature_tabulation
+trap_depth_over_h_Hz:
+  value: 1940000
+  source: https://arxiv.org/html/2506.15633v1
+  location: Figure 2h
+  classification: literature_given_loading_setting
+waist_m:
+  value: 0.0000007
+  classification: scenario_assumption
+  uncertainty: uncalibrated
+distance_over_waist:
+  value: 1.0
+  classification: scenario_assumption
+  note: Local transport pilot; NOT the approximately 300 um galvo move in Li et al.
+temperature_K:
+  value: 0.000002
+  classification: scenario_assumption
+  note: Bound-state conditional canonical ensemble; distinct from reported cooling temperature.
+depth_control: constant
+initial_state: ground_state_or_conditional_bound_thermal
+dimensions: 1
+exclusions: [internal_state_coherence, spontaneous_scattering, axial_radial_coupling, pickup_and_release]
+numerical_units: [a0=sqrt(hbar/(m*omega0)), tau=omega0*t, energy=hbar*omega0]
+constraints:
+  command_position_over_distance: [-0.2, 1.2]
+  peak_command_speed_over_L_div_T: 4.0
+  peak_command_acceleration_over_L_div_T2: 30.0
+  classification: scenario_assumption
+  note: Smooth analog command constraints; sampled realization needs separate actuator audit.

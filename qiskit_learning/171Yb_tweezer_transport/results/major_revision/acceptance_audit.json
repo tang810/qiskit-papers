@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "summary": {
+    "parameter_tasks": 36,
+    "evaluated_pairs": 32,
+    "crossing_pairs": 15,
+    "unresolved_pairs": 4,
+    "root_checks": 6,
+    "max_root_refinement_shift": 0.001696865770354309,
+    "equal_budget_searches": 60,
+    "test_scenarios": 64,
+    "starts_per_setting": 5,
+    "convergence_tasks": 12,
+    "convergence_rows": 60,
+    "thermal_boxes": 6,
+    "disclaimer": "Statistics and region maps are conditional on the specified finite local-search library and uncertainty model"
+  },
+  "checks": [
+    "36 tasks, 32 evaluated pairs and 15 crossing pairs",
+    "60 distinct searches; every search at most 240 dynamics sweeps",
+    "all 60 selected search outputs feasible with 64 paired test errors",
+    "eight result tables and five new main figures present",
+    "18 paired comparisons; zero-crossing intervals always marked unresolved",
+    "32 coefficient pairs with sampled validity and sign-margin diagnostics"
+  ],
+  "prospective_tasks": [
+    {
+      "task": "(0.75, 12, 2)",
+      "prediction": 0.010222310269561795,
+      "direct_root": 0.01022090832969376,
+      "relative_prediction_error": 0.00013716392152376023,
+      "bracket_hit": true,
+      "refined_shift": 4.0081529992852446e-05,
+      "sampled_validity_prefix": 0.04,
+      "quadratic_residuals": [
+        {
+          "sigma": 0,
+          "absolute_residual": [
+            0.0,
+            0.0
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.005,
+          "absolute_residual": [
+            8.359276786076933e-11,
+            5.700540216870562e-11
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.01,
+          "absolute_residual": [
+            1.4710350083127499e-08,
+            1.003484019045713e-08
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.02,
+          "absolute_residual": [
+            2.994573879646392e-07,
+            2.044136799424337e-07
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.04,
+          "absolute_residual": [
+            5.041256095984705e-06,
+            3.450411615851222e-06
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.08,
+          "absolute_residual": [
+            8.123461677706206e-05,
+            5.6199520187574624e-05
+          ],
+          "individual_risk_valid": false
+        },
+        {
+          "sigma": 0.12,
+          "absolute_residual": [
+            0.00040814607649051603,
+            0.00028752384744219566
+          ],
+          "individual_risk_valid": false
+        }
+      ]
+    },
+    {
+      "task": "(1.25, 14, 3)",
+      "prediction": 0.028527679315918097,
+      "direct_root": 0.028409195793397114,
+      "relative_prediction_error": 0.00417060459516851,
+      "bracket_hit": true,
+      "refined_shift": 9.215326561532475e-05,
+      "sampled_validity_prefix": 0.04,
+      "quadratic_residuals": [
+        {
+          "sigma": 0,
+          "absolute_residual": [
+            1.0339757656912846e-25,
+            5.421010862427522e-20
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.005,
+          "absolute_residual": [
+            1.3848148106002296e-10,
+            3.3793691152708694e-11
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.01,
+          "absolute_residual": [
+            2.4373410657370446e-08,
+            5.9522959455749445e-09
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.02,
+          "absolute_residual": [
+            4.963671278321937e-07,
+            1.2142778038889209e-07
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.04,
+          "absolute_residual": [
+            8.369590692704752e-06,
+            2.061642648805e-06
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.08,
+          "absolute_residual": [
+            0.00013571985979075733,
+            3.436173890797278e-05
+          ],
+          "individual_risk_valid": false
+        },
+        {
+          "sigma": 0.12,
+          "absolute_residual": [
+            0.0006887813941598674,
+            0.0001824750838847386
+          ],
+          "individual_risk_valid": false
+        }
+      ]
+    },
+    {
+      "task": "(0.75, 8, 1.5)",
+      "prediction": null,
+      "direct_root": null,
+      "relative_prediction_error": null,
+      "bracket_hit": null,
+      "refined_shift": null,
+      "sampled_validity_prefix": 0.04,
+      "quadratic_residuals": [
+        {
+          "sigma": 0,
+          "absolute_residual": [
+            5.421010862427522e-20,
+            2.168404344971009e-19
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.005,
+          "absolute_residual": [
+            4.0954458953908895e-10,
+            4.5674497582519347e-10
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.01,
+          "absolute_residual": [
+            7.208311639120626e-08,
+            8.038361581138437e-08
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.02,
+          "absolute_residual": [
+            1.4680254289251536e-06,
+            1.6367403068750022e-06
+          ],
+          "individual_risk_valid": true
+        },
+        {
+          "sigma": 0.04,
+          "absolute_residual": [
+            2.475614817535384e-05,
+            2.7579088868004767e-05
+          ],
+          "individual_risk_valid": true
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "budget_runs.json": "7b59da23bbbc6aa96130c61604350eb4aeca0586b59dea0a1f2641cd19fb00a2",
+    "budget_test_scenarios.json": "309c68fbceec5f0373a09e44415b4db7acac93a77cd20d1cff3e241b0a57507b",
+    "criterion_cost_benchmark.json": "a198d314c6d085b97c2cca5d2013f5b1e2a096bc105ca6d6de0336acc5497706",
+    "digital_realization.json": "d62b5ab03a83bd0f5991cf532b764b1f02a2bf14105459d8d9ab746d00ba6f30",
+    "equal_budget_curves.json": "20061fe8a849cf0768636ef2e7acf3c961bc8e2da0865a9c0d8692c06635993d",
+    "holdout_predictions.json": "cb28a53d0d378807896ed62f43a55fd24c0a4985a103f44217118f70d7abbd3e",
+    "holdout_summary.json": "77600bdf2799d60d95baf7813d7509515cf32cedcc50981bd9ca3eabc3cc0d91",
+    "holdout_validation.json": "a4274298160fa84765cbc864cda2eaa5f97649a32e422d61996eeaa759e1c021",
+    "iop_template_provenance.json": "2d440dc2f01a6d273a525f45d931f1323b5310b5896b1149275990954849f15b",
+    "multistart_summary.json": "ae35c3c7958099d5ca4efa9b1cebed3fd3f5484d7844896dddc85b40e70ccd01",
+    "phase_policies.json": "c5732e6c1fe862defcf0146a74cf73f6eedb76053702c6048f44d047000f1986",
+    "phase_risks.json": "8769fa6662fb3f0bc228f5f1f975006b1614985d64ca0d3d1f8a3187d031dc71",
+    "phase_root_validation.json": "bf3de10237ced65a313cc0b1d3f748a1091dd9cbb7bf57159e590f4f4dd7af9c",
+    "physical_sensitivity.json": "63075956e4de68c1f05a00160042fabfe36ea52a011045f8f5a7b78f6a51a9a5",
+    "pointwise_convergence.json": "54ac80b5f0bbdf104dd4072e5eeaca178713a0a84672e5a7a0006cdf60281e59",
+    "protocol.json": "089df700ddcd735b8273f9a1c3a35c70c5402e94a3c1b668e302dc049bc5582a",
+    "retuned_policies.json": "fbbecaf9f7d85596b865ecdae9eededc7947b95c95ec32277cfc1aedb40879ad",
+    "risk_bootstrap_intervals.json": "92d3a97ed34ee1493f8a233777951205cec02a9a8229ed008f2669530537a7ab",
+    "round2_curvature_diagnostics.json": "1dee3173011b84e5a0573dbe434af977010f047495e1d0b8c451954a679c5609",
+    "round2_paired_comparisons.json": "9c34da5c5a4961ed143fc598b558c8c503ef492c97de799d235f06c9f26b9b76",
+    "submission_artwork_audit.json": "7da935fce05d740e1b1b59ae9af0eddd0d6174ee2201b78efe0e7984414d5cd8",
+    "summary.json": "192fa8e43dc2a84cedd7352a8ab76a7a70c3c6bb23128f325f675a24cba82792",
+    "thermal_domain_convergence.json": "1db19249d2dbe51a07715722c9b7333b9cb38206d560a97dd299600c0d5debaf"
+  }
+}

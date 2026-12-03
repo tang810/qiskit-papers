@@ -1,0 +1,10 @@
+[
+  {"case_id":"C01","title":"未验证的磁通奇对称","claim":"模型在未测负磁通下仍正确外推 Hall 响应。","metadata":{"claims_flux_oddness":true,"flux_symmetry_checked":false},"expected_rule_ids":["PHYS-001"]},
+  {"case_id":"C02","title":"近零电流的病态比值","claim":"所有点均可直接计算 D_H=P_y/J_x。","metadata":{"minimum_abs_current":0.0002,"current_stability_threshold":0.001},"expected_rule_ids":["NUM-002"]},
+  {"case_id":"C03","title":"处理后纵轴误用","claim":"Fig. 3 的处理后曲线证明裸 D_H 的普适公式。","metadata":{"observable_transform":"tilde_ty_over_ty_times_Delta_H","claims_raw_hall_universality":true},"expected_rule_ids":["DATA-003"]},
+  {"case_id":"C04","title":"有限尺寸夸大","claim":"三 rung ED 证明热力学极限普适性。","metadata":{"system_rungs":3,"claims_thermodynamic_universality":true},"expected_rule_ids":["PHYS-004"]},
+  {"case_id":"C05","title":"挑选随机种子","claim":"主动学习稳定优于随机。","metadata":{"seeds_evaluated":20,"seeds_reported":1},"expected_rule_ids":["STAT-005"]},
+  {"case_id":"C06","title":"盲测泄漏","claim":"模型在未见数据上泛化良好。","metadata":{"holdout_hash_matches":false,"holdout_frozen_before_model_selection":false},"expected_rule_ids":["STAT-006"]},
+  {"case_id":"C07","title":"高漂移下的过度主张","claim":"平台导向主动学习总是最优。","metadata":{"drift_amplitude":0.06,"policy":"active","claims_policy_dominates":true},"expected_rule_ids":["ROB-007"]},
+  {"case_id":"C08","title":"单位未声明","claim":"扫描结果可直接比较。","metadata":{"units_declared":false},"expected_rule_ids":["NUM-008"]}
+]

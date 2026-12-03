@@ -1,0 +1,13 @@
+bandwidth,epsilon,necessary_time_lower,achieved_time_upper,scope
+0.5,0.01,4.6,7.5,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+0.5,0.001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+0.5,0.0001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+1,0.01,4.6,7.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+1,0.001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+1,0.0001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+2,0.01,4.6,7.5,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+2,0.001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+2,0.0001,4.6,10.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+4,0.01,4.6,7.5,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+4,0.001,4.6,9.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved
+4,0.0001,4.6,10.0,Guaranteed necessary lower vs achieved candidate upper; intervening gap unresolved

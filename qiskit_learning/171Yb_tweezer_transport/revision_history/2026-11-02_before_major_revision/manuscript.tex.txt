@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,hyperref}
+\graphicspath{{../results/figures/}}
+\title{Risk crossovers and attainable performance envelopes for actuator-constrained optical-tweezer transport}
+\author{Research draft: authorship to be assigned by the researcher}
+\date{29 October 2026}
+\begin{document}
+\maketitle
+\begin{center}\textbf{Computational research manuscript with explicit novelty and reproduction limits.}\end{center}
+\begin{abstract}
+We study one-dimensional transport in a finite-depth Gaussian tweezer with fixed executable-command limits and an explicit actuator response. A small-error risk-curvature criterion predicts when a selected robust waveform overtakes a nominal waveform; full Gaussian dynamics independently verifies a depth-error crossover at a uniform halfwidth of approximately 1.163\% for one frozen task. Other bandwidth settings supply counterexamples to universal robust superiority. Polynomial inverse-compensation feasibility, command kinematics and a bounded-force probability argument distinguish necessary limits from achieved fidelity-time envelopes. Matched physical-task parameter-family comparisons, public source-reference repropagation and an author-data audit are reported separately. A 2024 archive replay has unresolved discrepancies, and inaccessible optimized coefficients are not inferred from figures. The study supplies reproducible conditional results, not a globally optimal frontier, first-in-literature certificate or experimentally calibrated hardware prediction.
+\end{abstract}
+\section{Introduction}
+Fast tweezer transport requires distinguishing motional excitation from loss and internal-state coherence. Invariant-based transport and robust frequency-domain protocols are established techniques \cite{chen,guery}. Recent studies address thermal Gaussian transport, transfer between static and moving traps, and noise-aware optimization \cite{pagano,cicali,wang}. Consequently, changing the isotope or adding static depth noise alone would not establish a new contribution.
+
+Our question is when executable-command feasibility and uncertainty change the preference between selected transport strategies. We derive a conditional risk criterion and test it in the Gaussian dynamics while keeping necessary bounds separate from achieved performance. These results are evaluated against established frequency-domain and basis-control concepts; generic Taylor expansion, changing isotope and adding bandwidth are not claimed as new principles. The intended hardware motivation is the ytterbium reloading experiment of Li and colleagues \cite{li}. Available author-preprint appendices were inspected, while reconciliation with the final supplementary version remains pending. The present local transport model is not an apparatus reproduction.
+\section{Model}
+The duration-scaled command limits below describe the initial pilot only. The primary fixed-hardware extension uses the separate, duration-independent limits in Sec.~\ref{sec:extension}; its performance brackets must not be interpreted using the pilot limits.
+We use
+\begin{equation}
+H(t)=\frac{p^2}{2m}-U_0\exp[-2(x-q_{\rm act}(t))^2/w^2],\qquad \omega_0^2=\frac{4U_0}{mw^2}.
+\end{equation}
+The harmonic comparison replaces the Gaussian well by $m\omega_0^2(x-q_{\rm act})^2/2$. We set $a_0=\sqrt{\hbar/(m\omega_0)}$, $\tau=\omega_0t$, $D=U_0/(\hbar\omega_0)$, and $W=w/a_0$, giving $W^2=4D$. The isotope mass uses the explicitly identified NIST table \cite{nist}. A literature loading depth $U_0/h=1.94$ MHz motivates the scale; $w=0.7\,\mu$m, $L/w=1$ and $T_{\rm atom}=2\,\mu$K are uncalibrated scenario assumptions. They give $\omega_0/(2\pi)=30.60$ kHz and $D=63.40$.
+
+The illustrative actuator obeys $\dot q_{\rm act}=2\pi f_c[q_{\rm in}(t-t_d)-q_{\rm act}]$, with optional digital hold and quantization. Nominal angular bandwidth is $2\omega_0$. This response is not a calibrated AOD or galvanometer model. Smooth command constraints are $-0.2L\le q_{\rm cmd}\le1.2L$, $|\dot q_{\rm cmd}|\le4L/T$, and $|\ddot q_{\rm cmd}|\le30L/T^2$. Their dependence on $T$ prevents interpreting them as fixed hardware specifications for a minimum-time claim.
+
+We evaluate against the requested final center $L$ at the declared end time, thus counting actuator lag. $F_0=|\langle0,L|\psi(T)\rangle|^2$ is ground-state preservation. $S_b=\mathrm{Tr}(P_{b,L}\rho_T)$ is final bound population. For a bound-conditioned thermal ensemble, $p_n\propto e^{-(E_n-E_0)/(k_BT_{\rm atom})}$ and $F_{\rm same}=\sum_np_n|\langle n,L|\mathcal U|n,0\rangle|^2$. The latter is not Uhlmann fidelity. None of these quantities is internal-state coherence.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig1.png}\caption{Command-to-physics pipeline and illustrative response lag. The transfer function is assumed rather than measured.}\end{figure}
+\section{Methods}
+Minimum jerk uses $q=L(10s^3-15s^4+6s^5)$. STA uses $q_c=L(126s^5-420s^6+540s^7-315s^8+70s^9)$ and $q_{\rm STA}=q_c+\ddot q_c/\omega_0^2$. The auxiliary derivatives through fourth order vanish at both ends, ensuring zero physical trap velocity and acceleration before filtering. Exact no-excitation transport applies only to the ideal harmonic model.
+
+Commands are corrected with six basis functions $64s^3(1-s)^3(2s-1)^k$. SLSQP enforces sampled linear position, velocity and acceleration constraints. Three starts are used for harmonic optimization; an additional feasible Gaussian start is separately logged. Harmonic ensemble optimization minimizes mean residual excitation over frequency, bandwidth and delay scenarios. Gaussian refinement minimizes mean ground-state infidelity, nominally or over three fixed scenarios. This is local finite-dimensional optimization, not a globally optimal quantum-control certificate. A 0.1\% numerical margin is used after one candidate failed a denser constraint check.
+
+Stationary eigenstates use a Fourier spectral Hamiltonian. Time propagation uses midpoint Strang splitting. Analytic harmonic propagation agrees within $2.0\times10^{-7}$ in absolute fidelity in the reference validation. A separate adaptive DOP853 integrator agrees within $8.5\times10^{-8}$ for an ideal Gaussian benchmark. Fixed pilot controls were repropagated with doubled space and time resolution and enlarged domains. The maximum pilot ground-state change was $2.8\times10^{-7}$. These checks do not certify severe escape or all perturbation regimes.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig2.png}\caption{Pilot analog commands and derivatives at $\omega_0T=12$. Dense-grid command constraints pass; continuous-time certification remains separate.}\end{figure}
+\section{Initial pilot results}
+At $\omega_0T=12$ ($62.41\,\mu$s), the nominal Gaussian model gives:
+\begin{center}\begin{tabular}{lc}\toprule
+Protocol & $F_0$ \\\midrule
+Minimum jerk & 0.98436158\\
+STA & 0.99908684\\
+Nominal harmonic optimization & 0.99812403\\
+Robust harmonic optimization & 0.99879747\\
+Nominal Gaussian optimization & 0.99998134\\
+Robust Gaussian optimization & 0.99999046\\\bottomrule
+\end{tabular}\end{center}
+These are matched nominal-environment results; the training objectives differ. An exact harmonic cancellation does not ensure optimal Gaussian performance (Fig.~3). Bound population is approximately one for all six cases, precluding any claim of a demonstrated retention advantage at this setting.
+\begin{figure}[ht]\centering\includegraphics[width=.9\linewidth]{fig3.png}\caption{Harmonic and Gaussian ground-state errors with the same actuator. The log-scale floor at $10^{-12}$ is a display floor.}\end{figure}
+
+Figure~4 compares fixed commands on a diagnostic $3\times5$ harmonic grid. Commands were optimized at one nominal bandwidth and are not reoptimized at each point. The plot is not a validated Gaussian phase diagram and its crossings are not established physical transition laws.
+\begin{figure}[ht]\centering\includegraphics[width=.9\linewidth]{fig4.png}\caption{Diagnostic fixed-waveform winners. Colors identify selected families, not a universal strategy boundary.}\end{figure}
+
+Figure~5 shows only three achieved Gaussian points per baseline. It does not locate the global minimum feasible time. For constant Gaussian depth, the maximum restoring force is $F_{\max}=2U_0e^{-1/2}/w$. Ehrenfest's theorem bounds the mean acceleration by $F_{\max}/m$. Under rest-to-rest mean-position boundary conditions this gives $T\ge2\sqrt{mL/F_{\max}}$. This necessary classical-mean bound is not a fidelity-only quantum speed limit.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig5.png}\caption{Achieved sample points and a necessary mean-trajectory force bound, with distinct logical meanings.}\end{figure}
+
+The frozen Gaussian holdout was expanded to 128 static parameter scenarios, with frequency ratio uniform in $[0.92,1.08]$, bandwidth multiplier in $[0.75,1.25]$ and delay fraction in $[0,0.015]$, drawn independently. Mean ground-state errors were 0.037699 (minimum jerk), 0.022960 (STA), 0.027502 (nominal Gaussian) and 0.002480 (robust Gaussian). For nominal versus robust Gaussian control, the paired mean error reduction was 0.025022 with bootstrap 95\% interval $[0.020326,0.030053]$. These are statistics conditional on the specified simulation distribution, not measured device risk or a worst-case guarantee. Controls were not retuned on the holdout. At $2\,\mu$K, using 16 initial bound states gives $F_{\rm same}=0.97477252$, 0.98423431, 0.98861075 and 0.99893757 for minimum jerk, STA, nominal Gaussian and robust Gaussian protocols. Eight-state results were measurably biased; truncation coverage is archived explicitly.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig6.png}\caption{128 frozen Gaussian cases with bootstrap intervals and thermal initial-state truncation. The robust objective was ground-state based; thermal performance is an evaluation, not a separately optimized claim.}\end{figure}
+\input{boundary_results.tex}
+\section{Discussion}
+The pilot supports the practical need to verify harmonic surrogates in the full Gaussian potential. It also exposes a constraint-collocation error and thermal truncation sensitivity. It does not establish a new mechanism: robust harmonic cancellation and thermal Gaussian optimization are already known. A simple inverse-compensation comparator was additionally evaluated at 15 duration/bandwidth pairs. For a known one-pole actuator and a smooth desired path, $q_{\rm cmd}=q_{\rm target}+\dot q_{\rm target}/b$ cancels the response exactly in the continuous ideal model, where $b$ is its angular bandwidth. A degree-eleven auxiliary polynomial ensures smooth command endpoints. At the shortest duration and lowest bandwidth its command violates the common constraints; feasible cases remove nominal harmonic residual excitation but retain Gaussian errors. Thus low bandwidth alone is not an irreducible excitation mechanism when the inverse is feasible. The different auxiliary order prevents treating this as a same-path optimality comparison.
+
+Further requirements include final supplementary parameter reconciliation, measured actuator dynamics, correlated noise, severity-dependent convergence and resolution of the author-data replay discrepancy. The fixed-hardware extension answers a conditional risk-selection question and supplies necessary/achievable brackets; it does not close the global optimality gap. Loading, imaging, settling, pickup/dropoff and retries are absent, so array throughput is not inferred. The novelty audit establishes concrete differences in the studied task and delivered evidence, but not priority over every related transport or control result.
+\section{Conclusion}
+We obtain a quantitatively verified conditional strategy crossover, a prescribed-target inverse-feasibility corridor and a finite-domain fixed-hardware performance envelope. Independent parameter-family comparisons retain cases where the proposed polynomial control is worse. Necessary Gaussian and command bounds remain separated from achieved upper limits, leaving a global optimality gap. Public author-data checks are transparent about unresolved discrepancies. These are reviewable computational contributions; universal superiority, a new fundamental speed limit, first-in-literature priority and JCR Q1 acceptance are not established.
+\section*{Data and code}
+Local source, input assumptions, fixed waveforms, optimizer failures, seeds, checks and figure scripts accompany this draft. The reproduction entry point is \texttt{experiments/reproduce.py}. No external experimental data were generated by this work.
+\begin{thebibliography}{10}
+\bibitem{chen} X. Chen et al., Phys. Rev. A \textbf{84}, 043415 (2011), \href{https://doi.org/10.1103/PhysRevA.84.043415}{doi:10.1103/PhysRevA.84.043415}.
+\bibitem{guery} D. Gu\'ery-Odelin and J. G. Muga, Phys. Rev. A \textbf{90}, 063425 (2014), \href{https://doi.org/10.1103/PhysRevA.90.063425}{doi:10.1103/PhysRevA.90.063425}.
+\bibitem{pagano} A. Pagano et al., Phys. Rev. Research \textbf{6}, 033282 (2024), \href{https://doi.org/10.1103/PhysRevResearch.6.033282}{doi:10.1103/PhysRevResearch.6.033282}.
+\bibitem{cicali} C. Cicali et al., Phys. Rev. Applied \textbf{24}, 024070 (2025), \href{https://doi.org/10.1103/7r3w-8m61}{doi:10.1103/7r3w-8m61}.
+\bibitem{wang} W.-h. Wang et al., \href{https://arxiv.org/abs/2610.25020}{arXiv:2610.25020v1} (2026), preprint.
+\bibitem{li} Y. Li et al., Science \textbf{393}, 1213--1216 (2026), \href{https://doi.org/10.1126/science.adz9952}{doi:10.1126/science.adz9952}; author-preprint appendices at \href{https://arxiv.org/abs/2506.15633}{arXiv:2506.15633v1}.
+\bibitem{nist} NIST, \href{https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Yb}{Atomic Weights and Isotopic Compositions for Ytterbium}, accessed 28 October 2026.
+\bibitem{zenodo} A. Pagano et al., Simulation data for ``Optimal control transport of neutral atoms in optical tweezers at finite temperature'', version 1.0 (2024), \href{https://doi.org/10.5281/zenodo.12526758}{doi:10.5281/zenodo.12526758}.
+\end{thebibliography}
+\end{document}

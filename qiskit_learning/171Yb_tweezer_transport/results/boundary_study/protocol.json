@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "date": "2026-10-29",
+  "durations": [
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    16.0
+  ],
+  "bandwidths": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "distance": 15.924332814266547,
+  "physical_constraints": {
+    "vmax": 5.308110938088849,
+    "amax": 3.3175693363055307,
+    "qmin": -3.1848665628533097,
+    "qmax": 35.033532191386406
+  },
+  "train": "[(depth=1,b,delay=0),(.9,.8b,.12),(1.1,1.2b,0)]",
+  "primary_objective": "mean ground-state infidelity; same objective within each nominal/robust comparison",
+  "optimizer": {
+    "maxiter": 45,
+    "ftol": 1e-10,
+    "ncoeff": 6,
+    "n": 768,
+    "steps": 900
+  },
+  "initialization_policy": "First start zero; second small_random at (8,1),(8,2),(12,1),(12,2), harmonic warm start elsewhere. Frozen historical study design.",
+  "scope": "Finite-domain achieved frontier; local nonconvergence is never labeled impossible",
+  "published_adapters": "Separate common-setting experiments; not author optimized-waveform reproduction"
+}

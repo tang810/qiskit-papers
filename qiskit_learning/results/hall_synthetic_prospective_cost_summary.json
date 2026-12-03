@@ -1,0 +1,49 @@
+{
+  "source": "Zenodo 7485725 Fig. S10B DMRG + declared synthetic operations model",
+  "seeds": 20,
+  "accepted_budget": 30,
+  "target_rmse": 0.03,
+  "assumptions": {
+    "failure_probability": 0.06,
+    "drift_amplitude": 0.025,
+    "base_duration_minutes": 8.0,
+    "shots": 500
+  },
+  "warning": "All run records, failures, duration and drift are synthetic; not experimental validation.",
+  "active": {
+    "mean_duration_minutes_at_full_budget": 563.4782608695654,
+    "mean_rmse_at_full_budget": 0.01690735438044418,
+    "sample_std_rmse": 0.003141175483288003,
+    "mean_rejected_attempts": 2.0,
+    "target_reached_rate": 1.0,
+    "mean_minutes_to_target": 273.8152173913044,
+    "mean_successful_measurements_to_target": 14.45
+  },
+  "variance": {
+    "mean_duration_minutes_at_full_budget": 563.4782608695654,
+    "mean_rmse_at_full_budget": 0.01616729533372255,
+    "sample_std_rmse": 0.003524782280474958,
+    "mean_rejected_attempts": 2.0,
+    "target_reached_rate": 1.0,
+    "mean_minutes_to_target": 270.2934782608696,
+    "mean_successful_measurements_to_target": 14.25
+  },
+  "hybrid": {
+    "mean_duration_minutes_at_full_budget": 563.4782608695654,
+    "mean_rmse_at_full_budget": 0.01578985252850794,
+    "sample_std_rmse": 0.0025580301016291445,
+    "mean_rejected_attempts": 2.0,
+    "target_reached_rate": 1.0,
+    "mean_minutes_to_target": 270.2934782608696,
+    "mean_successful_measurements_to_target": 14.25
+  },
+  "random": {
+    "mean_duration_minutes_at_full_budget": 563.4782608695654,
+    "mean_rmse_at_full_budget": 0.025725426234409505,
+    "sample_std_rmse": 0.010116087872140075,
+    "mean_rejected_attempts": 2.0,
+    "target_reached_rate": 0.85,
+    "mean_minutes_to_target": 387.3913043478261,
+    "mean_successful_measurements_to_target": 20.529411764705884
+  }
+}

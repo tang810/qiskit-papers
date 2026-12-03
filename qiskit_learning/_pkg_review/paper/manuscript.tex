@@ -1,0 +1,115 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,hyperref}
+\graphicspath{{../results/figures/}}
+\title{Uncertainty-Induced Control Strategy Crossovers in Actuator-Constrained Optical-Tweezer Transport}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Reliable atom transport requires choosing controls that remain effective after actuator distortion and parameter uncertainty. We study this choice in a finite-depth Gaussian optical tweezer subject to fixed position, speed and acceleration constraints. A risk-curvature criterion relates the nominal cost of robustness to its reduction in sensitivity, and predicts conditional crossovers between fixed nominal and ensemble-trained waveforms. Gaussian quantum propagation gives policy-selection regions over three distances, three durations and four actuator bandwidths: 15 of the 32 admissible policy pairs exhibit a crossover within the tested uncertainty interval. At one common duration and bandwidth, the critical depth-error halfwidth changes from approximately 0.90\% to 1.16\% and 1.81\% as the distance increases. Fourth-order diagnostics delimit where the quadratic prediction is useful. Equal dynamics-sweep budgets, five initializations and independent mean and tail-risk tests reveal both advantages and counterexamples to ensemble training. Inverse-actuator feasibility and necessary/achieved time brackets complement the strategy maps. These results provide a quantitative, model-specific rule for choosing from executable transport policies and identify when direct propagation or uncertainty-specific retuning is required.
+\end{abstract}
+
+\section{Introduction}
+Movable optical tweezers support programmable neutral-atom geometries, but a trajectory with excellent nominal fidelity need not remain reliable when the trap or actuator differs from its design model. The relevant decision is consequently not only how well a waveform performs at a single operating point, but which executable strategy should be selected for a known uncertainty level.
+
+Invariant-based transport and frequency-domain robust protocols establish methods for suppressing residual harmonic excitation \cite{chen,guery}. Finite-temperature Gaussian optimization, transfer between static and moving traps, and noise-aware basis control extend this problem beyond ideal harmonic dynamics \cite{pagano,cicali,wang}. We build on these approaches by separating three issues: the risk crossover of already fixed waveforms, the result of reoptimizing controls for a new uncertainty level, and the feasibility of the command that actually drives the actuator.
+
+Our contributions are a quantitative risk-selection criterion with an explicitly tested validity range; Gaussian policy-region maps under fixed hardware constraints; and resource-matched, multi-start comparisons that retain unfavorable outcomes and tail risk. Feasibility and time brackets support the interpretation without serving as the principal theoretical claim. The model is motivated by ytterbium tweezer operation \cite{li}, while remaining a local one-dimensional model study.
+
+\section{Physical model and constraints}
+We consider a single $^{171}$Yb atom in
+\begin{equation}
+ H(t)=\frac{p^2}{2m}-U_0(1+\delta)\exp\!\left[-\frac{2(x-q_{\rm act}(t))^2}{w^2}\right].
+ \label{eq:hamiltonian}
+\end{equation}
+Here $\delta$ denotes a shot-static multiplicative depth error. Unless explicitly identified as a transport-only quench, the same error acts during initial-state preparation, throughout transport and in the final target spectrum. The initial ground state and translated target are therefore eigenstates of the same actual-depth well. The reference frequency and length are $\omega_0^2=4U_0/(mw^2)$ and $a_0=\sqrt{\hbar/(m\omega_0)}$. We write $\mathcal T=\omega_0T$ and $\beta=b/\omega_0$.
+
+The smooth position command is distinct from its digital realization and the actual trap center:
+\begin{equation}
+ \dot q_{\rm act}=b\,[q_{\rm DAC}(t-t_d)-q_{\rm act}],\qquad
+ q_{\rm DAC}(t)=Q_{\Delta q}\!\left[q_{\rm cmd}\!\left(\Delta t_s\left\lfloor t/\Delta t_s\right\rfloor\right)\right].
+ \label{eq:actuator}
+\end{equation}
+The continuous unquantized limit is used for the primary strategy maps; sampling and quantization are evaluated separately. The initial actuator center is zero. Final fidelity is evaluated against the requested destination $L$ at the declared end time, so actuator lag is counted rather than removed by a free settling interval.
+
+The command obeys $q_{\rm cmd}(0)=0$, $q_{\rm cmd}(T)=L$ and zero first and second endpoint derivatives. Across all primary tasks, fixed limits are
+\begin{equation}
+ -0.2L_{\rm ref}\le q_{\rm cmd}\le2.2L_{\rm ref},\quad
+ |\dot q_{\rm cmd}|\le5.308111\,a_0\omega_0,\quad
+ |\ddot q_{\rm cmd}|\le3.317569\,a_0\omega_0^2,
+ \label{eq:constraints}
+\end{equation}
+with $L_{\rm ref}=0.7\,\mu$m. These limits do not scale with task duration or distance.
+
+\begin{table}[ht]\centering\small
+\caption{Parameter provenance. A quoted loading-stage depth is not a calibrated transport operating point.}\label{tab:parameters}
+\begin{tabular}{lll}\toprule
+Quantity & Reference value / scan & Classification\\\midrule
+Mass & $170.9363302$ u & NIST tabulation \cite{nist}\\
+$U_0/h$ & $1.94$ MHz & Literature loading setting \cite{li}\\
+Waist $w$ & $0.7\,\mu$m & Model assumption\\
+$L/w$ & $0.5,1,2$ & Numerical tasks\\
+$\omega_0/(2\pi)$ & $30.60$ kHz & Derived from assumed $w$\\
+$\mathcal T$ & $8,12,16$ (maps) & Numerical tasks\\
+$\beta$ & $0.5,1,2,4$ & Assumed actuator scan\\
+Depth halfwidth $\sigma$ & $0$--$0.12$ & Assumed static uncertainty\\
+Thermal temperature & $0.2,2,10\,\mu$K & Conditional-state diagnostics\\
+\bottomrule\end{tabular}
+\end{table}
+The cited apparatus uses crossed AODs for tweezer generation and a galvanometer for approximately $300\,\mu$m region-to-region translation. Our distances are $0.35$--$1.4\,\mu$m and the response in Eq.~\eqref{eq:actuator} is assumed. We do not identify local one-dimensional predictions with a reproduction of that galvo operation.
+
+Ground-state fidelity is $F_0=|\langle\phi_{0,L}|\psi(T)\rangle|^2$, and loss of this fidelity is the primary risk. For thermal diagnostics we separately report $F_{\rm same}=\sum_np_n|\langle\phi_{n,L}|\psi_n(T)\rangle|^2$ and the final bound-subspace population $S_b$. They quantify different properties; neither measures internal-qubit coherence.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig1.png}\caption{Model pipeline and example actuator lag. Device response parameters are scenario assumptions.}\label{fig:system}\end{figure}
+
+\section{Benchmark and robust optimization}
+\subsection{Executable controls and uncertainty ensembles}
+The polynomial command family uses minimum jerk plus six endpoint-smooth corrections,
+\begin{equation}
+ q_{\rm cmd}=L(10s^3-15s^4+6s^5)+64L s^3(1-s)^3\sum_{k=0}^{5}c_k(2s-1)^k,\qquad s=t/T.
+\end{equation}
+Nominal training minimizes $1-F_0$ at reference depth and actuator parameters. Ensemble training minimizes its mean over three prescribed depth/bandwidth/delay scenarios, given independently of the later test data. These controls are then frozen while evaluating a depth-only distribution $\delta\sim\mathcal U[-\sigma,\sigma]$. Thus ensemble training against combined errors is not assumed to improve every single error sensitivity.
+
+Two comparison families use six randomized Sinc functions and the 17-variable auxiliary/residual basis of Ref.~\cite{wang}, respectively. They share the same fixed-depth Hamiltonian, physical constraints and stationary command endpoints. The latter basis is adapted to those endpoints and uses a common wide coefficient safeguard. The Sinc experiment is a parameter-family adaptation, not a rerun of the full dCRAB procedure of Ref.~\cite{pagano}. Minimum-jerk, STA and a frequency-zero construction \cite{guery} supply additional baselines in the Supplementary Material (SM).
+
+\subsection{Equal resource budgets, starts and risk metrics}
+We count one forward or one adjoint time-evolution sweep as one dynamics-resource unit. For each family and training objective, five starts receive caps of 60, 120 or 240 units each. These are common total allowances of 300, 600 or 1200 units, rather than equal iteration counts. The same spatial/time grid is used within a task. Classical constraint handling and stationary eigensolver setup are excluded from this proxy and documented separately. A nominal objective costs two units per evaluation, whereas the three-scenario objective costs six. Feasible incumbents are retained when a budget is exhausted.
+
+Restarts are selected using training loss only. Evaluation uses 64 new paired held-out depth, bandwidth and delay scenarios, independent of the earlier pilot sample. We report means, linear sample 95th percentiles, maximum sampled errors and empirical CVaR$_{.95}$. The latter integrates the upper 5\% of the empirical distribution using fractional boundary weight, not a rounded top-$k$ average. Five-start best/median scores, a declared mean-error failure target of 0.01, optimizer termination and bootstrap intervals are tabulated in the SM.
+
+The equal-budget results in Fig.~\ref{fig:budget} do not give a single universally dominant family. At $\mathcal T=8$, the 17-variable adaptation has the smallest tested mean among these families, but the strategies still miss the 0.01 mean-error target. At $\mathcal T=12$, the Sinc ensemble adaptation attains a mean near $9.14\times10^{-4}$, compared with approximately $1.09\times10^{-3}$ for polynomial ensemble training at the largest allowance. These rankings describe the specified search and test protocol.
+
+Mean improvement also need not improve the tail. At $\mathcal T=8$, polynomial ensemble training reduces mean error from approximately 0.0726 to 0.0708 while increasing the worst sampled error from 0.212 to 0.232. The CVaR comparison in the SM confirms this counterexample. A mean-risk objective alone is therefore insufficient to promise protection against unfavorable shots.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{main2_budget.png}\caption{Equal allowed dynamics budgets, including five restart slots. Solid/dashed lines denote nominal/ensemble training; coefficients are selected by training loss before held-out evaluation. Early convergence can leave allowance unused.}\label{fig:budget}\end{figure}
+
+\subsection{Pointwise numerical verification}
+Stationary spectral eigenstates and midpoint Strang propagation are checked against a harmonic analytic solution and an independent adaptive integrator. An adjoint directional-derivative test includes the actuator chain. Fixed-control convergence is reported point by point rather than inferred from normalization. The SM contains 60 grid/time/domain rows for 12 tasks. For example, at $\mathcal T=12,\beta=2$, the error changes from about $6.958\times10^{-9}$ to $6.999\times10^{-9}$ on temporal refinement; its change must be compared with that particular error scale. New region boundaries receive six independent refinement checks, including a case where the quadratic theory fails. Noisy-region classification uses an explicit tie tolerance.
+
+\input{boundary_results.tex}
+
+\section{Discussion and conclusion}
+The main outcome is a conditional strategy-selection rule. For a fixed executable policy library, a positive nominal robustness cost and a positive reduction in depth-error curvature can produce a quantitative crossover. The region maps show how that balance changes with actuator bandwidth, duration and distance. They also identify no-crossing regimes and settings where both choices have unacceptable mean error. Reoptimizing for each uncertainty value is a different task and can remove the crossover of the previously frozen pair.
+
+Near the harmonic limit, a depth error changes the trap frequency and hence the phase cancellation on which fast transport relies. Actuator filtering and finite Gaussian depth alter both the residual nominal excitation and its sensitivity. Increasing distance also changes excursions relative to the waist and activates different command constraints. The competing changes in $\Delta_0$ and $\Delta_2$ explain why there is no single distance-independent threshold or monotone bandwidth ordering across the studied library.
+
+Physical sensitivity limits extrapolation. Holding the controls and physical task fixed while reducing the assumed waist to $0.8w$ gives a depth-averaged error near 0.118 for the ensemble waveform but only 0.00181 for the nominal waveform. The primary ensemble did not protect against such a waist change. Explicit sampled/quantized realization likewise changes the risk (Fig.~\ref{fig:scope}). These are assumed hardware scenarios, not measured transfer functions.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{main6_physical_scope.png}\caption{Independent depth/waist sensitivity and explicit sampled/quantized realization at fixed controls. The same physical time, distance and reference units are retained during sensitivity scans.}\label{fig:scope}\end{figure}
+
+The time results are necessary/achieved performance brackets for the stated command task. Their unresolved gap is not a fundamental quantum speed limit. The primary risk is motional ground-state infidelity, not device survival, internal coherence or complete reloading throughput. Three-domain thermal checks improve the finite-box assessment but remain conditional one-dimensional trapped-state calculations. Correlated time-dependent noise and measured device response are outside the present model.
+
+We conclude that uncertainty can change which executable transport policy is preferable, but the choice must account for approximation validity, computational resources and tail behavior. The combined region maps, retuning comparison and physical-sensitivity checks provide a reproducible basis for that decision.
+
+\section*{Data and code availability}
+Source, frozen controls, scenario seeds, failed searches and figure scripts accompany the manuscript. The main revision entry point is \texttt{experiments/reproduce\_major\_revision.py}; the earlier fixed-hardware study uses \texttt{experiments/reproduce\_boundary\_study.py}. The historical pilot remains available through \texttt{experiments/reproduce.py}. Tables in the SM give the numerical details needed to read the results independently of JSON files. Public external-data replay and its unresolved source-access issue are reported only as a technical audit in the SM, not as evidence of algorithmic superiority.
+\begin{thebibliography}{10}
+\bibitem{chen} X. Chen et al., Phys. Rev. A \textbf{84}, 043415 (2011), \href{https://doi.org/10.1103/PhysRevA.84.043415}{doi:10.1103/PhysRevA.84.043415}.
+\bibitem{guery} D. Gu\'ery-Odelin and J. G. Muga, Phys. Rev. A \textbf{90}, 063425 (2014), \href{https://doi.org/10.1103/PhysRevA.90.063425}{doi:10.1103/PhysRevA.90.063425}.
+\bibitem{pagano} A. Pagano et al., Phys. Rev. Research \textbf{6}, 033282 (2024), \href{https://doi.org/10.1103/PhysRevResearch.6.033282}{doi:10.1103/PhysRevResearch.6.033282}.
+\bibitem{cicali} C. Cicali et al., Phys. Rev. Applied \textbf{24}, 024070 (2025), \href{https://doi.org/10.1103/7r3w-8m61}{doi:10.1103/7r3w-8m61}.
+\bibitem{wang} W.-h. Wang et al., \href{https://arxiv.org/abs/2610.25020}{arXiv:2610.25020v1} (2026), preprint.
+\bibitem{li} Y. Li et al., Science \textbf{393}, 1213--1216 (2026), \href{https://doi.org/10.1126/science.adz9952}{doi:10.1126/science.adz9952}; author-preprint appendices at \href{https://arxiv.org/abs/2506.15633}{arXiv:2506.15633v1}.
+\bibitem{nist} NIST, \href{https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Yb}{Atomic Weights and Isotopic Compositions for Ytterbium}, accessed 28 October 2026.
+\bibitem{zenodo} A. Pagano et al., Simulation data for ``Optimal control transport of neutral atoms in optical tweezers at finite temperature'', version 1.0 (2024), \href{https://doi.org/10.5281/zenodo.12526758}{doi:10.5281/zenodo.12526758}.
+\end{thebibliography}
+\end{document}

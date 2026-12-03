@@ -1,0 +1,929 @@
+[
+  {
+    "scale": 0.75,
+    "T": 12.0,
+    "bw": 2.0,
+    "controls": [
+      {
+        "duration": 12.0,
+        "distance": 11.94324961069991,
+        "bandwidth": 2.0,
+        "family": "poly",
+        "robust": false,
+        "seed": 0,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 2.051191960728005e-08,
+        "iterations": 13,
+        "objective_calls": 17,
+        "scenario_propagations": 17,
+        "seconds": 1.3076274000341073,
+        "coeff": [
+          -0.005813059390735337,
+          0.009064296572454316,
+          0.0007935363509506664,
+          -0.16829656617930552,
+          -0.003100886802952832,
+          -0.06553601114526914
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 1.8844443577190617,
+          "amax": 0.4232964631651903,
+          "qmin": 0.0,
+          "qmax": 11.943249610700068
+        },
+        "start_mode": "zero",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      },
+      {
+        "duration": 12.0,
+        "distance": 11.94324961069991,
+        "bandwidth": 2.0,
+        "family": "poly",
+        "robust": true,
+        "seed": 0,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 1.820469564558132e-05,
+        "iterations": 26,
+        "objective_calls": 30,
+        "scenario_propagations": 90,
+        "seconds": 6.654162099992391,
+        "coeff": [
+          -0.047881122127607124,
+          -0.03054947068324092,
+          0.08740114194690524,
+          -0.2296387150440211,
+          -0.4462254626239592,
+          -0.5
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 1.8466642658066708,
+          "amax": 0.698591507999576,
+          "qmin": 0.0,
+          "qmax": 11.943249610691309
+        },
+        "start_mode": "zero",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      }
+    ],
+    "candidates": [
+      [
+        {
+          "duration": 12.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 2.0,
+          "family": "poly",
+          "robust": false,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 2.051191960728005e-08,
+          "iterations": 13,
+          "objective_calls": 17,
+          "scenario_propagations": 17,
+          "seconds": 1.3076274000341073,
+          "coeff": [
+            -0.005813059390735337,
+            0.009064296572454316,
+            0.0007935363509506664,
+            -0.16829656617930552,
+            -0.003100886802952832,
+            -0.06553601114526914
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 1.8844443577190617,
+            "amax": 0.4232964631651903,
+            "qmin": 0.0,
+            "qmax": 11.943249610700068
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 12.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 2.0,
+          "family": "poly",
+          "robust": false,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 2.1316356790812563e-08,
+          "iterations": 12,
+          "objective_calls": 16,
+          "scenario_propagations": 16,
+          "seconds": 1.24066650000168,
+          "coeff": [
+            -0.005896091133480106,
+            0.00904036376966947,
+            0.0006855794226117088,
+            -0.1681137483826378,
+            -0.003047403269518884,
+            -0.06597098454991968
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 1.8844009790092522,
+            "amax": 0.42342126032535177,
+            "qmin": 0.0,
+            "qmax": 11.943249610700066
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ],
+      [
+        {
+          "duration": 12.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 2.0,
+          "family": "poly",
+          "robust": true,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 1.820469564558132e-05,
+          "iterations": 26,
+          "objective_calls": 30,
+          "scenario_propagations": 90,
+          "seconds": 6.654162099992391,
+          "coeff": [
+            -0.047881122127607124,
+            -0.03054947068324092,
+            0.08740114194690524,
+            -0.2296387150440211,
+            -0.4462254626239592,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 1.8466642658066708,
+            "amax": 0.698591507999576,
+            "qmin": 0.0,
+            "qmax": 11.943249610691309
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 12.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 2.0,
+          "family": "poly",
+          "robust": true,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 1.83388432346554e-05,
+          "iterations": 8,
+          "objective_calls": 11,
+          "scenario_propagations": 33,
+          "seconds": 2.451880499953404,
+          "coeff": [
+            -0.05194742186715599,
+            -0.030304704932364816,
+            0.09847959279014462,
+            -0.22772280220778768,
+            -0.4999723381366386,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 1.854905739534729,
+            "amax": 0.717878802131755,
+            "qmin": 0.0,
+            "qmax": 11.943249610690458
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ]
+    ],
+    "created_utc": "2026-11-02T09:39:45.173273+00:00",
+    "delta0": 2.8635026727563684e-05,
+    "local_depth_offsets": [
+      0.0,
+      -0.002,
+      0.002,
+      -0.004,
+      0.004,
+      -0.008,
+      0.008
+    ],
+    "local_errors": [
+      [
+        2.2358490947560483e-08,
+        3.596768400560002e-06,
+        3.453865445646187e-06,
+        1.4408523353215408e-05,
+        1.3663712936984318e-05,
+        5.868920248097709e-05,
+        5.3527215824855645e-05
+      ],
+      [
+        2.8657385218511244e-05,
+        2.59253934070669e-05,
+        3.181885943481788e-05,
+        2.367271264924753e-05,
+        3.536261441960953e-05,
+        2.081803638265267e-05,
+        4.3420996675425094e-05
+      ]
+    ],
+    "estimates": [
+      {
+        "h": 0.002,
+        "delta2": 1.6441086148621942,
+        "sigma": 0.01022254825063079
+      },
+      {
+        "h": 0.004,
+        "delta2": 1.6441851672793772,
+        "sigma": 0.010222310269561795
+      }
+    ],
+    "predicted_root": 0.010222310269561795,
+    "forecast": "N to R crossing",
+    "prospective_search_bracket": [
+      0.009200079242605616,
+      0.01124480307569387
+    ],
+    "bracket_definition": "Heuristic 10% envelope of the two finite-difference predictions; not a confidence/certified interval",
+    "no_crossing_scope": "Only local depth behavior predicted; test through sigma=0.04 without extending a global claim"
+  },
+  {
+    "scale": 1.25,
+    "T": 14.0,
+    "bw": 3.0,
+    "controls": [
+      {
+        "duration": 14.0,
+        "distance": 19.905416017833183,
+        "bandwidth": 3.0,
+        "family": "poly",
+        "robust": false,
+        "seed": 0,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 5.42243139278753e-10,
+        "iterations": 11,
+        "objective_calls": 15,
+        "scenario_propagations": 15,
+        "seconds": 1.1291777999722399,
+        "coeff": [
+          -0.0012642983801648253,
+          0.08303949402964697,
+          0.0007305949352595853,
+          -0.09504297180661775,
+          -0.0006730313705685643,
+          -0.0895599437216174
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 2.9020575423105908,
+          "amax": 0.6445461622206494,
+          "qmin": 0.0,
+          "qmax": 19.90541601783633
+        },
+        "start_mode": "zero",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      },
+      {
+        "duration": 14.0,
+        "distance": 19.905416017833183,
+        "bandwidth": 3.0,
+        "family": "poly",
+        "robust": true,
+        "seed": 1,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 9.497146748567904e-05,
+        "iterations": 14,
+        "objective_calls": 19,
+        "scenario_propagations": 57,
+        "seconds": 4.284766800003126,
+        "coeff": [
+          -0.022450649418564082,
+          0.011356911303320852,
+          0.015442238388890988,
+          -0.015135326680702865,
+          -0.09043125546978403,
+          -0.5
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 2.7076748166225326,
+          "amax": 0.6160171660574777,
+          "qmin": 0.0,
+          "qmax": 19.905416017852144
+        },
+        "start_mode": "harmonic",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      }
+    ],
+    "candidates": [
+      [
+        {
+          "duration": 14.0,
+          "distance": 19.905416017833183,
+          "bandwidth": 3.0,
+          "family": "poly",
+          "robust": false,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 5.42243139278753e-10,
+          "iterations": 11,
+          "objective_calls": 15,
+          "scenario_propagations": 15,
+          "seconds": 1.1291777999722399,
+          "coeff": [
+            -0.0012642983801648253,
+            0.08303949402964697,
+            0.0007305949352595853,
+            -0.09504297180661775,
+            -0.0006730313705685643,
+            -0.0895599437216174
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.9020575423105908,
+            "amax": 0.6445461622206494,
+            "qmin": 0.0,
+            "qmax": 19.90541601783633
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 14.0,
+          "distance": 19.905416017833183,
+          "bandwidth": 3.0,
+          "family": "poly",
+          "robust": false,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 5.774705158501092e-10,
+          "iterations": 13,
+          "objective_calls": 17,
+          "scenario_propagations": 17,
+          "seconds": 1.2820226000039838,
+          "coeff": [
+            -0.0014371718749532532,
+            0.0828803959794791,
+            0.0008172001198212768,
+            -0.09519145707627344,
+            -0.001231217239165785,
+            -0.08993751077205013
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.9016108722085425,
+            "amax": 0.6443879356639671,
+            "qmin": 0.0,
+            "qmax": 19.905416017836323
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ],
+      [
+        {
+          "duration": 14.0,
+          "distance": 19.905416017833183,
+          "bandwidth": 3.0,
+          "family": "poly",
+          "robust": true,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 9.497147593344006e-05,
+          "iterations": 22,
+          "objective_calls": 26,
+          "scenario_propagations": 78,
+          "seconds": 5.83094539999729,
+          "coeff": [
+            -0.022474094260704923,
+            0.011357019139078724,
+            0.01546279677100676,
+            -0.015133612954288715,
+            -0.090564775961584,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.7076955775890656,
+            "amax": 0.6160349940097984,
+            "qmin": 0.0,
+            "qmax": 19.905416017852136
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 14.0,
+          "distance": 19.905416017833183,
+          "bandwidth": 3.0,
+          "family": "poly",
+          "robust": true,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 9.497146748567904e-05,
+          "iterations": 14,
+          "objective_calls": 19,
+          "scenario_propagations": 57,
+          "seconds": 4.284766800003126,
+          "coeff": [
+            -0.022450649418564082,
+            0.011356911303320852,
+            0.015442238388890988,
+            -0.015135326680702865,
+            -0.09043125546978403,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.7076748166225326,
+            "amax": 0.6160171660574777,
+            "qmin": 0.0,
+            "qmax": 19.905416017852144
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ]
+    ],
+    "created_utc": "2026-11-02T09:39:58.735033+00:00",
+    "delta0": 0.00018647879367494902,
+    "local_depth_offsets": [
+      0.0,
+      -0.002,
+      0.002,
+      -0.004,
+      0.004,
+      -0.008,
+      0.008
+    ],
+    "local_errors": [
+      [
+        9.100888931357076e-10,
+        2.6027449109289336e-06,
+        2.5158932211999385e-06,
+        1.057124367476181e-05,
+        9.904229580137702e-06,
+        4.364012887680957e-05,
+        3.835840563692905e-05
+      ],
+      [
+        0.00018647970376384215,
+        0.00019010223918158875,
+        0.00018247588726594266,
+        0.00019332776134595164,
+        0.00017810807935880746,
+        0.0001985330616721681,
+        0.0001683570108528265
+      ]
+    ],
+    "estimates": [
+      {
+        "h": 0.002,
+        "delta2": 1.374524758623874,
+        "sigma": 0.02853080774247064
+      },
+      {
+        "h": 0.004,
+        "delta2": 1.3748262437524028,
+        "sigma": 0.028527679315918097
+      }
+    ],
+    "predicted_root": 0.028527679315918097,
+    "forecast": "N to R crossing",
+    "prospective_search_bracket": [
+      0.025674911384326288,
+      0.0313838885167177
+    ],
+    "bracket_definition": "Heuristic 10% envelope of the two finite-difference predictions; not a confidence/certified interval",
+    "no_crossing_scope": "Only local depth behavior predicted; test through sigma=0.04 without extending a global claim"
+  },
+  {
+    "scale": 0.75,
+    "T": 8.0,
+    "bw": 1.5,
+    "controls": [
+      {
+        "duration": 8.0,
+        "distance": 11.94324961069991,
+        "bandwidth": 1.5,
+        "family": "poly",
+        "robust": false,
+        "seed": 1,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.0004253157258818918,
+        "iterations": 35,
+        "objective_calls": 39,
+        "scenario_propagations": 39,
+        "seconds": 2.9698201999999583,
+        "coeff": [
+          0.031119049371967532,
+          -0.23036237555439806,
+          -0.049324004559296586,
+          -0.5,
+          0.5,
+          -0.5
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 2.1508339674367605,
+          "amax": 2.3654296975039735,
+          "qmin": 0.0,
+          "qmax": 11.943249610706774
+        },
+        "start_mode": "harmonic",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      },
+      {
+        "duration": 8.0,
+        "distance": 11.94324961069991,
+        "bandwidth": 1.5,
+        "family": "poly",
+        "robust": true,
+        "seed": 0,
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.04428706293889051,
+        "iterations": 24,
+        "objective_calls": 29,
+        "scenario_propagations": 87,
+        "seconds": 6.483142799988855,
+        "coeff": [
+          0.04718771118228022,
+          -0.23146224402433144,
+          0.12931238762920652,
+          -0.4999999999999992,
+          0.5,
+          -0.5
+        ],
+        "audit": {
+          "feasible": true,
+          "vmax": 2.108440665162803,
+          "amax": 2.68578363957217,
+          "qmin": 0.0,
+          "qmax": 11.943249610706632
+        },
+        "start_mode": "zero",
+        "grid": {
+          "n": 768,
+          "steps": 900
+        },
+        "constraints": {
+          "vmax": 5.308110938088849,
+          "amax": 3.3175693363055307,
+          "qmin": -3.1848665628533097,
+          "qmax": 35.033532191386406
+        }
+      }
+    ],
+    "candidates": [
+      [
+        {
+          "duration": 8.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 1.5,
+          "family": "poly",
+          "robust": false,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 0.00042531572639337156,
+          "iterations": 42,
+          "objective_calls": 47,
+          "scenario_propagations": 47,
+          "seconds": 3.5154340000008233,
+          "coeff": [
+            0.031118324785649697,
+            -0.23036228505217488,
+            -0.049333495247158625,
+            -0.5,
+            0.4999999999999999,
+            -0.4999999999999999
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.150837825566576,
+            "amax": 2.3654129793909684,
+            "qmin": 0.0,
+            "qmax": 11.943249610706774
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 8.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 1.5,
+          "family": "poly",
+          "robust": false,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 0.0004253157258818918,
+          "iterations": 35,
+          "objective_calls": 39,
+          "scenario_propagations": 39,
+          "seconds": 2.9698201999999583,
+          "coeff": [
+            0.031119049371967532,
+            -0.23036237555439806,
+            -0.049324004559296586,
+            -0.5,
+            0.5,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.1508339674367605,
+            "amax": 2.3654296975039735,
+            "qmin": 0.0,
+            "qmax": 11.943249610706774
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ],
+      [
+        {
+          "duration": 8.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 1.5,
+          "family": "poly",
+          "robust": true,
+          "seed": 0,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 0.04428706293889051,
+          "iterations": 24,
+          "objective_calls": 29,
+          "scenario_propagations": 87,
+          "seconds": 6.483142799988855,
+          "coeff": [
+            0.04718771118228022,
+            -0.23146224402433144,
+            0.12931238762920652,
+            -0.4999999999999992,
+            0.5,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.108440665162803,
+            "amax": 2.68578363957217,
+            "qmin": 0.0,
+            "qmax": 11.943249610706632
+          },
+          "start_mode": "zero",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        },
+        {
+          "duration": 8.0,
+          "distance": 11.94324961069991,
+          "bandwidth": 1.5,
+          "family": "poly",
+          "robust": true,
+          "seed": 1,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "objective": 0.04428706294442856,
+          "iterations": 8,
+          "objective_calls": 12,
+          "scenario_propagations": 36,
+          "seconds": 2.728214700007811,
+          "coeff": [
+            0.04718814575133363,
+            -0.23146189387586133,
+            0.12931625735268767,
+            -0.5,
+            0.5,
+            -0.5
+          ],
+          "audit": {
+            "feasible": true,
+            "vmax": 2.1084415662580014,
+            "amax": 2.6857900770754783,
+            "qmin": 0.0,
+            "qmax": 11.943249610706632
+          },
+          "start_mode": "harmonic",
+          "grid": {
+            "n": 768,
+            "steps": 900
+          },
+          "constraints": {
+            "vmax": 5.308110938088849,
+            "amax": 3.3175693363055307,
+            "qmin": -3.1848665628533097,
+            "qmax": 35.033532191386406
+          }
+        }
+      ]
+    ],
+    "created_utc": "2026-11-02T09:40:15.479134+00:00",
+    "delta0": 0.0012215776212292084,
+    "local_depth_offsets": [
+      0.0,
+      -0.002,
+      0.002,
+      -0.004,
+      0.004,
+      -0.008,
+      0.008
+    ],
+    "local_errors": [
+      [
+        0.0004254862505694845,
+        0.0004749928197156361,
+        0.00045957354690928653,
+        0.0006089110931558617,
+        0.0005764179979262929,
+        0.0011331553892693913,
+        0.0010549415106384519
+      ],
+      [
+        0.001647063871798693,
+        0.0019640287194276906,
+        0.0014158575228866432,
+        0.0023674881433336514,
+        0.001269652548541611,
+        0.00343672556361152,
+        0.0012291172370383352
+      ]
+    ],
+    "estimates": [
+      {
+        "h": 0.002,
+        "delta2": -0.5411583077485922,
+        "sigma": null
+      },
+      {
+        "h": 0.004,
+        "delta2": -0.541022395918187,
+        "sigma": null
+      }
+    ],
+    "predicted_root": null,
+    "forecast": "No local N to R crossing",
+    "prospective_search_bracket": null,
+    "bracket_definition": "Heuristic 10% envelope of the two finite-difference predictions; not a confidence/certified interval",
+    "no_crossing_scope": "Only local depth behavior predicted; test through sigma=0.04 without extending a global claim"
+  }
+]

@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\title{Supplementary methods and evidence ledger}
+\author{Preliminary computational research draft}
+\date{28 October 2026}
+\begin{document}\maketitle
+\section{Propagation and normalization}
+States absorb $\sqrt{\Delta x}$ into their grid coefficients and have Euclidean norm one. Kinetic propagation uses FFT wavevectors $2\pi\,\mathrm{fftfreq}(N,\Delta x)$. Each substep is
+\[S_j=e^{-iV(t_{j+1/2})\Delta t/2}\,\mathcal F^{-1}e^{-ik^2\Delta t/2}\mathcal F\,e^{-iV(t_{j+1/2})\Delta t/2}.\]
+Pilot controls are propagated at 1024 spatial points and 2400 time steps, then held fixed for 2048-point, 4800-step checks. Margins are 24 and 32 oscillator lengths. Gaussian optimization uses 768 points and 700 steps; reported values are refined propagations rather than optimizer-grid outputs. No absorbers are used in reported pilot results.
+\section{Exact harmonic reference}
+For a substep-constant trap center, define
+\[z=2\sin(\omega\Delta t/2)\sum_{j=0}^{M-1}q_j e^{i\omega(M-j-1/2)\Delta t}.\]
+Then $x_c=\mathrm{Im}\,z$, $v_c=\omega\mathrm{Re}\,z$ and $n_{\rm ex}=[\omega(x_c-L)^2+v_c^2/\omega]/2$. The coherent-state ground overlap is $e^{-n_{\rm ex}}$. This formula includes filtered endpoint lag and is independent of Fourier propagation.
+\section{Thermal conditioning}
+The thermal distribution is normalized over negative-energy states of the stationary Fourier Hamiltonian. Each retained initial state is propagated separately. The omitted initial probability bounds the bias in any bounded probability observable; reporting the retained ensemble without its coverage is insufficient. Eight- and sixteen-state evaluations and coverage are saved in \texttt{validation/thermal\_truncation.json}. Finite-box near-threshold bound states require further checks for higher temperatures.
+\section{Classical necessary bounds}
+Under fixed speed and acceleration constraints on a rest-to-rest classical coordinate,
+\[T_{\min}\ge\begin{cases}2\sqrt{L/a_{\max}},&L\le v_{\max}^2/a_{\max},\\ L/v_{\max}+v_{\max}/a_{\max},&L>v_{\max}^2/a_{\max}.\end{cases}\]
+These are not quantum speed limits. Our command limits scale with task duration and cannot be substituted as fixed physical limits to establish a minimum feasible time. The Gaussian force maximum occurs at $|x-q|=w/2$. The corresponding Ehrenfest bound requires specified initial and final first moments; a fidelity target alone is insufficient on an unbounded domain.
+\section{Evidence ledger}
+\begin{itemize}
+\item \texttt{validation/report.json}: harmonic analytic, stationary finite-difference and reference grid checks.
+\item \texttt{validation/independent\_integrator.json}: adaptive DOP853 cross-check.
+\item \texttt{validation/pilot\_convergence.json}: fixed-waveform spatial, temporal and domain refinement.
+\item \texttt{validation/rejected\_runs.json}: a collocation-feasible command rejected on dense audit.
+\item \texttt{results/raw/optimization\_logs.json}: all archived local searches, status, initial seeds, costs and Gaussian iteration traces.
+\item \texttt{results/raw/holdout\_scenarios.csv}: reproducible static-parameter test draws.
+\item \texttt{results/raw/hardware\_ablation.json}: illustrative delay, sampling, quantization and combined cases.
+\end{itemize}
+\section{Uncompleted analyses}
+Severe loss, absorber flux, correlated noise, measured transfer functions, final supplementary reconciliation, distribution-shift validation, common-setting literature reproduction, new crossover criteria and global optimality remain pending. The nominal one-pole inverse-filter comparator and a 128-scenario Gaussian holdout have been completed; these do not resolve the remaining omissions.
+\end{document}

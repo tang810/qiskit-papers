@@ -1,0 +1,8 @@
+{
+  "cycles": 12,
+  "accepted_runs": 11,
+  "rejected_runs": 1,
+  "synthetic_only": true,
+  "hardware_control": "disabled",
+  "sequence_execution": "not_authorized"
+}

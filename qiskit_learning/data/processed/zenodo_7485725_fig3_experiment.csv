@@ -1,0 +1,7 @@
+interaction,interaction_error,synthetic_tunnelling,synthetic_tunnelling_error,flux,hall_imbalance,standard_error,shots,source_figure,observable_transform
+6.56,nan,0.445906,0.0103378,1.0053096491487339,0.160489,0.0337253,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H
+6.56,nan,1.15936,0.0723549,1.0053096491487339,0.568342,0.0608901,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H
+6.56,nan,2.21564,0.0774486,1.0053096491487339,1.29716,0.122441,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H
+6.56,nan,3.39474,0.369718,1.0053096491487339,0.87227,0.0893593,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H
+6.56,nan,4.27778,0.183501,1.0053096491487339,1.28465,0.220103,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H
+6.56,nan,5.33041,0.257719,1.0053096491487339,1.16348,0.477897,0,Fig3,time_averaged_tilde_ty_over_ty_times_Delta_H

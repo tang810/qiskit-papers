@@ -1,0 +1,130 @@
+[
+  {
+    "figure": "fig1",
+    "pixels": [
+      3872,
+      2791
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 642.802614379085,
+    "nominal_width_inches": 6.453346240025814,
+    "scale_to_153mm": 0.9334106404958676,
+    "conservative_min_font_pt": 6.533874483471074,
+    "vector_eps": true
+  },
+  {
+    "figure": "main2_budget",
+    "pixels": [
+      3870,
+      3089
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 642.4705882352941,
+    "nominal_width_inches": 6.450012900025801,
+    "scale_to_153mm": 0.9338930232558139,
+    "conservative_min_font_pt": 6.537251162790698,
+    "vector_eps": true
+  },
+  {
+    "figure": "main3_gaussian_regions",
+    "pixels": [
+      3576,
+      3623
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 593.6627450980392,
+    "nominal_width_inches": 5.960011920023841,
+    "scale_to_153mm": 1.0106728187919463,
+    "conservative_min_font_pt": 7.074709731543624,
+    "vector_eps": true
+  },
+  {
+    "figure": "main4_criterion",
+    "pixels": [
+      3572,
+      3157
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 592.9986928104576,
+    "nominal_width_inches": 5.953345240023814,
+    "scale_to_153mm": 1.0118045912653975,
+    "conservative_min_font_pt": 7.082632138857782,
+    "vector_eps": true
+  },
+  {
+    "figure": "main5_feasibility",
+    "pixels": [
+      3573,
+      3929
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 593.1647058823529,
+    "nominal_width_inches": 5.955011910023821,
+    "scale_to_153mm": 1.011521410579345,
+    "conservative_min_font_pt": 7.080649874055416,
+    "vector_eps": true
+  },
+  {
+    "figure": "main6_physical_scope",
+    "pixels": [
+      3869,
+      1493
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 642.3045751633987,
+    "nominal_width_inches": 6.448346230025794,
+    "scale_to_153mm": 0.9341344016541742,
+    "conservative_min_font_pt": 6.538940811579219,
+    "vector_eps": true
+  },
+  {
+    "figure": "supp_retuning_starts",
+    "pixels": [
+      3572,
+      2251
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 592.9986928104576,
+    "nominal_width_inches": 5.953345240023814,
+    "scale_to_153mm": 1.0118045912653975,
+    "conservative_min_font_pt": 7.082632138857782,
+    "vector_eps": true
+  },
+  {
+    "figure": "supp_thermal_convergence",
+    "pixels": [
+      3576,
+      2245
+    ],
+    "nominal_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "effective_dpi_at_153mm": 593.6627450980392,
+    "nominal_width_inches": 5.960011920023841,
+    "scale_to_153mm": 1.0106728187919463,
+    "conservative_min_font_pt": 7.074709731543624,
+    "vector_eps": true
+  }
+]

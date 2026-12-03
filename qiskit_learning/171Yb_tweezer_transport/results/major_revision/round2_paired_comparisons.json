@@ -1,0 +1,704 @@
+[
+  {
+    "T": 8.0,
+    "comparison": "poly R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.0017810444211966009,
+      "ci95": [
+        -0.0046310341562797825,
+        0.0011069548490084643
+      ],
+      "conclusion": "unresolved"
+    },
+    "q95": {
+      "difference": 0.0029748744405618255,
+      "ci95": [
+        -0.016709112386581848,
+        0.017884953580460244
+      ],
+      "conclusion": "unresolved"
+    },
+    "worst_sample": {
+      "difference": 0.020629456719094885,
+      "ci95": [
+        -0.012330613719130468,
+        0.020629456719094885
+      ],
+      "conclusion": "unresolved"
+    },
+    "empirical_cvar95": {
+      "difference": 0.003604434449219873,
+      "ci95": [
+        -0.011609057126555473,
+        0.019525529114528345
+      ],
+      "conclusion": "unresolved"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "sinc R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.0021412594704763033,
+      "ci95": [
+        -0.00640011008240921,
+        0.002187860874312536
+      ],
+      "conclusion": "unresolved"
+    },
+    "q95": {
+      "difference": 0.006979030419772242,
+      "ci95": [
+        -0.024436230743739712,
+        0.025920933000623952
+      ],
+      "conclusion": "unresolved"
+    },
+    "worst_sample": {
+      "difference": 0.03014605400021908,
+      "ci95": [
+        -0.005531081611716004,
+        0.03014605400021908
+      ],
+      "conclusion": "unresolved"
+    },
+    "empirical_cvar95": {
+      "difference": 0.010397602431884673,
+      "ci95": [
+        -0.011385204617476741,
+        0.028721239204767657
+      ],
+      "conclusion": "unresolved"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "wang17 R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.00535099150302968,
+      "ci95": [
+        -0.007470936501492608,
+        -0.0032604018606337873
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.0016912905383837384,
+      "ci95": [
+        -0.019426748146748718,
+        0.005627669634639343
+      ],
+      "conclusion": "unresolved"
+    },
+    "worst_sample": {
+      "difference": 0.0071025428424892345,
+      "ci95": [
+        -0.019426748146748718,
+        0.0071025428424892345
+      ],
+      "conclusion": "unresolved"
+    },
+    "empirical_cvar95": {
+      "difference": -0.002296626932494994,
+      "ci95": [
+        -0.015282971516866195,
+        0.006826171313104007
+      ],
+      "conclusion": "unresolved"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "sinc - poly N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.00922961127965112,
+      "ci95": [
+        0.007601670827204704,
+        0.010906032852207438
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.022032446610418893,
+      "ci95": [
+        0.0166110605082658,
+        0.02225177819486379
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.020073780968744237,
+      "ci95": [
+        0.019336561166556243,
+        0.02225177819486379
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.02026064831210539,
+      "ci95": [
+        0.019336561166556243,
+        0.021571154061701403
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "wang17 - poly N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.012053128582333233,
+      "ci95": [
+        -0.01482307026661384,
+        -0.009418694771803722
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.031482451414821366,
+      "ci95": [
+        -0.03499857674400264,
+        -0.02155046479496353
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.027723913171302406,
+      "ci95": [
+        -0.03375903585452478,
+        -0.027723913171302406
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.03034171235254235,
+      "ci95": [
+        -0.033321426140901084,
+        -0.024430268960639517
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "sinc - wang17 N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.021282739861984354,
+      "ci95": [
+        0.017075902497629327,
+        0.025684515120778226
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.05351489802524026,
+      "ci95": [
+        0.03853586866261646,
+        0.05724131635717472
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.04779769414004664,
+      "ci95": [
+        0.04779769414004664,
+        0.05474446412124445
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.05060236066464774,
+      "ci95": [
+        0.04443280652621422,
+        0.05465793776987046
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "sinc - poly R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.008869396230371418,
+      "ci95": [
+        0.0068907541661087585,
+        0.010954475864347763
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.02603660258962931,
+      "ci95": [
+        0.011856772874422883,
+        0.027454755804075304
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.029590378249868432,
+      "ci95": [
+        0.025030219087075256,
+        0.029590378249868432
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.02705381629477019,
+      "ci95": [
+        0.01959981235270434,
+        0.029405615885615993
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "wang17 - poly R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.015623075664166312,
+      "ci95": [
+        -0.01908683703444731,
+        -0.01225571513149985
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.03614861639376693,
+      "ci95": [
+        -0.03944203482080799,
+        -0.030229992892330748
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.041250827047908056,
+      "ci95": [
+        -0.041250827047908056,
+        -0.03306400140473498
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.036242773734257216,
+      "ci95": [
+        -0.04081915286250007,
+        -0.032401260299035145
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 8.0,
+    "comparison": "sinc - wang17 R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.02449247189453773,
+      "ci95": [
+        0.0193698262877493,
+        0.02971010816334278
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.06218521898339624,
+      "ci95": [
+        0.042202628439947903,
+        0.0666989912453676
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.07084120529777649,
+      "ci95": [
+        0.05809422049181023,
+        0.07084120529777649
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.0632965900290274,
+      "ci95": [
+        0.05234846683988373,
+        0.07022476874811606
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "poly R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.004394482600576585,
+      "ci95": [
+        -0.0056123723596094325,
+        -0.003261214776140551
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.012840902447762204,
+      "ci95": [
+        -0.014025760193247971,
+        -0.006226844564567493
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.02043581451626386,
+      "ci95": [
+        -0.020643873114474687,
+        -0.01175563512543032
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.014847936950323014,
+      "ci95": [
+        -0.0201629051892438,
+        -0.009806716088398644
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "sinc R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.005630550282848711,
+      "ci95": [
+        -0.007122464744144251,
+        -0.004244821963052932
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.01645525857194191,
+      "ci95": [
+        -0.017583535611090828,
+        -0.008921345637304305
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.025474211583739526,
+      "ci95": [
+        -0.025544261447301153,
+        -0.015757264105346058
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.01911691311178499,
+      "ci95": [
+        -0.024984246604703886,
+        -0.013237378510915892
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "wang17 R - N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.005547028396909117,
+      "ci95": [
+        -0.00705500581955168,
+        -0.004137483471822348
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.016119283529402374,
+      "ci95": [
+        -0.017560074390395086,
+        -0.007975369749626857
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.024635960876370988,
+      "ci95": [
+        -0.024966293428084763,
+        -0.014603766974084054
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.018310433280322086,
+      "ci95": [
+        -0.024421915702371025,
+        -0.012183752800945939
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "sinc - poly N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.0010624150134419998,
+      "ci95": [
+        0.0008254119566690365,
+        0.0013135521431082969
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.0030286540035931106,
+      "ci95": [
+        0.001914567910913316,
+        0.0034487501768386553
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.00409395725586803,
+      "ci95": [
+        0.0028295610132771376,
+        0.00409395725586803
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.003391016847311079,
+      "ci95": [
+        0.0025090785182606597,
+        0.004039405053739262
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "wang17 - poly N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.0013415918202887098,
+      "ci95": [
+        0.0010376069877483798,
+        0.0016634252341483228
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.0037559708268594012,
+      "ci95": [
+        0.0024182084613753856,
+        0.004565220454104124
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.005128601385618992,
+      "ci95": [
+        0.0035489587191346317,
+        0.005128601385618992
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.0043491982356321235,
+      "ci95": [
+        0.0031650128952054497,
+        0.005079163317709877
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "sinc - wang17 N",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.00027917680684671,
+      "ci95": [
+        -0.00035188035647165775,
+        -0.00020943982471998717
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.0007273168232662906,
+      "ci95": [
+        -0.0011164702772654689,
+        -0.0005035206778388254
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.0010346441297509612,
+      "ci95": [
+        -0.0011164702772654689,
+        -0.0007193977058574941
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.0009581813883210444,
+      "ci95": [
+        -0.0010916532415524705,
+        -0.0006602600444315524
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "sinc - poly R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.00017365266883012653,
+      "ci95": [
+        -0.00023908704311815273,
+        -0.00011245419057583074
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.0005857021205865958,
+      "ci95": [
+        -0.000942909219385557,
+        -0.00044008790666438813
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.0009444398116076336,
+      "ci95": [
+        -0.0009444398116076336,
+        -0.0005784484866562245
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.0008779593141508965,
+      "ci95": [
+        -0.0009443441495937538,
+        -0.0005905471351181496
+      ],
+      "conclusion": "A lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "wang17 - poly R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": 0.00018904602395617733,
+      "ci95": [
+        0.00012369142478335808,
+        0.0002585749262043016
+      ],
+      "conclusion": "B lower"
+    },
+    "q95": {
+      "difference": 0.00047758974521923143,
+      "ci95": [
+        0.00033119805204884223,
+        0.0009933065137281089
+      ],
+      "conclusion": "B lower"
+    },
+    "worst_sample": {
+      "difference": 0.0009284550255118651,
+      "ci95": [
+        0.00046872336828118755,
+        0.001009065326848746
+      ],
+      "conclusion": "B lower"
+    },
+    "empirical_cvar95": {
+      "difference": 0.0008867019056330522,
+      "ci95": [
+        0.0005336924339486501,
+        0.0009752939544382744
+      ],
+      "conclusion": "B lower"
+    }
+  },
+  {
+    "T": 12.0,
+    "comparison": "sinc - wang17 R",
+    "n": 64,
+    "bootstrap_replicates": 20000,
+    "inference": "Pointwise paired percentile bootstrap, conditional on selected fixed controls; no multiplicity correction",
+    "mean": {
+      "difference": -0.00036269869278630386,
+      "ci95": [
+        -0.0004958537494910789,
+        -0.00023679250701382572
+      ],
+      "conclusion": "A lower"
+    },
+    "q95": {
+      "difference": -0.0010632918658058273,
+      "ci95": [
+        -0.001936215733113666,
+        -0.00079890298163638
+      ],
+      "conclusion": "A lower"
+    },
+    "worst_sample": {
+      "difference": -0.0018728948371194987,
+      "ci95": [
+        -0.001951974546234303,
+        -0.001047171854937412
+      ],
+      "conclusion": "A lower"
+    },
+    "empirical_cvar95": {
+      "difference": -0.0017646612197839487,
+      "ci95": [
+        -0.0019025497280375494,
+        -0.0011241322179413316
+      ],
+      "conclusion": "A lower"
+    }
+  }
+]

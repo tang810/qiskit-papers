@@ -1,0 +1,58 @@
+{
+  "minimum_jerk": {
+    "count": 128,
+    "mean_error": 0.037698753044734835,
+    "mean_error_ci95": [
+      0.03217796572355678,
+      0.04349024346616342
+    ],
+    "empirical_tail10_mean": 0.10400324438754217,
+    "worst_sample_error": 0.11955227668619262,
+    "model": "Gaussian ground state; independent uniform static scenarios",
+    "limits": "Conditional simulation-distribution statistics, not calibrated experimental risk or worst-case guarantee"
+  },
+  "sta": {
+    "count": 128,
+    "mean_error": 0.022960221516562185,
+    "mean_error_ci95": [
+      0.017988758457824317,
+      0.028421386812866486
+    ],
+    "empirical_tail10_mean": 0.09582360452456265,
+    "worst_sample_error": 0.11581023100636068,
+    "model": "Gaussian ground state; independent uniform static scenarios",
+    "limits": "Conditional simulation-distribution statistics, not calibrated experimental risk or worst-case guarantee"
+  },
+  "nominal_gaussian": {
+    "count": 128,
+    "mean_error": 0.027502027172624843,
+    "mean_error_ci95": [
+      0.022245060441937532,
+      0.03328606646440522
+    ],
+    "empirical_tail10_mean": 0.10322787780021286,
+    "worst_sample_error": 0.12715312686002034,
+    "model": "Gaussian ground state; independent uniform static scenarios",
+    "limits": "Conditional simulation-distribution statistics, not calibrated experimental risk or worst-case guarantee"
+  },
+  "robust_gaussian": {
+    "count": 128,
+    "mean_error": 0.0024797418746119303,
+    "mean_error_ci95": [
+      0.0018853790174643045,
+      0.003153261769614182
+    ],
+    "empirical_tail10_mean": 0.01118173207324427,
+    "worst_sample_error": 0.020300263084159442,
+    "model": "Gaussian ground state; independent uniform static scenarios",
+    "limits": "Conditional simulation-distribution statistics, not calibrated experimental risk or worst-case guarantee"
+  },
+  "paired_nominal_minus_robust": {
+    "mean": 0.02502228529801291,
+    "ci95": [
+      0.02032571196025249,
+      0.030053237439938988
+    ],
+    "fraction_robust_better": 0.8984375
+  }
+}

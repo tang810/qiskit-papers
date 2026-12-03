@@ -1,0 +1,10 @@
+{
+  "seed": 11,
+  "synthetic_only": true,
+  "hardware_control": "disabled",
+  "recommendations": {
+    "rabi": "continue_calibration",
+    "ramsey": "continue_calibration",
+    "echo": "continue_calibration"
+  }
+}

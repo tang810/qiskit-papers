@@ -1,0 +1,94 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{sta_review}
+\citation{chen}
+\citation{guery}
+\citation{lu_noise}
+\citation{ruschhaupt}
+\citation{green}
+\citation{li_ensemble}
+\citation{glaser}
+\citation{hincks}
+\citation{motzoi}
+\citation{riviello}
+\citation{whitty}
+\citation{pagano}
+\citation{zenodo}
+\citation{cicali}
+\citation{hwang}
+\citation{wang}
+\citation{li}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\citation{nist}
+\citation{li}
+\citation{li}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Physical model and constraints}{2}{section.2}\protected@file@percent }
+\newlabel{eq:hamiltonian}{{1}{2}{Physical model and constraints}{equation.1}{}}
+\newlabel{eq:actuator}{{2}{2}{Physical model and constraints}{equation.2}{}}
+\newlabel{eq:constraints}{{3}{2}{Physical model and constraints}{equation.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Parameter provenance. A quoted loading-stage depth is not a calibrated transport operating point.}}{2}{table.1}\protected@file@percent }
+\newlabel{tab:parameters}{{1}{2}{Parameter provenance. A quoted loading-stage depth is not a calibrated transport operating point}{table.1}{}}
+\citation{wang}
+\citation{pagano}
+\citation{guery}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Model pipeline and example actuator lag. Device response parameters are scenario assumptions.}}{3}{figure.1}\protected@file@percent }
+\newlabel{fig:system}{{1}{3}{Model pipeline and example actuator lag. Device response parameters are scenario assumptions}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Benchmark and robust optimization}{3}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Executable controls and uncertainty ensembles}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Equal resource budgets, starts and risk metrics}{3}{subsection.3.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Exploratory ensemble-minus-nominal paired differences [pointwise 95\% interval], largest equal allowance (1200 sweeps). Mean infidelity is primary; CVaR$_{.95}$ is secondary. Zero-crossing intervals indicate unresolved advantage. The 18-comparison analysis is unadjusted for multiplicity; complete results are in the SM.}}{4}{table.2}\protected@file@percent }
+\newlabel{tab:paired}{{2}{4}{Exploratory ensemble-minus-nominal paired differences [pointwise 95\% interval], largest equal allowance (1200 sweeps). Mean infidelity is primary; CVaR$_{.95}$ is secondary. Zero-crossing intervals indicate unresolved advantage. The 18-comparison analysis is unadjusted for multiplicity; complete results are in the SM}{table.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Pointwise numerical verification}{4}{subsection.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Equal allowed dynamics budgets, including five restart slots. Solid/dashed lines denote nominal/ensemble training; coefficients are selected by training loss before held-out evaluation. Early convergence can leave allowance unused.}}{5}{figure.2}\protected@file@percent }
+\newlabel{fig:budget}{{2}{5}{Equal allowed dynamics budgets, including five restart slots. Solid/dashed lines denote nominal/ensemble training; coefficients are selected by training loss before held-out evaluation. Early convergence can leave allowance unused}{figure.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Uncertainty-induced strategy crossovers}{5}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Criterion and its physical interpretation}{5}{subsection.4.1}\protected@file@percent }
+\newlabel{eq:riskexpansion}{{5}{5}{Criterion and its physical interpretation}{equation.5}{}}
+\newlabel{eq:critical}{{6}{5}{Criterion and its physical interpretation}{equation.6}{}}
+\newlabel{eq:curvaturephysics}{{7}{6}{Criterion and its physical interpretation}{equation.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Gaussian policy regions across time, bandwidth and distance}{6}{subsection.4.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Gaussian fixed-policy selection regions. Rows and columns are sampled uncertainty and bandwidth values, not a continuously resolved phase diagram. Crosses mark directly computed crossings. Gray denotes a numerical tie using $\max (5\times 10^{-7},0.005\min _i R_i)$; white denotes an unresolved policy search. Hatching marks cells where both mean errors exceed 0.01. Dots identify sampled preferences passing an a posteriori numerical validity diagnostic based on full-risk residuals and the individual-risk tolerance; they are not a priori predictions. Undotted colors rely on direct Gaussian risks.}}{8}{figure.3}\protected@file@percent }
+\newlabel{fig:regions}{{3}{8}{Gaussian fixed-policy selection regions. Rows and columns are sampled uncertainty and bandwidth values, not a continuously resolved phase diagram. Crosses mark directly computed crossings. Gray denotes a numerical tie using $\max (5\times 10^{-7},0.005\min _i R_i)$; white denotes an unresolved policy search. Hatching marks cells where both mean errors exceed 0.01. Dots identify sampled preferences passing an a posteriori numerical validity diagnostic based on full-risk residuals and the individual-risk tolerance; they are not a priori predictions. Undotted colors rely on direct Gaussian risks}{figure.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces (a) Nominal penalty versus curvature gain, colored by duration and shaped by distance. (b) Direct versus quadratic thresholds; filled symbols mean the prediction lies within the sampled validity prefix, open symbols mean it does not. Shapes match (a); the dashed line is equality. (c) Distance dependence of both coefficients relative to their reference-distance values. (d) Full Gaussian risks and quadratic predictions for the reference small-error crossing. Positive gain can offset a nominal penalty; negative gain provides no such small-error mechanism. Filled-symbol validity is diagnosed a posteriori; prefix membership alone does not certify a root. Black stars in (a,b) denote the prospectively selected new tasks; the no-crossing task appears only in (a).}}{10}{figure.4}\protected@file@percent }
+\newlabel{fig:criterion}{{4}{10}{(a) Nominal penalty versus curvature gain, colored by duration and shaped by distance. (b) Direct versus quadratic thresholds; filled symbols mean the prediction lies within the sampled validity prefix, open symbols mean it does not. Shapes match (a); the dashed line is equality. (c) Distance dependence of both coefficients relative to their reference-distance values. (d) Full Gaussian risks and quadratic predictions for the reference small-error crossing. Positive gain can offset a nominal penalty; negative gain provides no such small-error mechanism. Filled-symbol validity is diagnosed a posteriori; prefix membership alone does not certify a root. Black stars in (a,b) denote the prospectively selected new tasks; the no-crossing task appears only in (a)}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Prospective validation at new parameter tasks}{11}{subsection.4.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces New-task forecasts and separate full-Gaussian risk evaluation with numerical refinement. Thresholds and brackets are depth halfwidths in percent. Relative prediction error compares the $h=0.004$ quadratic root with the direct root; a dash denotes no root in the tested local interval. Brackets were frozen before risk evaluation, which uses the same Gaussian propagation framework, rather than an independently implemented solver.}}{11}{table.3}\protected@file@percent }
+\newlabel{tab:holdout}{{3}{11}{New-task forecasts and separate full-Gaussian risk evaluation with numerical refinement. Thresholds and brackets are depth halfwidths in percent. Relative prediction error compares the $h=0.004$ quadratic root with the direct root; a dash denotes no root in the tested local interval. Brackets were frozen before risk evaluation, which uses the same Gaussian propagation framework, rather than an independently implemented solver}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Computational role and target-based utility}{12}{subsection.4.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Retrospective marginal cost on the first new task. Times are medians of three warm-cache repetitions on one workstation. Training and finer-grid validation are common or separate costs, excluded here. Counts are executed forward trajectories, not batch calls.}}{12}{table.4}\protected@file@percent }
+\newlabel{tab:cost}{{4}{12}{Retrospective marginal cost on the first new task. Times are medians of three warm-cache repetitions on one workstation. Training and finer-grid validation are common or separate costs, excluded here. Counts are executed forward trajectories, not batch calls}{table.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Fixed-policy choice versus uncertainty-specific retuning}{13}{subsection.4.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6}Quantitative selection procedure}{13}{subsection.4.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Fixed-library policy selection. Statistical intervals, when used, must refer to the same pair and uncertainty distribution.}}{13}{table.5}\protected@file@percent }
+\newlabel{tab:selection}{{5}{13}{Fixed-library policy selection. Statistical intervals, when used, must refer to the same pair and uncertainty distribution}{table.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Feasibility and performance bounds}{14}{section.5}\protected@file@percent }
+\newlabel{eq:inversefeasibility}{{8}{14}{Feasibility and performance bounds}{equation.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Worked selection example}{14}{subsection.5.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Achieved fidelity-time samples, necessary/achieved duration brackets and inverse feasibility for a specified STA path. Lines between sampled controls are visual guides, not certified continuous optimal frontiers.}}{15}{figure.5}\protected@file@percent }
+\newlabel{fig:bounds}{{5}{15}{Achieved fidelity-time samples, necessary/achieved duration brackets and inverse feasibility for a specified STA path. Lines between sampled controls are visual guides, not certified continuous optimal frontiers}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Discussion and conclusion}{17}{section.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Independent depth/waist sensitivity and explicit sampled/quantized realization at fixed controls. The same physical time, distance and reference units are retained during sensitivity scans.}}{19}{figure.6}\protected@file@percent }
+\newlabel{fig:scope}{{6}{19}{Independent depth/waist sensitivity and explicit sampled/quantized realization at fixed controls. The same physical time, distance and reference units are retained during sensitivity scans}{figure.6}{}}
+\bibcite{sta_review}{1}
+\bibcite{chen}{2}
+\bibcite{guery}{3}
+\bibcite{lu_noise}{4}
+\bibcite{ruschhaupt}{5}
+\bibcite{green}{6}
+\bibcite{li_ensemble}{7}
+\bibcite{glaser}{8}
+\bibcite{hincks}{9}
+\bibcite{motzoi}{10}
+\bibcite{riviello}{11}
+\bibcite{whitty}{12}
+\bibcite{pagano}{13}
+\bibcite{zenodo}{14}
+\bibcite{cicali}{15}
+\bibcite{hwang}{16}
+\bibcite{wang}{17}
+\bibcite{li}{18}
+\newlabel{start:references}{{6}{20}{Data and code availability}{section*.1}{}}
+\bibcite{nist}{19}
+\gdef \@abspage@last{21}

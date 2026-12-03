@@ -1,0 +1,282 @@
+[
+  {
+    "strategy": "minimum_jerk",
+    "scenario": "nominal",
+    "harmonic_fidelity": 0.9740499651353373,
+    "excitation": 0.0262926777484288,
+    "endpoint_lag": 0.053544882263185656,
+    "actual_audit": {
+      "position_min": 2.870851786340656e-11,
+      "position_max": 15.870787932003362,
+      "velocity_max": 2.4547027711669505,
+      "acceleration_max": 0.6205364604205955,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "minimum_jerk",
+    "scenario": "delay",
+    "harmonic_fidelity": 0.9727528358699581,
+    "excitation": 0.027625251809507638,
+    "endpoint_lag": 0.06805806686332794,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.85627474740322,
+      "velocity_max": 2.4547027711669505,
+      "acceleration_max": 0.6205364604205955,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "minimum_jerk",
+    "scenario": "sampling",
+    "harmonic_fidelity": 0.9734844782430601,
+    "excitation": 0.02687339857736376,
+    "endpoint_lag": 0.06051524392055896,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.863817570345988,
+      "velocity_max": 2.719944379524009,
+      "acceleration_max": 40.16598918260784,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "minimum_jerk",
+    "scenario": "quantization",
+    "harmonic_fidelity": 0.9701761182593996,
+    "excitation": 0.030277658749801567,
+    "endpoint_lag": 0.04681757675758824,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.877515237508959,
+      "velocity_max": 2.59036995827886,
+      "acceleration_max": 23.70824287197316,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "minimum_jerk",
+    "scenario": "combined",
+    "harmonic_fidelity": 0.9650935192853933,
+    "excitation": 0.035530271162162425,
+    "endpoint_lag": 0.11811587768006149,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.806216936586486,
+      "velocity_max": 2.736590687151264,
+      "acceleration_max": 36.48760429995958,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "sta",
+    "scenario": "nominal",
+    "harmonic_fidelity": 0.9995901607976635,
+    "excitation": 0.00040992320937603986,
+    "endpoint_lag": 0.06434644169266157,
+    "actual_audit": {
+      "position_min": 5.016672995722996e-11,
+      "position_max": 15.859986372573886,
+      "velocity_max": 2.49787978410776,
+      "acceleration_max": 0.571259336461516,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "sta",
+    "scenario": "delay",
+    "harmonic_fidelity": 0.9993377663371601,
+    "excitation": 0.0006624530364084053,
+    "endpoint_lag": 0.08178195021546664,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.84255086405108,
+      "velocity_max": 2.49787978410776,
+      "acceleration_max": 0.571259336461516,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "sta",
+    "scenario": "sampling",
+    "harmonic_fidelity": 0.9994765264261313,
+    "excitation": 0.000523610633993676,
+    "endpoint_lag": 0.07272273594830736,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.85161007831824,
+      "velocity_max": 2.767815836286403,
+      "acceleration_max": 41.03249510207797,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "sta",
+    "scenario": "quantization",
+    "harmonic_fidelity": 0.9994935621421014,
+    "excitation": 0.0005065661408639368,
+    "endpoint_lag": 0.05730993919345018,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.867022875073097,
+      "velocity_max": 2.629519564237626,
+      "acceleration_max": 23.70824287197316,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "sta",
+    "scenario": "combined",
+    "harmonic_fidelity": 0.9978091384413423,
+    "excitation": 0.0021932650068988632,
+    "endpoint_lag": 0.14010188162879444,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.784230932637753,
+      "velocity_max": 2.7710648072043935,
+      "acceleration_max": 36.21096727713491,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "scenario": "nominal",
+    "harmonic_fidelity": 0.9987769214400241,
+    "excitation": 0.0012238271309942142,
+    "endpoint_lag": 0.07771769767385628,
+    "actual_audit": {
+      "position_min": 2.950340428625782e-11,
+      "position_max": 15.846615116592691,
+      "velocity_max": 2.500221447243867,
+      "acceleration_max": 0.6169921702703364,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "scenario": "delay",
+    "harmonic_fidelity": 0.9982356632004453,
+    "excitation": 0.0017658950748772008,
+    "endpoint_lag": 0.09877590064201236,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.825556913624535,
+      "velocity_max": 2.500221447243867,
+      "acceleration_max": 0.6169921702681159,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "scenario": "sampling",
+    "harmonic_fidelity": 0.9985360571700443,
+    "excitation": 0.001465015441215871,
+    "endpoint_lag": 0.08783457959408203,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.836498234672465,
+      "velocity_max": 2.7704173899950395,
+      "acceleration_max": 41.02039877053266,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "scenario": "quantization",
+    "harmonic_fidelity": 0.9980883498306006,
+    "excitation": 0.001913479704577097,
+    "endpoint_lag": 0.07043070825426412,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.853902106012283,
+      "velocity_max": 2.632978000600961,
+      "acceleration_max": 23.70824287197316,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "nominal_gaussian",
+    "scenario": "combined",
+    "harmonic_fidelity": 0.9925695279108154,
+    "excitation": 0.0074582155637648835,
+    "endpoint_lag": 0.17485263373453996,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.749480180532007,
+      "velocity_max": 2.7662337423976173,
+      "acceleration_max": 36.36667906342873,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "robust_gaussian",
+    "scenario": "nominal",
+    "harmonic_fidelity": 0.9999817533806643,
+    "excitation": 1.8246785807273053e-05,
+    "endpoint_lag": 0.16962007226839226,
+    "actual_audit": {
+      "position_min": 2.988669318600397e-10,
+      "position_max": 15.754712741998155,
+      "velocity_max": 2.2743223178430587,
+      "acceleration_max": 0.770012969599776,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "robust_gaussian",
+    "scenario": "delay",
+    "harmonic_fidelity": 0.9995859070923075,
+    "excitation": 0.00041417866783644464,
+    "endpoint_lag": 0.21550486743670483,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.708827946829842,
+      "velocity_max": 2.2743223178430587,
+      "acceleration_max": 0.770012969599776,
+      "feasible": true
+    }
+  },
+  {
+    "strategy": "robust_gaussian",
+    "scenario": "sampling",
+    "harmonic_fidelity": 0.9998564233311846,
+    "excitation": 0.0001435869769319616,
+    "endpoint_lag": 0.1916977756889402,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.732635038577607,
+      "velocity_max": 2.5200471842797616,
+      "acceleration_max": 37.086276322018115,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "robust_gaussian",
+    "scenario": "quantization",
+    "harmonic_fidelity": 0.9999657334317645,
+    "excitation": 3.426715534768857e-05,
+    "endpoint_lag": 0.16299088845892484,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.761341925807622,
+      "velocity_max": 2.400408232143825,
+      "acceleration_max": 23.70824287197316,
+      "feasible": false
+    }
+  },
+  {
+    "strategy": "robust_gaussian",
+    "scenario": "combined",
+    "harmonic_fidelity": 0.9939366217066056,
+    "excitation": 0.006081835216918708,
+    "endpoint_lag": 0.3223460455726297,
+    "actual_audit": {
+      "position_min": 0.0,
+      "position_max": 15.601986768693918,
+      "velocity_max": 2.5641524152346666,
+      "acceleration_max": 36.35902920068768,
+      "feasible": false
+    }
+  }
+]

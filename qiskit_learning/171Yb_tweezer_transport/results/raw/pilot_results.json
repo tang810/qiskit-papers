@@ -1,0 +1,657 @@
+[
+  {
+    "duration": 8.0,
+    "strategy": "minimum_jerk",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 3.732263775443822,
+      "acceleration_max": 1.4365465237764496,
+      "feasible": true
+    },
+    "harmonic_excitation": 6.611842103054582,
+    "harmonic_fidelity": 0.0013443534295251992,
+    "holdout_mean_error": 0.9961843422643608,
+    "holdout_mean_error_ci95": [
+      0.9951525536725844,
+      0.9971273705437017
+    ],
+    "holdout_tail10_mean": 0.9999554168406419,
+    "worst_sample_error": 0.999981846826808,
+    "gaussian": {
+      "ground_fidelity": 0.0008869754994549683,
+      "state_preserving_fidelity": 0.0008869754994549683,
+      "bound_survival": 1.000000000000353,
+      "mean_norm": 1.000000000000355,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.000000000000355
+      ],
+      "max_edge_population": 1.987197210694383e-29,
+      "absorbed_probability": [
+        -3.5504932327512506e-13
+      ]
+    }
+  },
+  {
+    "duration": 8.0,
+    "strategy": "sta",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.6462609323075093,
+      "acceleration_max": 1.973954148057899,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.009873275904201475,
+    "harmonic_fidelity": 0.9901753048690846,
+    "holdout_mean_error": 0.1649584768655962,
+    "holdout_mean_error_ci95": [
+      0.14215399517326407,
+      0.18827290253367046
+    ],
+    "holdout_tail10_mean": 0.42495282551086977,
+    "worst_sample_error": 0.47856968243347164,
+    "gaussian": {
+      "ground_fidelity": 0.9768942727956691,
+      "state_preserving_fidelity": 0.9768942727956691,
+      "bound_survival": 1.00000000000031,
+      "mean_norm": 1.0000000000003133,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003133
+      ],
+      "max_edge_population": 2.0321867050882193e-29,
+      "absorbed_probability": [
+        -3.133049375492192e-13
+      ]
+    }
+  },
+  {
+    "duration": 8.0,
+    "strategy": "nominal_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.755831774300832,
+      "acceleration_max": 1.9083800508581936,
+      "feasible": true
+    },
+    "harmonic_excitation": 6.233267711273433e-12,
+    "harmonic_fidelity": 0.9999999999937668,
+    "holdout_mean_error": 0.1606126700163547,
+    "holdout_mean_error_ci95": [
+      0.13569273893692244,
+      0.18554711023137307
+    ],
+    "holdout_tail10_mean": 0.43876735519781707,
+    "worst_sample_error": 0.4964316060476137,
+    "gaussian": {
+      "ground_fidelity": 0.956201884534269,
+      "state_preserving_fidelity": 0.956201884534269,
+      "bound_survival": 1.0000000000003162,
+      "mean_norm": 1.00000000000032,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.00000000000032
+      ],
+      "max_edge_population": 2.0382646742454086e-29,
+      "absorbed_probability": [
+        -3.199662756969701e-13
+      ]
+    }
+  },
+  {
+    "duration": 8.0,
+    "strategy": "robust_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 6.423202145698692,
+      "acceleration_max": 7.457126365813804,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.002232545692922614,
+    "harmonic_fidelity": 0.9977699445836494,
+    "holdout_mean_error": 0.012231464375733594,
+    "holdout_mean_error_ci95": [
+      0.009912097709386856,
+      0.01480308543877886
+    ],
+    "holdout_tail10_mean": 0.04507009379850179,
+    "worst_sample_error": 0.07726166104669485,
+    "gaussian": {
+      "ground_fidelity": 0.9929016896949702,
+      "state_preserving_fidelity": 0.9929016896949702,
+      "bound_survival": 1.0000000000003157,
+      "mean_norm": 1.0000000000003197,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003197
+      ],
+      "max_edge_population": 1.9713866310745365e-29,
+      "absorbed_probability": [
+        -3.197442310920451e-13
+      ]
+    },
+    "rerun_reason": "Original collocation candidate slightly violated dense-grid acceleration check; 0.1 percent safety margin added."
+  },
+  {
+    "duration": 12.0,
+    "strategy": "minimum_jerk",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.488175850295349,
+      "acceleration_max": 0.6384651215518566,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.0262926777484288,
+    "harmonic_fidelity": 0.9740499651353373,
+    "holdout_mean_error": 0.04121737295561283,
+    "holdout_mean_error_ci95": [
+      0.03518095083949291,
+      0.047337916225414195
+    ],
+    "holdout_tail10_mean": 0.11451441233077184,
+    "worst_sample_error": 0.12994006427317262,
+    "gaussian": {
+      "ground_fidelity": 0.9843615816961339,
+      "state_preserving_fidelity": 0.9843615816961339,
+      "bound_survival": 1.0000000000003695,
+      "mean_norm": 1.0000000000003735,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003735
+      ],
+      "max_edge_population": 2.003201212236077e-29,
+      "absorbed_probability": [
+        -3.7347902548390266e-13
+      ]
+    }
+  },
+  {
+    "duration": 12.0,
+    "strategy": "sta",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.540012511196288,
+      "acceleration_max": 0.5818350235742287,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.00040992320937603986,
+    "harmonic_fidelity": 0.9995901607976635,
+    "holdout_mean_error": 0.017569474265811603,
+    "holdout_mean_error_ci95": [
+      0.014274351021535429,
+      0.021053847414807102
+    ],
+    "holdout_tail10_mean": 0.06732650455632973,
+    "worst_sample_error": 0.08288937622950632,
+    "gaussian": {
+      "ground_fidelity": 0.9990868365257909,
+      "state_preserving_fidelity": 0.9990868365257909,
+      "bound_survival": 1.0000000000003784,
+      "mean_norm": 1.0000000000003821,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003821
+      ],
+      "max_edge_population": 2.216239592260216e-29,
+      "absorbed_probability": [
+        -3.821387650759789e-13
+      ]
+    }
+  },
+  {
+    "duration": 12.0,
+    "strategy": "nominal_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.5673574310086877,
+      "acceleration_max": 0.6651788344846921,
+      "feasible": true
+    },
+    "harmonic_excitation": 8.165410818270149e-13,
+    "harmonic_fidelity": 0.9999999999991834,
+    "holdout_mean_error": 0.029967487434823532,
+    "holdout_mean_error_ci95": [
+      0.02430095564901514,
+      0.0358215362493474
+    ],
+    "holdout_tail10_mean": 0.11027759176196657,
+    "worst_sample_error": 0.13245317859949723,
+    "gaussian": {
+      "ground_fidelity": 0.9981240297941888,
+      "state_preserving_fidelity": 0.9981240297941888,
+      "bound_survival": 1.0000000000003815,
+      "mean_norm": 1.000000000000385,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.000000000000385
+      ],
+      "max_edge_population": 1.9564530376821897e-29,
+      "absorbed_probability": [
+        -3.850253449400043e-13
+      ]
+    }
+  },
+  {
+    "duration": 12.0,
+    "strategy": "robust_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.650811912630857,
+      "acceleration_max": 1.8202936174242734,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.0011665861314096543,
+    "harmonic_fidelity": 0.9988340940656628,
+    "holdout_mean_error": 0.0008325465867142336,
+    "holdout_mean_error_ci95": [
+      0.0007214067549628839,
+      0.00095102276387582
+    ],
+    "holdout_tail10_mean": 0.0023310564260108015,
+    "worst_sample_error": 0.0033078215127447796,
+    "gaussian": {
+      "ground_fidelity": 0.9987974723584953,
+      "state_preserving_fidelity": 0.9987974723584953,
+      "bound_survival": 1.000000000000379,
+      "mean_norm": 1.0000000000003826,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003826
+      ],
+      "max_edge_population": 2.0881176055406237e-29,
+      "absorbed_probability": [
+        -3.8258285428582894e-13
+      ]
+    }
+  },
+  {
+    "duration": 20.0,
+    "strategy": "minimum_jerk",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 1.4929055101772093,
+      "acceleration_max": 0.2298474437602671,
+      "feasible": true
+    },
+    "harmonic_excitation": 0.013361936061302657,
+    "harmonic_fidelity": 0.9867269383213665,
+    "holdout_mean_error": 0.010929646940071362,
+    "holdout_mean_error_ci95": [
+      0.009968531178814324,
+      0.011835988264535231
+    ],
+    "holdout_tail10_mean": 0.01720498743105891,
+    "worst_sample_error": 0.01771688961519391,
+    "gaussian": {
+      "ground_fidelity": 0.9876809245600416,
+      "state_preserving_fidelity": 0.9876809245600416,
+      "bound_survival": 1.0000000000003753,
+      "mean_norm": 1.0000000000003793,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003793
+      ],
+      "max_edge_population": 1.6767328908326583e-29,
+      "absorbed_probability": [
+        -3.7925218521195347e-13
+      ]
+    }
+  },
+  {
+    "duration": 20.0,
+    "strategy": "sta",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266362,
+      "velocity_max": 1.802682750393263,
+      "acceleration_max": 0.31247467091901626,
+      "feasible": true
+    },
+    "harmonic_excitation": 4.976729848832848e-06,
+    "harmonic_fidelity": 0.9999950232825351,
+    "holdout_mean_error": 6.98149493189278e-05,
+    "holdout_mean_error_ci95": [
+      5.6605151593656056e-05,
+      8.399768203019589e-05
+    ],
+    "holdout_tail10_mean": 0.0002571087698861693,
+    "worst_sample_error": 0.00029900543398408974,
+    "gaussian": {
+      "ground_fidelity": 0.999988417043489,
+      "state_preserving_fidelity": 0.999988417043489,
+      "bound_survival": 1.0000000000003924,
+      "mean_norm": 1.000000000000396,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.000000000000396
+      ],
+      "max_edge_population": 2.0563775762561984e-29,
+      "absorbed_probability": [
+        -3.959055305813308e-13
+      ]
+    }
+  },
+  {
+    "duration": 20.0,
+    "strategy": "nominal_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 1.6258887849490122,
+      "acceleration_max": 0.2705809875102716,
+      "feasible": true
+    },
+    "harmonic_excitation": 1.2310548790285227e-13,
+    "harmonic_fidelity": 0.9999999999998769,
+    "holdout_mean_error": 0.002861605064626466,
+    "holdout_mean_error_ci95": [
+      0.002299829893487797,
+      0.0034550068776303027
+    ],
+    "holdout_tail10_mean": 0.011159944933268124,
+    "worst_sample_error": 0.013183751290761103,
+    "gaussian": {
+      "ground_fidelity": 0.9999343517693036,
+      "state_preserving_fidelity": 0.9999343517693036,
+      "bound_survival": 1.000000000000387,
+      "mean_norm": 1.0000000000003906,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003906
+      ],
+      "max_edge_population": 2.2190645047471776e-29,
+      "absorbed_probability": [
+        -3.9057646006313007e-13
+      ]
+    }
+  },
+  {
+    "duration": 20.0,
+    "strategy": "robust_harmonic",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 1.8919155538537957,
+      "acceleration_max": 0.3468515908776837,
+      "feasible": true
+    },
+    "harmonic_excitation": 8.865654425029643e-07,
+    "harmonic_fidelity": 0.9999991134349505,
+    "holdout_mean_error": 3.737712631753272e-06,
+    "holdout_mean_error_ci95": [
+      3.029759148630946e-06,
+      4.569718794747434e-06
+    ],
+    "holdout_tail10_mean": 1.5233425573823157e-05,
+    "worst_sample_error": 2.3931314773850687e-05,
+    "gaussian": {
+      "ground_fidelity": 0.9999978965480719,
+      "state_preserving_fidelity": 0.9999978965480719,
+      "bound_survival": 1.0000000000003957,
+      "mean_norm": 1.0000000000003997,
+      "initial_thermal_coverage": 0.5160624453357983,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003997
+      ],
+      "max_edge_population": 2.0330871399815813e-29,
+      "absorbed_probability": [
+        -3.9968028886505635e-13
+      ]
+    }
+  },
+  {
+    "duration": 12.0,
+    "strategy": "nominal_gaussian",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.539750536650498,
+      "acceleration_max": 0.6366973485261163,
+      "feasible": true
+    },
+    "gaussian": {
+      "ground_fidelity": 0.9999813390581681,
+      "state_preserving_fidelity": 0.9907588738723936,
+      "bound_survival": 1.0000000000003941,
+      "mean_norm": 1.0000000000003975,
+      "initial_thermal_coverage": 0.9965920400317451,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003846,
+        1.000000000000428,
+        1.0000000000003824,
+        1.0000000000003983,
+        1.0000000000004101,
+        1.0000000000004063,
+        1.0000000000004006,
+        1.00000000000042
+      ],
+      "max_edge_population": 2.877611971060655e-29,
+      "absorbed_probability": [
+        -3.8458125573015423e-13,
+        -4.2810199829546036e-13,
+        -3.823608096809039e-13,
+        -3.9834802123550617e-13,
+        -4.1011638529653283e-13,
+        -4.063416270128073e-13,
+        -4.005684672847565e-13,
+        -4.2010839251815923e-13
+      ]
+    },
+    "gaussian_holdout": [
+      {
+        "ground_fidelity": 0.8984923770888522,
+        "state_preserving_fidelity": 0.8984923770888522,
+        "bound_survival": 1.000000000000399,
+        "mean_norm": 1.0000000000004006,
+        "initial_thermal_coverage": 0.487481178159208,
+        "bound_state_count": 92,
+        "norm": [
+          1.0000000000004006
+        ],
+        "max_edge_population": 2.2593815448099023e-29,
+        "absorbed_probability": [
+          -4.005684672847565e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9432171417307115,
+        "state_preserving_fidelity": 0.9432171417307115,
+        "bound_survival": 1.0000000000003968,
+        "mean_norm": 1.0000000000003983,
+        "initial_thermal_coverage": 0.4967053895436787,
+        "bound_state_count": 94,
+        "norm": [
+          1.0000000000003983
+        ],
+        "max_edge_population": 2.018675695838313e-29,
+        "absorbed_probability": [
+          -3.9834802123550617e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9934545240694912,
+        "state_preserving_fidelity": 0.9934545240694912,
+        "bound_survival": 1.000000000000387,
+        "mean_norm": 1.0000000000003866,
+        "initial_thermal_coverage": 0.5248392383087132,
+        "bound_state_count": 102,
+        "norm": [
+          1.0000000000003866
+        ],
+        "max_edge_population": 2.1292512892515713e-29,
+        "absorbed_probability": [
+          -3.865796571744795e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.8996526118421414,
+        "state_preserving_fidelity": 0.8996526118421414,
+        "bound_survival": 1.000000000000397,
+        "mean_norm": 1.0000000000003981,
+        "initial_thermal_coverage": 0.4878228522033381,
+        "bound_state_count": 92,
+        "norm": [
+          1.0000000000003981
+        ],
+        "max_edge_population": 1.7222415379185808e-29,
+        "absorbed_probability": [
+          -3.9812597663058114e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9960649488950691,
+        "state_preserving_fidelity": 0.9960649488950691,
+        "bound_survival": 1.0000000000003908,
+        "mean_norm": 1.0000000000003852,
+        "initial_thermal_coverage": 0.5195111555141809,
+        "bound_state_count": 101,
+        "norm": [
+          1.0000000000003852
+        ],
+        "max_edge_population": 2.2724561020172476e-29,
+        "absorbed_probability": [
+          -3.852473895449293e-13
+        ]
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "strategy": "robust_gaussian",
+    "audit": {
+      "position_min": 0.0,
+      "position_max": 15.924332814266547,
+      "velocity_max": 2.3005469804813217,
+      "acceleration_max": 1.0992056580505505,
+      "feasible": true
+    },
+    "gaussian": {
+      "ground_fidelity": 0.9999904593871057,
+      "state_preserving_fidelity": 0.999260569049822,
+      "bound_survival": 1.000000000000382,
+      "mean_norm": 1.0000000000003857,
+      "initial_thermal_coverage": 0.9965920400317451,
+      "bound_state_count": 99,
+      "norm": [
+        1.0000000000003793,
+        1.000000000000396,
+        1.0000000000003801,
+        1.0000000000003866,
+        1.000000000000403,
+        1.000000000000418,
+        1.0000000000004168,
+        1.0000000000004228
+      ],
+      "max_edge_population": 2.65872362249833e-29,
+      "absorbed_probability": [
+        -3.7925218521195347e-13,
+        -3.959055305813308e-13,
+        -3.801403636316536e-13,
+        -3.865796571744795e-13,
+        -4.030109579389318e-13,
+        -4.1810999107383395e-13,
+        -4.1677772344428377e-13,
+        -4.227729277772596e-13
+      ]
+    },
+    "gaussian_holdout": [
+      {
+        "ground_fidelity": 0.9926337845362244,
+        "state_preserving_fidelity": 0.9926337845362244,
+        "bound_survival": 1.0000000000003844,
+        "mean_norm": 1.000000000000385,
+        "initial_thermal_coverage": 0.487481178159208,
+        "bound_state_count": 92,
+        "norm": [
+          1.000000000000385
+        ],
+        "max_edge_population": 1.9989034502211455e-29,
+        "absorbed_probability": [
+          -3.850253449400043e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9927830383045716,
+        "state_preserving_fidelity": 0.9927830383045716,
+        "bound_survival": 1.000000000000376,
+        "mean_norm": 1.000000000000378,
+        "initial_thermal_coverage": 0.4967053895436787,
+        "bound_state_count": 94,
+        "norm": [
+          1.000000000000378
+        ],
+        "max_edge_population": 1.8950851002478213e-29,
+        "absorbed_probability": [
+          -3.779199175824033e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9998949613499208,
+        "state_preserving_fidelity": 0.9998949613499208,
+        "bound_survival": 1.0000000000003826,
+        "mean_norm": 1.0000000000003826,
+        "initial_thermal_coverage": 0.5248392383087132,
+        "bound_state_count": 102,
+        "norm": [
+          1.0000000000003826
+        ],
+        "max_edge_population": 2.214947098733132e-29,
+        "absorbed_probability": [
+          -3.8258285428582894e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9933953536021549,
+        "state_preserving_fidelity": 0.9933953536021549,
+        "bound_survival": 1.0000000000003881,
+        "mean_norm": 1.0000000000003886,
+        "initial_thermal_coverage": 0.4878228522033381,
+        "bound_state_count": 92,
+        "norm": [
+          1.0000000000003886
+        ],
+        "max_edge_population": 1.8123004498076323e-29,
+        "absorbed_probability": [
+          -3.885780586188048e-13
+        ]
+      },
+      {
+        "ground_fidelity": 0.9958967994613521,
+        "state_preserving_fidelity": 0.9958967994613521,
+        "bound_survival": 1.0000000000003926,
+        "mean_norm": 1.0000000000003864,
+        "initial_thermal_coverage": 0.5195111555141809,
+        "bound_state_count": 101,
+        "norm": [
+          1.0000000000003864
+        ],
+        "max_edge_population": 2.123833843670326e-29,
+        "absorbed_probability": [
+          -3.863576125695545e-13
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "scale": 0.75,
+    "T": 12.0,
+    "bw": 2.0,
+    "prediction_file_sha256": "cb28a53d0d378807896ed62f43a55fd24c0a4985a103f44217118f70d7abbd3e",
+    "curve": [
+      {
+        "sigma": 0,
+        "risks": [
+          2.2358490947560483e-08,
+          2.8657385218511244e-05
+        ]
+      },
+      {
+        "sigma": 0.005,
+        "risks": [
+          7.321108051384024e-06,
+          2.910538983598266e-05
+        ]
+      },
+      {
+        "sigma": 0.01,
+        "risks": [
+          2.9232401453847986e-05,
+          3.0459666550196044e-05
+        ]
+      },
+      {
+        "sigma": 0.02,
+        "risks": [
+          0.00011710314633018139,
+          3.603078486443105e-05
+        ]
+      },
+      {
+        "sigma": 0.04,
+        "risks": [
+          0.00047218893639200903,
+          6.078374069827195e-05
+        ]
+      },
+      {
+        "sigma": 0.08,
+        "risks": [
+          0.0019497582624883167,
+          0.0001995606808617238
+        ]
+      },
+      {
+        "sigma": 0.12,
+        "risks": [
+          0.004612296331227154,
+          0.0005742647274358922
+        ]
+      }
+    ],
+    "direct_roots": [
+      0.01022131799933753
+    ],
+    "relative_prediction_error": 9.707850047607929e-05,
+    "root_in_prospective_bracket": true,
+    "refinement": {
+      "root": 0.01022090832969376,
+      "relative_shift": 4.0081529992852446e-05,
+      "n": 1536,
+      "steps": 4800,
+      "quadrature_order": 15
+    },
+    "scope": "New task, fixed locally trained controls, depth-only iid uniform risk; not a global class prediction"
+  },
+  {
+    "scale": 1.25,
+    "T": 14.0,
+    "bw": 3.0,
+    "prediction_file_sha256": "cb28a53d0d378807896ed62f43a55fd24c0a4985a103f44217118f70d7abbd3e",
+    "curve": [
+      {
+        "sigma": 0,
+        "risks": [
+          9.100888931357075e-10,
+          0.0001864797037638421
+        ]
+      },
+      {
+        "sigma": 0.005,
+        "risks": [
+          5.332452096243649e-06,
+          0.0001860829077766809
+        ]
+      },
+      {
+        "sigma": 0.01,
+        "risks": [
+          2.13520054548768e-05,
+          0.00018489860728590732
+        ]
+      },
+      {
+        "sigma": 0.02,
+        "risks": [
+          8.58041650380305e-05,
+          0.00018025293644870937
+        ]
+      },
+      {
+        "sigma": 0.04,
+        "risks": [
+          0.0003495980520668186,
+          0.00016314856603056043
+        ]
+      },
+      {
+        "sigma": 0.08,
+        "risks": [
+          0.0015006309750205333,
+          0.00011927032114346798
+        ]
+      },
+      {
+        "sigma": 0.12,
+        "risks": [
+          0.0037598302658157466,
+          0.00014041976420980012
+        ]
+      }
+    ],
+    "direct_roots": [
+      0.028406577793231247
+    ],
+    "relative_prediction_error": 0.004263150724044866,
+    "root_in_prospective_bracket": true,
+    "refinement": {
+      "root": 0.028409195793397114,
+      "relative_shift": 9.215326561532475e-05,
+      "n": 1536,
+      "steps": 4800,
+      "quadrature_order": 15
+    },
+    "scope": "New task, fixed locally trained controls, depth-only iid uniform risk; not a global class prediction"
+  },
+  {
+    "scale": 0.75,
+    "T": 8.0,
+    "bw": 1.5,
+    "prediction_file_sha256": "cb28a53d0d378807896ed62f43a55fd24c0a4985a103f44217118f70d7abbd3e",
+    "curve": [
+      {
+        "sigma": 0,
+        "risks": [
+          0.00042548625056948447,
+          0.0016470638717986927
+        ]
+      },
+      {
+        "sigma": 0.005,
+        "risks": [
+          0.000512558688745112,
+          0.001736390617157699
+        ]
+      },
+      {
+        "sigma": 0.01,
+        "risks": [
+          0.000773702281977245,
+          0.002004288642639003
+        ]
+      },
+      {
+        "sigma": 0.02,
+        "risks": [
+          0.001817170683237166,
+          0.0030746477493163032
+        ]
+      },
+      {
+        "sigma": 0.04,
+        "risks": [
+          0.005973339934780557,
+          0.00733636725422863
+        ]
+      }
+    ],
+    "direct_roots": [],
+    "relative_prediction_error": null,
+    "root_in_prospective_bracket": null,
+    "refinement": null,
+    "scope": "New task, fixed locally trained controls, depth-only iid uniform risk; not a global class prediction"
+  }
+]

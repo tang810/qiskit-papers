@@ -1,0 +1,279 @@
+{
+  "command_minimum_time": 4.6,
+  "support": [
+    {
+      "T": 2.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 3.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 4.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 5.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "residual_distance_lower": 6.5648417732311355,
+      "harmonic_infidelity_lower": 0.9999999995618999,
+      "quadrature_support_upper_error": 0.011154930911945159,
+      "N": 32768,
+      "angles": 360,
+      "direction": 5.201081170943102,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 6.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "residual_distance_lower": 1.072471579089947,
+      "harmonic_infidelity_lower": 0.4373500732523615,
+      "quadrature_support_upper_error": 0.01723000284254647,
+      "N": 32768,
+      "angles": 360,
+      "direction": 4.782202150464463,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 8.0,
+      "L": 15.924332814266547,
+      "bandwidth": 0.5,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.034780102224421974,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 2.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 3.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 4.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 5.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "residual_distance_lower": 6.10647739833429,
+      "harmonic_infidelity_lower": 0.9999999920056685,
+      "quadrature_support_upper_error": 0.020886512978689677,
+      "N": 32768,
+      "angles": 360,
+      "direction": 4.6774823953448035,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 6.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.03200952076446179,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 8.0,
+      "L": 15.924332814266547,
+      "bandwidth": 1.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.06377849762623841,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 2.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 3.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 4.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 5.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "residual_distance_lower": 6.568751541136039,
+      "harmonic_infidelity_lower": 0.9999999995730048,
+      "quadrature_support_upper_error": 0.03109618242622561,
+      "N": 32768,
+      "angles": 360,
+      "direction": 4.276056667386108,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 6.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.047112307352455765,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 8.0,
+      "L": 15.924332814266547,
+      "bandwidth": 2.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.09205318519082231,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 2.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 3.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 4.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "command_infeasible": true,
+      "harmonic_infidelity_lower": null
+    },
+    {
+      "T": 5.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "residual_distance_lower": 6.913325923574261,
+      "harmonic_infidelity_lower": 0.9999999999581546,
+      "quadrature_support_upper_error": 0.04397436218616636,
+      "N": 32768,
+      "angles": 360,
+      "direction": 4.031710572106901,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 6.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.0656421661033331,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    },
+    {
+      "T": 8.0,
+      "L": 15.924332814266547,
+      "bandwidth": 4.0,
+      "residual_distance_lower": 0.0,
+      "harmonic_infidelity_lower": 0.0,
+      "quadrature_support_upper_error": 0.12494281815793809,
+      "N": 32768,
+      "angles": 360,
+      "direction": 0.0,
+      "scope": "Global harmonic pointwise-envelope relaxation; never transferred to Gaussian fidelity"
+    }
+  ],
+  "gaussian_probability_bounds": [
+    {
+      "distance": 15.924332814266547,
+      "epsilon": 0.1,
+      "gaussian_probability_time_lower": 1.9872104382477858,
+      "radius": 1.5708020050125313,
+      "target_window_probability": 0.9745099236461487,
+      "xrms_initial": 0.7092105680157704,
+      "prms_initial": 0.7050113192638001,
+      "force_max": 4.829298043660311,
+      "statement": "F0>=1-epsilon implies target-window population >=p_target-sqrt(epsilon); bounded-force position norm yields necessary T"
+    },
+    {
+      "distance": 15.924332814266547,
+      "epsilon": 0.01,
+      "gaussian_probability_time_lower": 2.153755771528524,
+      "radius": 1.4931077694235588,
+      "target_window_probability": 0.965846133238352,
+      "xrms_initial": 0.7092105680157704,
+      "prms_initial": 0.7050113192638001,
+      "force_max": 4.829298043660311,
+      "statement": "F0>=1-epsilon implies target-window population >=p_target-sqrt(epsilon); bounded-force position norm yields necessary T"
+    },
+    {
+      "distance": 15.924332814266547,
+      "epsilon": 0.001,
+      "gaussian_probability_time_lower": 2.2001233108204743,
+      "radius": 1.4931077694235588,
+      "target_window_probability": 0.965846133238352,
+      "xrms_initial": 0.7092105680157704,
+      "prms_initial": 0.7050113192638001,
+      "force_max": 4.829298043660311,
+      "statement": "F0>=1-epsilon implies target-window population >=p_target-sqrt(epsilon); bounded-force position norm yields necessary T"
+    },
+    {
+      "distance": 15.924332814266547,
+      "epsilon": 0.0001,
+      "gaussian_probability_time_lower": 2.2142464212957544,
+      "radius": 1.4931077694235588,
+      "target_window_probability": 0.965846133238352,
+      "xrms_initial": 0.7092105680157704,
+      "prms_initial": 0.7050113192638001,
+      "force_max": 4.829298043660311,
+      "statement": "F0>=1-epsilon implies target-window population >=p_target-sqrt(epsilon); bounded-force position norm yields necessary T"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "created_at_utc": "2026-09-21T12:39:18.472785+00:00",
+  "mode": "full",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "public_data_sha256": "9d61ea38d9bc1d36d1424606648e8cf88f09c48ab8d8a49dc3589b9e0dc4afd2",
+  "result_json_sha256": {
+    "results\\hall_active_summary.json": "a68acaf02e42e548921023cc16af72cdda30d6dbc9f20cda8bbdd542ad620080",
+    "results\\hall_dmrg_s10_20k_multi_seed_summary.json": "cba41ac1d314af2cfc5f7501e67214950492534bb731db473914693927e5a9d2",
+    "results\\hall_dmrg_s10_30k_multi_seed_summary.json": "ec0b34bb2bff1011f860b6c745c65b1bdcdae6d81b44aef09004ab1fe902c44d",
+    "results\\hall_dmrg_s10_active_learning_summary.json": "c2e52810a57cf1dac78bc4928c503b3a8c58de80dc7efdbd0da6f29b29014dea",
+    "results\\hall_dmrg_s10_multi_seed_summary.json": "bfe7ca456153f9c4ae089f609563c5aa7264cf72e1f41154c506111f93fcc874",
+    "results\\hall_dmrg_s10_plateau_summary.json": "fe56e57175d14c1f451f515135b6fdcede78e7fb3f8d2ea3f7c757555b201f43",
+    "results\\hall_exact_ladder_active_learning_summary.json": "3f433e9ad581cf085145a1051f1ec953676fbde82a5b2695f978b838d419a513",
+    "results\\hall_multi_seed_summary.json": "b68ff315d5e3a64fa742d8d623ec1cc4c734a1111d12500b242dd64a065f9180",
+    "results\\hall_synthetic_cost_sensitivity_summary.json": "4be2ef66f2ba07853bc1144a79bebbd83b76d7826f8fb14f2b64a764bcda81af",
+    "results\\hall_synthetic_prospective_cost_summary.json": "cf93ba0b0b33f3ddb8ef066c1016e73b714c56a958a4805866dd42277170a2f3"
+  },
+  "warning": "This manifest attests to local numerical/synthetic reproduction only; it is not a laboratory campaign record."
+}

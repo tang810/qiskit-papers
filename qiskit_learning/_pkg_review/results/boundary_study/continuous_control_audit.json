@@ -1,0 +1,3566 @@
+[
+  {
+    "duration": 5.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594519316,
+        "maximum_enclosure": 15.924462886523873,
+        "guard": 0.00013007225594519316,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197406853054628,
+        "maximum_enclosure": 5.297696690292425,
+        "guard": 0.00020197404670267344,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3153837712755454,
+        "maximum_enclosure": 3.3153837712841403,
+        "guard": 0.00028353309436464043,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594664778,
+        "maximum_enclosure": 15.92446288652524,
+        "guard": 0.00013007225594664778,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197404670478617,
+        "maximum_enclosure": 5.297696690284564,
+        "guard": 0.00020197404670478617,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3153837712621277,
+        "maximum_enclosure": 3.3153837712839778,
+        "guard": 0.0002835330943673763,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.18288561124989,
+        "maximum_enclosure": 25.40978533178703,
+        "guard": 0.0005640619953301604,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007278615185131438,
+        "maximum_enclosure": 5.300511964475415,
+        "guard": 0.0007278614348396312,
+        "subdivision_depth": 5
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.314461555104552,
+        "maximum_enclosure": 3.315682647266699,
+        "guard": 0.000846725166182156,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005040746184775452,
+        "maximum_enclosure": 20.54475533096482,
+        "guard": 0.0005040746184775452,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.5885762392158729,
+        "maximum_enclosure": 3.5909690706810187,
+        "guard": 0.0004792747804646117,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6214388124897723,
+        "maximum_enclosure": 3.3157793731887772,
+        "guard": 0.00041131267406452945,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00030238224414331415,
+        "maximum_enclosure": 21.615857745919897,
+        "guard": 0.00030238224414331415,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.956638923876108,
+        "maximum_enclosure": 3.784453624849395,
+        "guard": 0.00028117253546067395,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6377262978615477,
+        "maximum_enclosure": 3.3171249028770906,
+        "guard": 0.0002357282027513349,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -8.098991195218213e-05,
+        "maximum_enclosure": 23.423146029446787,
+        "guard": 8.098991195218213e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.0622175600829267,
+        "maximum_enclosure": 3.069589609635043,
+        "guard": 6.619813541295799e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.9940646187096607,
+        "maximum_enclosure": 2.0622003107820417,
+        "guard": 4.89488228466552e-05,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003671837191772187,
+        "maximum_enclosure": 27.929795954941724,
+        "guard": 0.0003671837191772187,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -3.3016963852607852,
+        "maximum_enclosure": 3.2138756112960616,
+        "guard": 0.00029499711510741565,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.2495598012273854,
+        "maximum_enclosure": 3.3016153108113055,
+        "guard": 0.000213922605146363,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.205514121756572,
+        "maximum_enclosure": 17.12988029487964,
+        "guard": 0.00037451377683349216,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.2764126653058301,
+        "maximum_enclosure": 2.6811947615132783,
+        "guard": 0.00022719374038926427,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.0415300430958279,
+        "maximum_enclosure": 2.033339758696242,
+        "guard": 0.000124003496306705,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.279657032909766,
+        "maximum_enclosure": 26.42755009815365,
+        "guard": 0.00038253732346242385,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.407152778203696,
+        "maximum_enclosure": 2.9994528690865594,
+        "guard": 0.0002531487671298881,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.58926116000728,
+        "maximum_enclosure": 2.0059012457572645,
+        "guard": 0.00015155457365498469,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -6.838824867385987e-05,
+        "maximum_enclosure": 19.70097838205768,
+        "guard": 6.838824867385987e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.6491288900612336,
+        "maximum_enclosure": 2.5708311239363426,
+        "guard": 2.9687324602920774e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.601947294147989,
+        "maximum_enclosure": 0.8220901965503246,
+        "guard": 1.1538622068785098e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006343853313727458,
+        "maximum_enclosure": 18.9041803856973,
+        "guard": 0.0006343853313727458,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.1221198857457557,
+        "maximum_enclosure": 3.6332327395348054,
+        "guard": 0.00030327097477316346,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.1104745102756177,
+        "maximum_enclosure": 1.785873891716662,
+        "guard": 0.00013070197669933593,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594525263,
+        "maximum_enclosure": 15.924462886522054,
+        "guard": 0.00013007225594525263,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0002019740557977063,
+        "maximum_enclosure": 5.297696690292489,
+        "guard": 0.00020197404670275928,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.315383771271268,
+        "maximum_enclosure": 3.3153837712841363,
+        "guard": 0.0002835330943647508,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594525418,
+        "maximum_enclosure": 15.924462886528875,
+        "guard": 0.00013007225594525418,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197406307366587,
+        "maximum_enclosure": 5.297696690292335,
+        "guard": 0.00020197404670276123,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3153837712961214,
+        "maximum_enclosure": 3.315383771284142,
+        "guard": 0.000283533094364753,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006031412479837897,
+        "maximum_enclosure": 15.924935955515002,
+        "guard": 0.0006031412479837897,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005746626784321955,
+        "maximum_enclosure": 3.800031655169788,
+        "guard": 0.0005746626784321955,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.4593531877727055,
+        "maximum_enclosure": 3.31391821189872,
+        "guard": 0.0004949168729237532,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.1051012780328122,
+        "maximum_enclosure": 22.264805186202416,
+        "guard": 0.00044287421400922934,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00042612764028039494,
+        "maximum_enclosure": 3.592506596892269,
+        "guard": 0.00042612759298667045,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.961550690176609,
+        "maximum_enclosure": 3.3161651369827463,
+        "guard": 0.0003713949583651049,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013490050369490198,
+        "maximum_enclosure": 15.924467714767985,
+        "guard": 0.00013490050369490198,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -9.981337387919013e-05,
+        "maximum_enclosure": 2.87113854304925,
+        "guard": 9.981336069151695e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.7356348775549515,
+        "maximum_enclosure": 2.569526273866019,
+        "guard": 6.682635852769318e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.093301869431438,
+        "maximum_enclosure": 15.924624208390975,
+        "guard": 0.0002913940725714411,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020969836619672013,
+        "maximum_enclosure": 2.9936392270548002,
+        "guard": 0.00020969836619672013,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.2723525795899027,
+        "maximum_enclosure": 2.211836420087916,
+        "guard": 0.00013534969697171222,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -4.559235537866536e-05,
+        "maximum_enclosure": 15.92437840662467,
+        "guard": 4.559235537866536e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.8579916604148392e-05,
+        "maximum_enclosure": 4.3661383679987456,
+        "guard": 2.8579912966169585e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.8433004805927427,
+        "maximum_enclosure": 3.046173211430445,
+        "guard": 1.619662520823534e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00029271016386676673,
+        "maximum_enclosure": 16.177171484497098,
+        "guard": 0.00029271016386676673,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.4632045888919471,
+        "maximum_enclosure": 2.6503356751831393,
+        "guard": 0.00020366210664876262,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.8070678251456025,
+        "maximum_enclosure": 1.1818035047219464,
+        "guard": 0.00012762656863519008,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -4.241149901628329e-05,
+        "maximum_enclosure": 15.92437522576774,
+        "guard": 4.241149901628329e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.999747428554571e-05,
+        "maximum_enclosure": 3.1019513358933635,
+        "guard": 1.999747428554571e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.6645136628080972,
+        "maximum_enclosure": 1.5434699591483336,
+        "guard": 8.532933243030957e-06,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00012472073423019854,
+        "maximum_enclosure": 27.417074518269633,
+        "guard": 0.00012472073423019854,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.7175910375478233,
+        "maximum_enclosure": 2.8705983662447316,
+        "guard": 6.60388644641113e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.8468755727285687,
+        "maximum_enclosure": 0.8969380518685371,
+        "guard": 3.180350468897578e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594516346,
+        "maximum_enclosure": 15.924462886527056,
+        "guard": 0.00013007225594516346,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197405215959777,
+        "maximum_enclosure": 5.2976966902930185,
+        "guard": 0.00020197404670262956,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3153837712817587,
+        "maximum_enclosure": 3.3153837712841443,
+        "guard": 0.00028353309436458254,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594516343,
+        "maximum_enclosure": 15.924462886523077,
+        "guard": 0.00013007225594516343,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197407216848126,
+        "maximum_enclosure": 5.297696690292571,
+        "guard": 0.0002019740467026296,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3153837712668643,
+        "maximum_enclosure": 3.3153837712841403,
+        "guard": 0.00028353309436458275,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007144371967030292,
+        "maximum_enclosure": 15.92504725150965,
+        "guard": 0.0007144371967030292,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.000676548455516495,
+        "maximum_enclosure": 3.8321618912919884,
+        "guard": 0.000676548455516495,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.759246631372998,
+        "maximum_enclosure": 3.118909568076226,
+        "guard": 0.0005779903038907675,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007182322953618436,
+        "maximum_enclosure": 15.925051046541235,
+        "guard": 0.0007182322953618436,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006793112868452154,
+        "maximum_enclosure": 4.0668483001983065,
+        "guard": 0.0006793112468274485,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.404358899841124,
+        "maximum_enclosure": 3.285773536074159,
+        "guard": 0.0005797277783830562,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0936239776597366,
+        "maximum_enclosure": 16.573108622994255,
+        "guard": 0.00021862112373702657,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00016376634492806043,
+        "maximum_enclosure": 2.774940385085489,
+        "guard": 0.00016376634492806043,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.997298218102559,
+        "maximum_enclosure": 3.074646604726449,
+        "guard": 0.0001109516233999666,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.584601199122764,
+        "maximum_enclosure": 26.39930180626674,
+        "guard": 0.00039223978023136054,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00030942542289014386,
+        "maximum_enclosure": 2.8915311011492424,
+        "guard": 0.00030942542289014386,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6707269735522976,
+        "maximum_enclosure": 2.9787830101527373,
+        "guard": 0.00022109003430801223,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -8.656665208509757e-05,
+        "maximum_enclosure": 15.924419380920012,
+        "guard": 8.656665208509757e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.8591705157585291,
+        "maximum_enclosure": 5.145781664547607,
+        "guard": 5.441047189795276e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.9148605395421451,
+        "maximum_enclosure": 0.9116276419404304,
+        "guard": 3.092779884448533e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.148574781567648,
+        "maximum_enclosure": 23.76297823527293,
+        "guard": 0.0004095046842583291,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0002702675874324375,
+        "maximum_enclosure": 2.5047073073525485,
+        "guard": 0.0002702675874324375,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.934107862306914,
+        "maximum_enclosure": 1.4970466041282269,
+        "guard": 0.0001612728955794552,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -9.06254184248751e-05,
+        "maximum_enclosure": 15.924423439684988,
+        "guard": 9.06254184248751e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.5747380249093506,
+        "maximum_enclosure": 4.242483124776938,
+        "guard": 4.329852805493139e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.010727792789277,
+        "maximum_enclosure": 2.954895291509839,
+        "guard": 1.869739547031577e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00046889264260662047,
+        "maximum_enclosure": 15.924801706887115,
+        "guard": 0.00046889264260662047,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00023084480556557653,
+        "maximum_enclosure": 2.0164825827595125,
+        "guard": 0.0002308447982896189,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.8553640735560462,
+        "maximum_enclosure": 0.641367561454429,
+        "guard": 0.00010258765607299994,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594516343,
+        "maximum_enclosure": 15.924462886527056,
+        "guard": 0.00013007225594516343,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197404670262975,
+        "maximum_enclosure": 5.297696690292869,
+        "guard": 0.00020197404670262975,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.315383771271316,
+        "maximum_enclosure": 3.3153837712841443,
+        "guard": 0.00028353309436458313,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00013007225594516343,
+        "maximum_enclosure": 15.924462886527056,
+        "guard": 0.00013007225594516343,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020197404670262975,
+        "maximum_enclosure": 5.297696690292869,
+        "guard": 0.00020197404670262975,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.315383771271316,
+        "maximum_enclosure": 3.3153837712841443,
+        "guard": 0.00028353309436458313,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.473271586211315e-07,
+        "maximum_enclosure": 15.924333061593703,
+        "guard": 2.473271586211315e-07,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.597433565643749e-07,
+        "maximum_enclosure": 4.976354164201623,
+        "guard": 1.5974332814266547e-07,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.764641193709621,
+        "maximum_enclosure": 2.764641193709605,
+        "guard": 8.012166407133274e-08,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006878357300734839,
+        "maximum_enclosure": 15.925020650013916,
+        "guard": 0.0006878357300734839,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006528838187723374,
+        "maximum_enclosure": 3.6030008674968403,
+        "guard": 0.0006528838187723374,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.060961039131993,
+        "maximum_enclosure": 3.28417610626672,
+        "guard": 0.0005591956057711099,
+        "subdivision_depth": 3
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003967987380218324,
+        "maximum_enclosure": 15.924729612988214,
+        "guard": 0.0003967987380218324,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00038991069057544257,
+        "maximum_enclosure": 3.594632294698915,
+        "guard": 0.0003899105959879936,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.2112119206215572,
+        "maximum_enclosure": 3.1645109504545537,
+        "guard": 0.00034729445592615745,
+        "subdivision_depth": 3
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.886482092782001,
+        "maximum_enclosure": 16.896436095417133,
+        "guard": 0.0002624264270186193,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00019791438280073373,
+        "maximum_enclosure": 2.7451146747112434,
+        "guard": 0.00019791438280073373,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.192584778695605,
+        "maximum_enclosure": 3.2022689689550274,
+        "guard": 0.00013496036557219716,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.6524891738737777,
+        "maximum_enclosure": 26.176441383920963,
+        "guard": 0.0003917236827419479,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00030911766140010745,
+        "maximum_enclosure": 2.853413290890725,
+        "guard": 0.00030911766140010745,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.7262740840237956,
+        "maximum_enclosure": 2.943105035052539,
+        "guard": 0.00022093127452267443,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -9.139922341803461e-05,
+        "maximum_enclosure": 15.924424213494529,
+        "guard": 9.139922341803461e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.9683656319057693,
+        "maximum_enclosure": 5.161947131044215,
+        "guard": 5.74462337542449e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.9458256103887317,
+        "maximum_enclosure": 0.9405499698207042,
+        "guard": 3.264771674423449e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004822728141628343,
+        "maximum_enclosure": 15.924815087076974,
+        "guard": 0.0004822728141628343,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003133847543496646,
+        "maximum_enclosure": 2.4171484919893116,
+        "guard": 0.0003133847106939189,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.686455666916965,
+        "maximum_enclosure": 2.0655546201121795,
+        "guard": 0.00018406151587592568,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00010215535127611384,
+        "maximum_enclosure": 15.924434969625116,
+        "guard": 0.00010215535127611384,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.7475055263126656,
+        "maximum_enclosure": 4.544400417661323,
+        "guard": 4.8959442182988227e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3074012183925214,
+        "maximum_enclosure": 3.3001304514119516,
+        "guard": 2.1202711502141697e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00048775544851230486,
+        "maximum_enclosure": 15.924820569696545,
+        "guard": 0.00048775544851230486,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00023933789873287886,
+        "maximum_enclosure": 1.9884331299982576,
+        "guard": 0.00023933788599995304,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.7502986305483087,
+        "maximum_enclosure": 0.7255573207163327,
+        "guard": 0.00010599901931936158,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006032620983714154,
+        "maximum_enclosure": 15.924936076418595,
+        "guard": 0.0006032620983714154,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005747723464190248,
+        "maximum_enclosure": 3.8003745251088965,
+        "guard": 0.0005747723464190248,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.458912954553608,
+        "maximum_enclosure": 3.313914564072912,
+        "guard": 0.0004950055870093058,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.1050970969541474,
+        "maximum_enclosure": 22.26480639536637,
+        "guard": 0.0004428742554629123,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004261276306497977,
+        "maximum_enclosure": 3.592506470444078,
+        "guard": 0.0004261276306497977,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.9615490213851339,
+        "maximum_enclosure": 3.316165136795927,
+        "guard": 0.0003713949887135622,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007144371983228436,
+        "maximum_enclosure": 15.925047251440784,
+        "guard": 0.0007144371983228436,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006765484566955843,
+        "maximum_enclosure": 3.8321619908863913,
+        "guard": 0.0006765484566955843,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.7592464859914094,
+        "maximum_enclosure": 3.1189096712440283,
+        "guard": 0.000577990304632155,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000718232443774399,
+        "maximum_enclosure": 15.925051046734893,
+        "guard": 0.000718232443774399,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.000679311423310722,
+        "maximum_enclosure": 4.066858598649444,
+        "guard": 0.0006793113541891247,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.4043468145724467,
+        "maximum_enclosure": 3.285784667242751,
+        "guard": 0.0005797278454601455,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -4.5532079928074376e-05,
+        "maximum_enclosure": 15.924378346346776,
+        "guard": 4.5532079928074376e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.8538375831990336e-05,
+        "maximum_enclosure": 4.36165580448782,
+        "guard": 2.853837560461666e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.837633919850222,
+        "maximum_enclosure": 3.044055337820171,
+        "guard": 1.6170864813302384e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00029271016424801304,
+        "maximum_enclosure": 16.177171485348058,
+        "guard": 0.00029271016424801304,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.46320459045887963,
+        "maximum_enclosure": 2.6503356743183395,
+        "guard": 0.0002036621068629449,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.8070678315718554,
+        "maximum_enclosure": 1.1818035058323697,
+        "guard": 0.00012762656873946298,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -8.647893714056137e-05,
+        "maximum_enclosure": 15.924419293208251,
+        "guard": 8.647893714056137e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.8560298744731711,
+        "maximum_enclosure": 5.140280268362664,
+        "guard": 5.435111802972157e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.9144353222940603,
+        "maximum_enclosure": 0.9116457284593008,
+        "guard": 3.089158023018539e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.1485648323364175,
+        "maximum_enclosure": 23.762966279531568,
+        "guard": 0.00040950513864723654,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0002702678831448042,
+        "maximum_enclosure": 2.50470697457621,
+        "guard": 0.00027026785949794193,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.9341051666435556,
+        "maximum_enclosure": 1.4970443209791506,
+        "guard": 0.00016127304091024362,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.5854753812947868,
+        "maximum_enclosure": 19.23775930556846,
+        "guard": 0.0004131749618355139,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006501293956951209,
+        "maximum_enclosure": 5.29947914046184,
+        "guard": 0.0006501293484013964,
+        "subdivision_depth": 4
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.31535510645338,
+        "maximum_enclosure": 3.3149407166407694,
+        "guard": 0.0009237602335663696,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.5598421055786704,
+        "maximum_enclosure": 19.04510347072831,
+        "guard": 0.00040885775804923394,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006430244937351651,
+        "maximum_enclosure": 5.299249097983021,
+        "guard": 0.0006430244937351651,
+        "subdivision_depth": 4
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.315132931854332,
+        "maximum_enclosure": 3.3149407412225247,
+        "guard": 0.0009132110404813835,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.377183884364329,
+        "maximum_enclosure": 24.719637843305936,
+        "guard": 0.0005509290022917084,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007151759871512785,
+        "maximum_enclosure": 5.299822328131838,
+        "guard": 0.0007151759689613845,
+        "subdivision_depth": 5
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.316465199510595,
+        "maximum_enclosure": 3.3162646222709156,
+        "guard": 0.0008375050347343496,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.182885611249755,
+        "maximum_enclosure": 25.409785331786917,
+        "guard": 0.000564061995330154,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007278614603054747,
+        "maximum_enclosure": 5.300511964475353,
+        "guard": 0.0007278614348396231,
+        "subdivision_depth": 5
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3144615551306944,
+        "maximum_enclosure": 3.3156826472666854,
+        "guard": 0.0008467251661821464,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000504071822376954,
+        "maximum_enclosure": 20.544752001521772,
+        "guard": 0.000504071822376954,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.5885750928891353,
+        "maximum_enclosure": 3.590960525091407,
+        "guard": 0.0004792719784688322,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6214364269021075,
+        "maximum_enclosure": 3.3157793747013944,
+        "guard": 0.00041131014405714855,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00030238907464261085,
+        "maximum_enclosure": 21.615857036947485,
+        "guard": 0.00030238907464261085,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.9566386846689638,
+        "maximum_enclosure": 3.784471642280956,
+        "guard": 0.00028117937789734823,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.637733364824112,
+        "maximum_enclosure": 3.3171248933774384,
+        "guard": 0.00023573437930639793,
+        "subdivision_depth": 4
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00012220661948877292,
+        "maximum_enclosure": 23.55669925835587,
+        "guard": 0.00012220661948877292,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.0989660668366175,
+        "maximum_enclosure": 3.076931542432888,
+        "guard": 9.890153688058778e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.9861024163457928,
+        "maximum_enclosure": 2.098939467215832,
+        "guard": 7.23019102402619e-05,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003671837160022281,
+        "maximum_enclosure": 27.92980046056052,
+        "guard": 0.0003671837160022281,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -3.3016976243019553,
+        "maximum_enclosure": 3.2138778135742725,
+        "guard": 0.00029499711321950443,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.249559200965454,
+        "maximum_enclosure": 3.3016165498465773,
+        "guard": 0.0002139226041809074,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000184013928767648,
+        "maximum_enclosure": 20.827084414849516,
+        "guard": 0.000184013928767648,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.1236143909635323,
+        "maximum_enclosure": 2.7939298246960527,
+        "guard": 0.00010931903070676696,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.4194523418471345,
+        "maximum_enclosure": 2.3865273961607616,
+        "guard": 5.807970486528712e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.279643334058983,
+        "maximum_enclosure": 26.427552433969137,
+        "guard": 0.00038253733395845346,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -2.4071533134836027,
+        "maximum_enclosure": 2.999446600629028,
+        "guard": 0.00025314877382054315,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.5892566163877837,
+        "maximum_enclosure": 2.0059016918610513,
+        "guard": 0.00015155457711139397,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -6.152850924005671e-05,
+        "maximum_enclosure": 19.814001607203128,
+        "guard": 6.152850924005671e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.6685533109883449,
+        "maximum_enclosure": 2.552475736849602,
+        "guard": 2.7062417829722525e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.5924046774867884,
+        "maximum_enclosure": 0.8356685599824503,
+        "guard": 1.074926430403919e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 0.5,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006343279295783678,
+        "maximum_enclosure": 18.904189102118078,
+        "guard": 0.0006343279295783678,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.1221243487995323,
+        "maximum_enclosure": 3.6332248101713955,
+        "guard": 0.00030324264758214677,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.110479938288075,
+        "maximum_enclosure": 1.7858230441890792,
+        "guard": 0.00013068936511510047,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.8393347478978734,
+        "maximum_enclosure": 19.348654368106907,
+        "guard": 0.0004853506393881768,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007638719343172259,
+        "maximum_enclosure": 5.0315459322564005,
+        "guard": 0.0007638719343172259,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3152849293547693,
+        "maximum_enclosure": 3.3159645634490458,
+        "guard": 0.0010850638277917885,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.8397661301051897,
+        "maximum_enclosure": 19.348305553927133,
+        "guard": 0.00048533572315540355,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007638503777173416,
+        "maximum_enclosure": 5.031436015017048,
+        "guard": 0.0007638503777173416,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3152816676084784,
+        "maximum_enclosure": 3.315960173971976,
+        "guard": 0.0010850360569889172,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.3931849275100723,
+        "maximum_enclosure": 24.727879768378905,
+        "guard": 0.0005396362859698202,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007040457460457194,
+        "maximum_enclosure": 4.818464461253977,
+        "guard": 0.0007040457460457194,
+        "subdivision_depth": 2
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.314225143760766,
+        "maximum_enclosure": 3.317555342906346,
+        "guard": 0.0008284303856460737,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.232778162403874,
+        "maximum_enclosure": 23.622939282846453,
+        "guard": 0.0005166662315463964,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006760841474912456,
+        "maximum_enclosure": 4.560099687207458,
+        "guard": 0.0006760841474912456,
+        "subdivision_depth": 2
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3138833459661163,
+        "maximum_enclosure": 3.3125612856553723,
+        "guard": 0.0007980984276781832,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00015136272054068337,
+        "maximum_enclosure": 15.924484176989377,
+        "guard": 0.00015136272054068337,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0001127711347535357,
+        "maximum_enclosure": 2.867991011115937,
+        "guard": 0.00011277113066080955,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.759770138794676,
+        "maximum_enclosure": 2.608911616444357,
+        "guard": 7.60261219573072e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.0930098920912656,
+        "maximum_enclosure": 15.924624189636154,
+        "guard": 0.00029137535822197755,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00020968370767765967,
+        "maximum_enclosure": 2.99363877741511,
+        "guard": 0.00020968370767765967,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.272433485717443,
+        "maximum_enclosure": 2.21180419182432,
+        "guard": 0.00013533933270127883,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -5.5699861045720526e-05,
+        "maximum_enclosure": 15.924388514127608,
+        "guard": 5.5699861045720526e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.48200447867967466,
+        "maximum_enclosure": 3.44842780986201,
+        "guard": 2.6216840516074294e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -1.577405717345224,
+        "maximum_enclosure": 2.4486616849896228,
+        "guard": 1.1121537250436973e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 1.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0001241513263276827,
+        "maximum_enclosure": 27.39464112470616,
+        "guard": 0.0001241513263276827,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.716858606991363,
+        "maximum_enclosure": 2.8702366056747057,
+        "guard": 6.572445542190578e-05,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.846533287615903,
+        "maximum_enclosure": 0.8960227538675202,
+        "guard": 3.1650679908449396e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.087903251877953,
+        "maximum_enclosure": 19.129384102136903,
+        "guard": 0.0004766301907811456,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007512526124912257,
+        "maximum_enclosure": 4.965752623490603,
+        "guard": 0.0007512526124912257,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.315875836702548,
+        "maximum_enclosure": 3.314882526690666,
+        "guard": 0.001068783839308309,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.0856743391529706,
+        "maximum_enclosure": 19.13152535307319,
+        "guard": 0.0004767100596125958,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.000751368347435492,
+        "maximum_enclosure": 4.966362914627797,
+        "guard": 0.000751368347435492,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3158904241340657,
+        "maximum_enclosure": 3.314886137266635,
+        "guard": 0.0010689333613634962,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00047334350776365944,
+        "maximum_enclosure": 15.924806157761935,
+        "guard": 0.00047334350776365944,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006232916826717476,
+        "maximum_enclosure": 4.7769635057323345,
+        "guard": 0.0006232916062741926,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3134891582997734,
+        "maximum_enclosure": 3.3134745975864583,
+        "guard": 0.0007407709741493101,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000468419326166652,
+        "maximum_enclosure": 15.924801233587386,
+        "guard": 0.000468419326166652,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006173234531642839,
+        "maximum_enclosure": 4.75422335724257,
+        "guard": 0.0006173234058705594,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3134184670198996,
+        "maximum_enclosure": 3.313180974271724,
+        "guard": 0.0007343241805953279,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.42010955404161365,
+        "maximum_enclosure": 16.806234161750076,
+        "guard": 0.00023972815797278994,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0001803374480765884,
+        "maximum_enclosure": 2.7706017135375594,
+        "guard": 0.00018033742806770496,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.02186479560304,
+        "maximum_enclosure": 3.129407007199107,
+        "guard": 0.00012268588055861315,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.584600373143381,
+        "maximum_enclosure": 26.399282365861318,
+        "guard": 0.00039223966489723174,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003094253812858206,
+        "maximum_enclosure": 2.891529806382254,
+        "guard": 0.000309425355819969,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6707334345007463,
+        "maximum_enclosure": 2.978770903378439,
+        "guard": 0.0002210900006072032,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -9.158843875598841e-05,
+        "maximum_enclosure": 15.924424402706798,
+        "guard": 9.158843875598841e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.5787510260788983,
+        "maximum_enclosure": 4.222924136999503,
+        "guard": 4.373058590852011e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.0010111876262866,
+        "maximum_enclosure": 2.9415868051318763,
+        "guard": 1.887393476055417e-05,
+        "subdivision_depth": 0
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 2.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00046978356300843576,
+        "maximum_enclosure": 15.924802597853674,
+        "guard": 0.00046978356300843576,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00023124528136464218,
+        "maximum_enclosure": 2.0147529638356736,
+        "guard": 0.00023124525589879053,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.8508930224291086,
+        "maximum_enclosure": 0.6457150870475937,
+        "guard": 0.00010274830539824162,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.128649083038741,
+        "maximum_enclosure": 19.089727337048057,
+        "guard": 0.00047516897248852015,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007491346270519653,
+        "maximum_enclosure": 4.954494512240946,
+        "guard": 0.0007491346125000501,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3155246361577646,
+        "maximum_enclosure": 3.314990503492781,
+        "guard": 0.0010660467197796796,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 5.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.128297470889758,
+        "maximum_enclosure": 19.090075016296684,
+        "guard": 0.00047518167626049766,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0007491530298524318,
+        "maximum_enclosure": 4.954591892079532,
+        "guard": 0.0007491530298524318,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3155291356986214,
+        "maximum_enclosure": 3.3149838460069474,
+        "guard": 0.0010660705257631246,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000461592384313155,
+        "maximum_enclosure": 15.924794406645193,
+        "guard": 0.000461592384313155,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006090107882872056,
+        "maximum_enclosure": 4.710746892076585,
+        "guard": 0.0006090107882872056,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.313312308966901,
+        "maximum_enclosure": 3.3132690933861473,
+        "guard": 0.000725304725638441,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 6.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004609879115504964,
+        "maximum_enclosure": 15.924793802165153,
+        "guard": 0.0004609879115504964,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006082748177528354,
+        "maximum_enclosure": 4.706897388217484,
+        "guard": 0.0006082747704591109,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.31330290957397,
+        "maximum_enclosure": 3.313276895650391,
+        "guard": 0.0007245061228419812,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006878637879858122,
+        "maximum_enclosure": 15.925020678068192,
+        "guard": 0.0006878637879858122,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006529091630044552,
+        "maximum_enclosure": 3.6031190580316235,
+        "guard": 0.0006529091630044552,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.060910597449191,
+        "maximum_enclosure": 3.284242448347063,
+        "guard": 0.0005592160218667751,
+        "subdivision_depth": 3
+      }
+    ]
+  },
+  {
+    "duration": 8.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00039679865680058426,
+        "maximum_enclosure": 15.92472961291518,
+        "guard": 0.00039679865680058426,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00038991058780173804,
+        "maximum_enclosure": 3.5946376186062308,
+        "guard": 0.00038991053687003474,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.211218126288104,
+        "maximum_enclosure": 3.164503527189926,
+        "guard": 0.0003472944187522277,
+        "subdivision_depth": 3
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.8850678208322148,
+        "maximum_enclosure": 16.899426310169222,
+        "guard": 0.0002624030993583871,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00019790076894658293,
+        "maximum_enclosure": 2.7451702575252055,
+        "guard": 0.00019790073256679486,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.193354967311908,
+        "maximum_enclosure": 3.2018438380051446,
+        "guard": 0.00013495412912709436,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 10.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -2.6524876431883193,
+        "maximum_enclosure": 26.17644554076193,
+        "guard": 0.00039172368755286703,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00030911771897437513,
+        "maximum_enclosure": 2.853414216418265,
+        "guard": 0.000309117664404693,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.7262731389967567,
+        "maximum_enclosure": 2.943105015788248,
+        "guard": 0.00022093127614343448,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -9.075445901703283e-05,
+        "maximum_enclosure": 15.924423568727626,
+        "guard": 9.075445901703283e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.9570797915697696,
+        "maximum_enclosure": 5.138716989574592,
+        "guard": 5.702289060279104e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.9448474866517601,
+        "maximum_enclosure": 0.9392731926556876,
+        "guard": 3.2396893210894564e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 12.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00048224041604991017,
+        "maximum_enclosure": 15.924815054689093,
+        "guard": 0.00048224041604991017,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00031336531094822736,
+        "maximum_enclosure": 2.4171714607728094,
+        "guard": 0.00031336531094822736,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6866508162938123,
+        "maximum_enclosure": 2.065340952987446,
+        "guard": 0.00018405115218110817,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00010484139160411775,
+        "maximum_enclosure": 15.924437655664079,
+        "guard": 0.00010484139160411775,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.7720720815716418,
+        "maximum_enclosure": 4.567177901502481,
+        "guard": 5.023471742600661e-05,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.4467269148978387,
+        "maximum_enclosure": 0.4464760598640101,
+        "guard": 2.1751784904553762e-05,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 16.0,
+    "bandwidth": 4.0,
+    "robust": true,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004878181133321324,
+        "maximum_enclosure": 15.924820632417184,
+        "guard": 0.0004878181133321324,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00023936605060380218,
+        "maximum_enclosure": 1.988307279577161,
+        "guard": 0.00023936604696582337,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -0.7499884566111213,
+        "maximum_enclosure": 0.7258667631078448,
+        "guard": 0.00010601031472463886,
+        "subdivision_depth": 1
+      }
+    ]
+  },
+  {
+    "duration": 7.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -1.2031352629664702,
+        "maximum_enclosure": 29.522789296549927,
+        "guard": 0.0006080350733098783,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006733004530981467,
+        "maximum_enclosure": 5.252333846666021,
+        "guard": 0.000673300391252507,
+        "subdivision_depth": 3
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3123683344366093,
+        "maximum_enclosure": 3.3162695995568687,
+        "guard": 0.0006722397304161732,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 7.5,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.7771659069672024,
+        "maximum_enclosure": 25.32900171822168,
+        "guard": 0.0005639398863378774,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.7015958664198185,
+        "maximum_enclosure": 4.7943476317255875,
+        "guard": 0.0005845317026957902,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.3293197707636133,
+        "maximum_enclosure": 3.3160507013143494,
+        "guard": 0.0005469372860360219,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 9.0,
+    "bandwidth": 0.5,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0002689032908647851,
+        "maximum_enclosure": 20.444239484625932,
+        "guard": 0.0002689032908647851,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -1.3812143494854308,
+        "maximum_enclosure": 3.3663287366341295,
+        "guard": 0.00021392066717678556,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.4314385046243987,
+        "maximum_enclosure": 3.069042637820448,
+        "guard": 0.00015279597451791138,
+        "subdivision_depth": 3
+      }
+    ]
+  },
+  {
+    "duration": 7.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00033887342265626335,
+        "maximum_enclosure": 16.78410862907517,
+        "guard": 0.00033887342265626335,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003704446188930587,
+        "maximum_enclosure": 4.017612450327857,
+        "guard": 0.0003704446188930587,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.3171551534304022,
+        "maximum_enclosure": 3.3156716661193357,
+        "guard": 0.00036574863695634384,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 7.5,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -3.0131152310400355,
+        "maximum_enclosure": 25.66623998461579,
+        "guard": 0.0004005048589193945,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004187207917819308,
+        "maximum_enclosure": 3.59898824797811,
+        "guard": 0.00041872076267810034,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.980887987268101,
+        "maximum_enclosure": 3.3175087549187756,
+        "guard": 0.0003969917792031481,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 9.0,
+    "bandwidth": 1.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005667861288730983,
+        "maximum_enclosure": 15.924899600382135,
+        "guard": 0.0005667861288730983,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0004825137933304099,
+        "maximum_enclosure": 3.0595611108662872,
+        "guard": 0.0004825137460366854,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.055157065499924,
+        "maximum_enclosure": 3.1528850637372807,
+        "guard": 0.0003713420361864573,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 7.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0002795698670649903,
+        "maximum_enclosure": 15.924612384134083,
+        "guard": 0.0002795698670649903,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003070270469636236,
+        "maximum_enclosure": 3.6773825128291455,
+        "guard": 0.0003070269796610157,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.316760489649842,
+        "maximum_enclosure": 3.3166210482826735,
+        "guard": 0.00030504157912034487,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 7.5,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 0,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.000600860178088113,
+        "maximum_enclosure": 15.924933674467388,
+        "guard": 0.000600860178088113,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006123715378511878,
+        "maximum_enclosure": 3.6239099226879232,
+        "guard": 0.0006123715378511878,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.082378895968203,
+        "maximum_enclosure": 3.3133969936845005,
+        "guard": 0.0005638673797741062,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 9.0,
+    "bandwidth": 2.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005499389220836101,
+        "maximum_enclosure": 15.924882753195014,
+        "guard": 0.0005499389220836101,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00046984946846551193,
+        "maximum_enclosure": 2.8586810086466694,
+        "guard": 0.00046984946846551193,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.6289187730744623,
+        "maximum_enclosure": 2.779865695553516,
+        "guard": 0.0003628415274639179,
+        "subdivision_depth": 2
+      }
+    ]
+  },
+  {
+    "duration": 7.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.00027290191019310403,
+        "maximum_enclosure": 15.924605716195856,
+        "guard": 0.00027290191019310403,
+        "subdivision_depth": 0
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0003000241803965628,
+        "maximum_enclosure": 3.614699624688074,
+        "guard": 0.0003000241803965628,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.316692383339782,
+        "maximum_enclosure": 3.316676054795037,
+        "guard": 0.0002984916914659974,
+        "subdivision_depth": 5
+      }
+    ]
+  },
+  {
+    "duration": 7.5,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006475511356609603,
+        "maximum_enclosure": 15.92498036540086,
+        "guard": 0.0006475511356609603,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.0006575767370580111,
+        "maximum_enclosure": 3.7630518291743704,
+        "guard": 0.0006575767370580111,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -3.1559452913076105,
+        "maximum_enclosure": 3.3140423937543697,
+        "guard": 0.0006028825064103783,
+        "subdivision_depth": 6
+      }
+    ]
+  },
+  {
+    "duration": 9.0,
+    "bandwidth": 4.0,
+    "robust": false,
+    "seed": 1,
+    "all_enclosed": true,
+    "derivatives": [
+      {
+        "derivative": 0,
+        "enclosed": true,
+        "minimum_enclosure": -0.0005510323955482538,
+        "maximum_enclosure": 15.924883846665523,
+        "guard": 0.0005510323955482538,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 1,
+        "enclosed": true,
+        "minimum_enclosure": -0.00047088057515399384,
+        "maximum_enclosure": 2.814646125791544,
+        "guard": 0.00047088057515399384,
+        "subdivision_depth": 1
+      },
+      {
+        "derivative": 2,
+        "enclosed": true,
+        "minimum_enclosure": -2.7183945207977582,
+        "maximum_enclosure": 2.7315500297621935,
+        "guard": 0.00036368083438249513,
+        "subdivision_depth": 2
+      }
+    ]
+  }
+]

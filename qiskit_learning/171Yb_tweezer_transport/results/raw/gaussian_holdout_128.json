@@ -1,0 +1,5122 @@
+[
+  {
+    "index": 0,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9225650977032365,
+    "bandwidth_multiplier": 0.8666159528793056,
+    "delay_over_T": 0.006601386094946523,
+    "fidelity": 0.9503687325672088,
+    "norm": 1.0000000000004026,
+    "edge": 2.3630729184822737e-25
+  },
+  {
+    "index": 0,
+    "strategy": "sta",
+    "frequency_ratio": 0.9225650977032365,
+    "bandwidth_multiplier": 0.8666159528793056,
+    "delay_over_T": 0.006601386094946523,
+    "fidelity": 0.9045681044123494,
+    "norm": 1.0000000000004003,
+    "edge": 2.3642040733561356e-25
+  },
+  {
+    "index": 0,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9225650977032365,
+    "bandwidth_multiplier": 0.8666159528793056,
+    "delay_over_T": 0.006601386094946523,
+    "fidelity": 0.8984923770888513,
+    "norm": 1.0000000000003988,
+    "edge": 2.362059727462384e-25
+  },
+  {
+    "index": 0,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9225650977032365,
+    "bandwidth_multiplier": 0.8666159528793056,
+    "delay_over_T": 0.006601386094946523,
+    "fidelity": 0.9926337845362201,
+    "norm": 1.000000000000381,
+    "edge": 2.3651608077836606e-25
+  },
+  {
+    "index": 1,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9470598966084899,
+    "bandwidth_multiplier": 1.2320280864668205,
+    "delay_over_T": 0.009288010017425727,
+    "fidelity": 0.9860586182247244,
+    "norm": 1.0000000000003904,
+    "edge": 1.2275199683165624e-25
+  },
+  {
+    "index": 1,
+    "strategy": "sta",
+    "frequency_ratio": 0.9470598966084899,
+    "bandwidth_multiplier": 1.2320280864668205,
+    "delay_over_T": 0.009288010017425727,
+    "fidelity": 0.9468548184304675,
+    "norm": 1.000000000000397,
+    "edge": 1.2317026008197682e-25
+  },
+  {
+    "index": 1,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9470598966084899,
+    "bandwidth_multiplier": 1.2320280864668205,
+    "delay_over_T": 0.009288010017425727,
+    "fidelity": 0.9432171417307129,
+    "norm": 1.0000000000003995,
+    "edge": 1.2265004445580276e-25
+  },
+  {
+    "index": 1,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9470598966084899,
+    "bandwidth_multiplier": 1.2320280864668205,
+    "delay_over_T": 0.009288010017425727,
+    "fidelity": 0.9927830383045791,
+    "norm": 1.0000000000003846,
+    "edge": 1.2423580539316395e-25
+  },
+  {
+    "index": 2,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.024723941725085,
+    "bandwidth_multiplier": 1.1206513366794904,
+    "delay_over_T": 0.007004607160865889,
+    "fidelity": 0.9552390165219921,
+    "norm": 1.0000000000003717,
+    "edge": 6.561980269478701e-25
+  },
+  {
+    "index": 2,
+    "strategy": "sta",
+    "frequency_ratio": 1.024723941725085,
+    "bandwidth_multiplier": 1.1206513366794904,
+    "delay_over_T": 0.007004607160865889,
+    "fidelity": 0.9975895474233994,
+    "norm": 1.0000000000003875,
+    "edge": 6.587489488202853e-25
+  },
+  {
+    "index": 2,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.024723941725085,
+    "bandwidth_multiplier": 1.1206513366794904,
+    "delay_over_T": 0.007004607160865889,
+    "fidelity": 0.9934545240694892,
+    "norm": 1.0000000000003846,
+    "edge": 6.533728436655532e-25
+  },
+  {
+    "index": 2,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.024723941725085,
+    "bandwidth_multiplier": 1.1206513366794904,
+    "delay_over_T": 0.007004607160865889,
+    "fidelity": 0.9998949613499177,
+    "norm": 1.0000000000003793,
+    "edge": 6.714529375739124e-25
+  },
+  {
+    "index": 3,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9234642701122845,
+    "bandwidth_multiplier": 0.9155054185490086,
+    "delay_over_T": 0.014899412610524784,
+    "fidelity": 0.9518658807289051,
+    "norm": 1.0000000000003997,
+    "edge": 1.6546910768299972e-25
+  },
+  {
+    "index": 3,
+    "strategy": "sta",
+    "frequency_ratio": 0.9234642701122845,
+    "bandwidth_multiplier": 0.9155054185490086,
+    "delay_over_T": 0.014899412610524784,
+    "fidelity": 0.9059885723418143,
+    "norm": 1.0000000000004041,
+    "edge": 1.653645932148922e-25
+  },
+  {
+    "index": 3,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9234642701122845,
+    "bandwidth_multiplier": 0.9155054185490086,
+    "delay_over_T": 0.014899412610524784,
+    "fidelity": 0.8996526118421445,
+    "norm": 1.0000000000004017,
+    "edge": 1.6549571087749896e-25
+  },
+  {
+    "index": 3,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9234642701122845,
+    "bandwidth_multiplier": 0.9155054185490086,
+    "delay_over_T": 0.014899412610524784,
+    "fidelity": 0.9933953536021521,
+    "norm": 1.0000000000003855,
+    "edge": 1.6532620762279575e-25
+  },
+  {
+    "index": 4,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0096597037488881,
+    "bandwidth_multiplier": 0.780156575066927,
+    "delay_over_T": 0.004525537936979902,
+    "fidelity": 0.972861754277153,
+    "norm": 1.0000000000003748,
+    "edge": 1.0521508868215304e-24
+  },
+  {
+    "index": 4,
+    "strategy": "sta",
+    "frequency_ratio": 1.0096597037488881,
+    "bandwidth_multiplier": 0.780156575066927,
+    "delay_over_T": 0.004525537936979902,
+    "fidelity": 0.9975542033500914,
+    "norm": 1.0000000000003806,
+    "edge": 1.0524886222679171e-24
+  },
+  {
+    "index": 4,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0096597037488881,
+    "bandwidth_multiplier": 0.780156575066927,
+    "delay_over_T": 0.004525537936979902,
+    "fidelity": 0.9960649488950615,
+    "norm": 1.0000000000003828,
+    "edge": 1.0514345297123397e-24
+  },
+  {
+    "index": 4,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0096597037488881,
+    "bandwidth_multiplier": 0.780156575066927,
+    "delay_over_T": 0.004525537936979902,
+    "fidelity": 0.9958967994613412,
+    "norm": 1.000000000000381,
+    "edge": 1.0542565723417538e-24
+  },
+  {
+    "index": 5,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9299424397985854,
+    "bandwidth_multiplier": 0.7675823476563829,
+    "delay_over_T": 0.00046863041174354414,
+    "fidelity": 0.9700554966946132,
+    "norm": 1.0000000000003961,
+    "edge": 4.480607048606548e-25
+  },
+  {
+    "index": 5,
+    "strategy": "sta",
+    "frequency_ratio": 0.9299424397985854,
+    "bandwidth_multiplier": 0.7675823476563829,
+    "delay_over_T": 0.00046863041174354414,
+    "fidelity": 0.9310687097969159,
+    "norm": 1.0000000000003966,
+    "edge": 4.480772590056879e-25
+  },
+  {
+    "index": 5,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9299424397985854,
+    "bandwidth_multiplier": 0.7675823476563829,
+    "delay_over_T": 0.00046863041174354414,
+    "fidelity": 0.9304548313949093,
+    "norm": 1.0000000000004028,
+    "edge": 4.47517013563002e-25
+  },
+  {
+    "index": 5,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9299424397985854,
+    "bandwidth_multiplier": 0.7675823476563829,
+    "delay_over_T": 0.00046863041174354414,
+    "fidelity": 0.9974024604226899,
+    "norm": 1.0000000000003815,
+    "edge": 4.513706524632537e-25
+  },
+  {
+    "index": 6,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0286166336697673,
+    "bandwidth_multiplier": 1.158978509881708,
+    "delay_over_T": 0.0036522017566934695,
+    "fidelity": 0.9501348375317074,
+    "norm": 1.0000000000003757,
+    "edge": 6.129217233461574e-25
+  },
+  {
+    "index": 6,
+    "strategy": "sta",
+    "frequency_ratio": 1.0286166336697673,
+    "bandwidth_multiplier": 1.158978509881708,
+    "delay_over_T": 0.0036522017566934695,
+    "fidelity": 0.9967981527788268,
+    "norm": 1.000000000000386,
+    "edge": 6.141827000568035e-25
+  },
+  {
+    "index": 6,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0286166336697673,
+    "bandwidth_multiplier": 1.158978509881708,
+    "delay_over_T": 0.0036522017566934695,
+    "fidelity": 0.9918348066186512,
+    "norm": 1.0000000000003866,
+    "edge": 6.1056389722280315e-25
+  },
+  {
+    "index": 6,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0286166336697673,
+    "bandwidth_multiplier": 1.158978509881708,
+    "delay_over_T": 0.0036522017566934695,
+    "fidelity": 0.9999676783170238,
+    "norm": 1.000000000000382,
+    "edge": 6.215013765807522e-25
+  },
+  {
+    "index": 7,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0208555461123763,
+    "bandwidth_multiplier": 0.8383396591678585,
+    "delay_over_T": 0.0036106575908740357,
+    "fidelity": 0.9618574506703769,
+    "norm": 1.0000000000003757,
+    "edge": 8.518805793405873e-25
+  },
+  {
+    "index": 7,
+    "strategy": "sta",
+    "frequency_ratio": 1.0208555461123763,
+    "bandwidth_multiplier": 0.8383396591678585,
+    "delay_over_T": 0.0036106575908740357,
+    "fidelity": 0.9969583317274157,
+    "norm": 1.0000000000003817,
+    "edge": 8.516693409991015e-25
+  },
+  {
+    "index": 7,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0208555461123763,
+    "bandwidth_multiplier": 0.8383396591678585,
+    "delay_over_T": 0.0036106575908740357,
+    "fidelity": 0.9929860459123041,
+    "norm": 1.000000000000382,
+    "edge": 8.509449325332563e-25
+  },
+  {
+    "index": 7,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0208555461123763,
+    "bandwidth_multiplier": 0.8383396591678585,
+    "delay_over_T": 0.0036106575908740357,
+    "fidelity": 0.9973913925055862,
+    "norm": 1.000000000000381,
+    "edge": 8.533934106080456e-25
+  },
+  {
+    "index": 8,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9492232018195514,
+    "bandwidth_multiplier": 0.9689351479131052,
+    "delay_over_T": 0.0031685412481646164,
+    "fidelity": 0.9905586971092275,
+    "norm": 1.0000000000003892,
+    "edge": 1.3360648319189075e-25
+  },
+  {
+    "index": 8,
+    "strategy": "sta",
+    "frequency_ratio": 0.9492232018195514,
+    "bandwidth_multiplier": 0.9689351479131052,
+    "delay_over_T": 0.0031685412481646164,
+    "fidelity": 0.95719716589536,
+    "norm": 1.0000000000003935,
+    "edge": 1.3381142127930155e-25
+  },
+  {
+    "index": 8,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9492232018195514,
+    "bandwidth_multiplier": 0.9689351479131052,
+    "delay_over_T": 0.0031685412481646164,
+    "fidelity": 0.9565600199029445,
+    "norm": 1.0000000000003981,
+    "edge": 1.33240470886902e-25
+  },
+  {
+    "index": 8,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9492232018195514,
+    "bandwidth_multiplier": 0.9689351479131052,
+    "delay_over_T": 0.0031685412481646164,
+    "fidelity": 0.9968190475907239,
+    "norm": 1.0000000000003846,
+    "edge": 1.3552101074088888e-25
+  },
+  {
+    "index": 9,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9517225166951142,
+    "bandwidth_multiplier": 0.9921316630394519,
+    "delay_over_T": 0.006077891667449387,
+    "fidelity": 0.9927587902885668,
+    "norm": 1.000000000000386,
+    "edge": 1.0770158468125577e-25
+  },
+  {
+    "index": 9,
+    "strategy": "sta",
+    "frequency_ratio": 0.9517225166951142,
+    "bandwidth_multiplier": 0.9921316630394519,
+    "delay_over_T": 0.006077891667449387,
+    "fidelity": 0.9612001031479097,
+    "norm": 1.0000000000004015,
+    "edge": 1.079979223095375e-25
+  },
+  {
+    "index": 9,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9517225166951142,
+    "bandwidth_multiplier": 0.9921316630394519,
+    "delay_over_T": 0.006077891667449387,
+    "fidelity": 0.9609918444499823,
+    "norm": 1.0000000000003966,
+    "edge": 1.072866579454998e-25
+  },
+  {
+    "index": 9,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9517225166951142,
+    "bandwidth_multiplier": 0.9921316630394519,
+    "delay_over_T": 0.006077891667449387,
+    "fidelity": 0.9973364642522222,
+    "norm": 1.000000000000381,
+    "edge": 1.0985058180890715e-25
+  },
+  {
+    "index": 10,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0095928306978563,
+    "bandwidth_multiplier": 0.7863477831011718,
+    "delay_over_T": 0.0017128683576866875,
+    "fidelity": 0.9737819987827381,
+    "norm": 1.0000000000003846,
+    "edge": 1.1553154248478015e-24
+  },
+  {
+    "index": 10,
+    "strategy": "sta",
+    "frequency_ratio": 1.0095928306978563,
+    "bandwidth_multiplier": 0.7863477831011718,
+    "delay_over_T": 0.0017128683576866875,
+    "fidelity": 0.9979108279946748,
+    "norm": 1.0000000000003841,
+    "edge": 1.1555377214753989e-24
+  },
+  {
+    "index": 10,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0095928306978563,
+    "bandwidth_multiplier": 0.7863477831011718,
+    "delay_over_T": 0.0017128683576866875,
+    "fidelity": 0.996666885997022,
+    "norm": 1.0000000000003884,
+    "edge": 1.154592386254962e-24
+  },
+  {
+    "index": 10,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0095928306978563,
+    "bandwidth_multiplier": 0.7863477831011718,
+    "delay_over_T": 0.0017128683576866875,
+    "fidelity": 0.9968533560034563,
+    "norm": 1.0000000000003797,
+    "edge": 1.1546316639856355e-24
+  },
+  {
+    "index": 11,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0503588570168942,
+    "bandwidth_multiplier": 1.2263317082948713,
+    "delay_over_T": 0.010527315896871538,
+    "fidelity": 0.9183787272372481,
+    "norm": 1.000000000000377,
+    "edge": 3.6463414126962206e-25
+  },
+  {
+    "index": 11,
+    "strategy": "sta",
+    "frequency_ratio": 1.0503588570168942,
+    "bandwidth_multiplier": 1.2263317082948713,
+    "delay_over_T": 0.010527315896871538,
+    "fidelity": 0.9887096683454786,
+    "norm": 1.000000000000384,
+    "edge": 3.6585077872985414e-25
+  },
+  {
+    "index": 11,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0503588570168942,
+    "bandwidth_multiplier": 1.2263317082948713,
+    "delay_over_T": 0.010527315896871538,
+    "fidelity": 0.976789784072196,
+    "norm": 1.000000000000385,
+    "edge": 3.6390416369215055e-25
+  },
+  {
+    "index": 11,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0503588570168942,
+    "bandwidth_multiplier": 1.2263317082948713,
+    "delay_over_T": 0.010527315896871538,
+    "fidelity": 0.9998283060599826,
+    "norm": 1.0000000000003855,
+    "edge": 3.706188275207793e-25
+  },
+  {
+    "index": 12,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0108587173481873,
+    "bandwidth_multiplier": 0.9936570266203789,
+    "delay_over_T": 0.003486047806969389,
+    "fidelity": 0.9729558216454909,
+    "norm": 1.0000000000003781,
+    "edge": 1.2737116318399595e-24
+  },
+  {
+    "index": 12,
+    "strategy": "sta",
+    "frequency_ratio": 1.0108587173481873,
+    "bandwidth_multiplier": 0.9936570266203789,
+    "delay_over_T": 0.003486047806969389,
+    "fidelity": 0.9994427723976013,
+    "norm": 1.0000000000003895,
+    "edge": 1.2737690433277355e-24
+  },
+  {
+    "index": 12,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0108587173481873,
+    "bandwidth_multiplier": 0.9936570266203789,
+    "delay_over_T": 0.003486047806969389,
+    "fidelity": 0.9984365686283133,
+    "norm": 1.0000000000003868,
+    "edge": 1.2740375339007336e-24
+  },
+  {
+    "index": 12,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0108587173481873,
+    "bandwidth_multiplier": 0.9936570266203789,
+    "delay_over_T": 0.003486047806969389,
+    "fidelity": 0.9998432054452364,
+    "norm": 1.0000000000003784,
+    "edge": 1.2686841329560499e-24
+  },
+  {
+    "index": 13,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9691394643759081,
+    "bandwidth_multiplier": 0.919280657802658,
+    "delay_over_T": 0.010712860968790445,
+    "fidelity": 0.9994473966750761,
+    "norm": 1.0000000000003868,
+    "edge": 1.0118220180530882e-25
+  },
+  {
+    "index": 13,
+    "strategy": "sta",
+    "frequency_ratio": 0.9691394643759081,
+    "bandwidth_multiplier": 0.919280657802658,
+    "delay_over_T": 0.010712860968790445,
+    "fidelity": 0.9855216338632049,
+    "norm": 1.0000000000003932,
+    "edge": 1.0133668959889546e-25
+  },
+  {
+    "index": 13,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9691394643759081,
+    "bandwidth_multiplier": 0.919280657802658,
+    "delay_over_T": 0.010712860968790445,
+    "fidelity": 0.9886723627889566,
+    "norm": 1.0000000000003921,
+    "edge": 1.0115910877443535e-25
+  },
+  {
+    "index": 13,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9691394643759081,
+    "bandwidth_multiplier": 0.919280657802658,
+    "delay_over_T": 0.010712860968790445,
+    "fidelity": 0.9999842406013966,
+    "norm": 1.0000000000003841,
+    "edge": 1.0163200911641305e-25
+  },
+  {
+    "index": 14,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0292641052289586,
+    "bandwidth_multiplier": 0.953942376368945,
+    "delay_over_T": 0.003028829869877921,
+    "fidelity": 0.9514281203990544,
+    "norm": 1.0000000000003813,
+    "edge": 5.974252209657052e-25
+  },
+  {
+    "index": 14,
+    "strategy": "sta",
+    "frequency_ratio": 1.0292641052289586,
+    "bandwidth_multiplier": 0.953942376368945,
+    "delay_over_T": 0.003028829869877921,
+    "fidelity": 0.9960885512142919,
+    "norm": 1.000000000000383,
+    "edge": 6.000579325827613e-25
+  },
+  {
+    "index": 14,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0292641052289586,
+    "bandwidth_multiplier": 0.953942376368945,
+    "delay_over_T": 0.003028829869877921,
+    "fidelity": 0.9904695729659972,
+    "norm": 1.0000000000003821,
+    "edge": 5.941582547075778e-25
+  },
+  {
+    "index": 14,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0292641052289586,
+    "bandwidth_multiplier": 0.953942376368945,
+    "delay_over_T": 0.003028829869877921,
+    "fidelity": 0.9991948662944474,
+    "norm": 1.0000000000003837,
+    "edge": 6.103504471618349e-25
+  },
+  {
+    "index": 15,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9499861596870426,
+    "bandwidth_multiplier": 0.8535444050949976,
+    "delay_over_T": 0.01359120174553202,
+    "fidelity": 0.993766225876597,
+    "norm": 1.000000000000393,
+    "edge": 1.632821730741468e-24
+  },
+  {
+    "index": 15,
+    "strategy": "sta",
+    "frequency_ratio": 0.9499861596870426,
+    "bandwidth_multiplier": 0.8535444050949976,
+    "delay_over_T": 0.01359120174553202,
+    "fidelity": 0.9662728764121374,
+    "norm": 1.0000000000003975,
+    "edge": 1.6332813596291635e-24
+  },
+  {
+    "index": 15,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9499861596870426,
+    "bandwidth_multiplier": 0.8535444050949976,
+    "delay_over_T": 0.01359120174553202,
+    "fidelity": 0.9688071985263441,
+    "norm": 1.0000000000003928,
+    "edge": 1.633217302582368e-24
+  },
+  {
+    "index": 15,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9499861596870426,
+    "bandwidth_multiplier": 0.8535444050949976,
+    "delay_over_T": 0.01359120174553202,
+    "fidelity": 0.9998785509581828,
+    "norm": 1.000000000000387,
+    "edge": 1.6363457630528467e-24
+  },
+  {
+    "index": 16,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0641337020418071,
+    "bandwidth_multiplier": 1.1913689577136841,
+    "delay_over_T": 0.006688620580843278,
+    "fidelity": 0.9006714457088907,
+    "norm": 1.0000000000003797,
+    "edge": 2.915015345206785e-25
+  },
+  {
+    "index": 16,
+    "strategy": "sta",
+    "frequency_ratio": 1.0641337020418071,
+    "bandwidth_multiplier": 1.1913689577136841,
+    "delay_over_T": 0.006688620580843278,
+    "fidelity": 0.9831308845582863,
+    "norm": 1.0000000000003877,
+    "edge": 2.9070005130123386e-25
+  },
+  {
+    "index": 16,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0641337020418071,
+    "bandwidth_multiplier": 1.1913689577136841,
+    "delay_over_T": 0.006688620580843278,
+    "fidelity": 0.9666183772070756,
+    "norm": 1.000000000000381,
+    "edge": 2.914512852763566e-25
+  },
+  {
+    "index": 16,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0641337020418071,
+    "bandwidth_multiplier": 1.1913689577136841,
+    "delay_over_T": 0.006688620580843278,
+    "fidelity": 0.9997389033197662,
+    "norm": 1.0000000000003781,
+    "edge": 2.8831615821786024e-25
+  },
+  {
+    "index": 17,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0787484090524657,
+    "bandwidth_multiplier": 1.226154444185882,
+    "delay_over_T": 0.01350951576889942,
+    "fidelity": 0.8804477233138074,
+    "norm": 1.0000000000003755,
+    "edge": 1.5989262060997181e-25
+  },
+  {
+    "index": 17,
+    "strategy": "sta",
+    "frequency_ratio": 1.0787484090524657,
+    "bandwidth_multiplier": 1.226154444185882,
+    "delay_over_T": 0.01350951576889942,
+    "fidelity": 0.9763308811195267,
+    "norm": 1.0000000000003813,
+    "edge": 1.6174163468782476e-25
+  },
+  {
+    "index": 17,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0787484090524657,
+    "bandwidth_multiplier": 1.226154444185882,
+    "delay_over_T": 0.01350951576889942,
+    "fidelity": 0.9538056339384178,
+    "norm": 1.000000000000377,
+    "edge": 1.578283783308423e-25
+  },
+  {
+    "index": 17,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0787484090524657,
+    "bandwidth_multiplier": 1.226154444185882,
+    "delay_over_T": 0.01350951576889942,
+    "fidelity": 0.9992442919981597,
+    "norm": 1.000000000000379,
+    "edge": 1.6895797670112334e-25
+  },
+  {
+    "index": 18,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9615110601139105,
+    "bandwidth_multiplier": 0.8418461877151303,
+    "delay_over_T": 0.012995250068564796,
+    "fidelity": 0.9987694549203436,
+    "norm": 1.0000000000003852,
+    "edge": 1.1679626937867215e-25
+  },
+  {
+    "index": 18,
+    "strategy": "sta",
+    "frequency_ratio": 0.9615110601139105,
+    "bandwidth_multiplier": 0.8418461877151303,
+    "delay_over_T": 0.012995250068564796,
+    "fidelity": 0.9807953962600293,
+    "norm": 1.0000000000003928,
+    "edge": 1.1709272434060588e-25
+  },
+  {
+    "index": 18,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9615110601139105,
+    "bandwidth_multiplier": 0.8418461877151303,
+    "delay_over_T": 0.012995250068564796,
+    "fidelity": 0.9847506707035069,
+    "norm": 1.000000000000389,
+    "edge": 1.171105409375905e-25
+  },
+  {
+    "index": 18,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9615110601139105,
+    "bandwidth_multiplier": 0.8418461877151303,
+    "delay_over_T": 0.012995250068564796,
+    "fidelity": 0.9998783191622511,
+    "norm": 1.000000000000381,
+    "edge": 1.1666648636570683e-25
+  },
+  {
+    "index": 19,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0616889143974928,
+    "bandwidth_multiplier": 1.2263699550296618,
+    "delay_over_T": 0.005312574232650595,
+    "fidelity": 0.9032684660206531,
+    "norm": 1.0000000000003766,
+    "edge": 4.682177601223304e-25
+  },
+  {
+    "index": 19,
+    "strategy": "sta",
+    "frequency_ratio": 1.0616889143974928,
+    "bandwidth_multiplier": 1.2263699550296618,
+    "delay_over_T": 0.005312574232650595,
+    "fidelity": 0.9841668184944151,
+    "norm": 1.0000000000003835,
+    "edge": 4.674393388126455e-25
+  },
+  {
+    "index": 19,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0616889143974928,
+    "bandwidth_multiplier": 1.2263699550296618,
+    "delay_over_T": 0.005312574232650595,
+    "fidelity": 0.9686789397715048,
+    "norm": 1.000000000000385,
+    "edge": 4.697032089624655e-25
+  },
+  {
+    "index": 19,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0616889143974928,
+    "bandwidth_multiplier": 1.2263699550296618,
+    "delay_over_T": 0.005312574232650595,
+    "fidelity": 0.9998852189860671,
+    "norm": 1.0000000000003757,
+    "edge": 4.716362658055412e-25
+  },
+  {
+    "index": 20,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0413748697642329,
+    "bandwidth_multiplier": 0.8470908559089596,
+    "delay_over_T": 0.005340733394762528,
+    "fidelity": 0.9377617443489654,
+    "norm": 1.0000000000003737,
+    "edge": 4.026781588311263e-25
+  },
+  {
+    "index": 20,
+    "strategy": "sta",
+    "frequency_ratio": 1.0413748697642329,
+    "bandwidth_multiplier": 0.8470908559089596,
+    "delay_over_T": 0.005340733394762528,
+    "fidelity": 0.991361604414383,
+    "norm": 1.0000000000003801,
+    "edge": 4.0371306298195687e-25
+  },
+  {
+    "index": 20,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0413748697642329,
+    "bandwidth_multiplier": 0.8470908559089596,
+    "delay_over_T": 0.005340733394762528,
+    "fidelity": 0.9809893042860711,
+    "norm": 1.0000000000003832,
+    "edge": 4.013819291429881e-25
+  },
+  {
+    "index": 20,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0413748697642329,
+    "bandwidth_multiplier": 0.8470908559089596,
+    "delay_over_T": 0.005340733394762528,
+    "fidelity": 0.9961380188517965,
+    "norm": 1.000000000000383,
+    "edge": 4.0913177804141523e-25
+  },
+  {
+    "index": 21,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9821583531060245,
+    "bandwidth_multiplier": 1.115317738207533,
+    "delay_over_T": 0.01047335815400849,
+    "fidelity": 0.9967801172756517,
+    "norm": 1.0000000000003872,
+    "edge": 9.868238634333306e-25
+  },
+  {
+    "index": 21,
+    "strategy": "sta",
+    "frequency_ratio": 0.9821583531060245,
+    "bandwidth_multiplier": 1.115317738207533,
+    "delay_over_T": 0.01047335815400849,
+    "fidelity": 0.9928694027952637,
+    "norm": 1.000000000000393,
+    "edge": 9.863529660884925e-25
+  },
+  {
+    "index": 21,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9821583531060245,
+    "bandwidth_multiplier": 1.115317738207533,
+    "delay_over_T": 0.01047335815400849,
+    "fidelity": 0.9949570725019226,
+    "norm": 1.0000000000003917,
+    "edge": 9.865897600981178e-25
+  },
+  {
+    "index": 21,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9821583531060245,
+    "bandwidth_multiplier": 1.115317738207533,
+    "delay_over_T": 0.01047335815400849,
+    "fidelity": 0.9995739071147496,
+    "norm": 1.000000000000389,
+    "edge": 9.831803713156773e-25
+  },
+  {
+    "index": 22,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9674753418735671,
+    "bandwidth_multiplier": 0.9736848351409255,
+    "delay_over_T": 0.00801173287370571,
+    "fidelity": 0.9996108591174487,
+    "norm": 1.0000000000003872,
+    "edge": 1.0691601144415398e-25
+  },
+  {
+    "index": 22,
+    "strategy": "sta",
+    "frequency_ratio": 0.9674753418735671,
+    "bandwidth_multiplier": 0.9736848351409255,
+    "delay_over_T": 0.00801173287370571,
+    "fidelity": 0.9825536015927121,
+    "norm": 1.0000000000003928,
+    "edge": 1.0667352792438469e-25
+  },
+  {
+    "index": 22,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9674753418735671,
+    "bandwidth_multiplier": 0.9736848351409255,
+    "delay_over_T": 0.00801173287370571,
+    "fidelity": 0.9849284272256439,
+    "norm": 1.0000000000003904,
+    "edge": 1.070487606524301e-25
+  },
+  {
+    "index": 22,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9674753418735671,
+    "bandwidth_multiplier": 0.9736848351409255,
+    "delay_over_T": 0.00801173287370571,
+    "fidelity": 0.9995690230354299,
+    "norm": 1.000000000000382,
+    "edge": 1.05873619984075e-25
+  },
+  {
+    "index": 23,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0148801355075232,
+    "bandwidth_multiplier": 1.1820627231415763,
+    "delay_over_T": 0.008336358221088259,
+    "fidelity": 0.9673562763653272,
+    "norm": 1.0000000000003804,
+    "edge": 1.255382138091805e-24
+  },
+  {
+    "index": 23,
+    "strategy": "sta",
+    "frequency_ratio": 1.0148801355075232,
+    "bandwidth_multiplier": 1.1820627231415763,
+    "delay_over_T": 0.008336358221088259,
+    "fidelity": 0.9994241628434112,
+    "norm": 1.0000000000003841,
+    "edge": 1.254763688105721e-24
+  },
+  {
+    "index": 23,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0148801355075232,
+    "bandwidth_multiplier": 1.1820627231415763,
+    "delay_over_T": 0.008336358221088259,
+    "fidelity": 0.9976431472463699,
+    "norm": 1.0000000000003864,
+    "edge": 1.254667811133992e-24
+  },
+  {
+    "index": 23,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0148801355075232,
+    "bandwidth_multiplier": 1.1820627231415763,
+    "delay_over_T": 0.008336358221088259,
+    "fidelity": 0.99992281783022,
+    "norm": 1.0000000000003815,
+    "edge": 1.2431286974268767e-24
+  },
+  {
+    "index": 24,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.051118648685481,
+    "bandwidth_multiplier": 1.1330969045791166,
+    "delay_over_T": 0.007878878364102374,
+    "fidelity": 0.9192520444590329,
+    "norm": 1.0000000000003744,
+    "edge": 2.731645759398542e-25
+  },
+  {
+    "index": 24,
+    "strategy": "sta",
+    "frequency_ratio": 1.051118648685481,
+    "bandwidth_multiplier": 1.1330969045791166,
+    "delay_over_T": 0.007878878364102374,
+    "fidelity": 0.9885990271798775,
+    "norm": 1.0000000000003828,
+    "edge": 2.73580191755065e-25
+  },
+  {
+    "index": 24,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.051118648685481,
+    "bandwidth_multiplier": 1.1330969045791166,
+    "delay_over_T": 0.007878878364102374,
+    "fidelity": 0.9764122389981406,
+    "norm": 1.0000000000003844,
+    "edge": 2.7185661366691656e-25
+  },
+  {
+    "index": 24,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.051118648685481,
+    "bandwidth_multiplier": 1.1330969045791166,
+    "delay_over_T": 0.007878878364102374,
+    "fidelity": 0.9996456168644867,
+    "norm": 1.0000000000003806,
+    "edge": 2.7487503208831604e-25
+  },
+  {
+    "index": 25,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9302648945837507,
+    "bandwidth_multiplier": 0.9767024961812624,
+    "delay_over_T": 0.006966066103594002,
+    "fidelity": 0.9624019181616621,
+    "norm": 1.0000000000003992,
+    "edge": 2.9362896522898743e-25
+  },
+  {
+    "index": 25,
+    "strategy": "sta",
+    "frequency_ratio": 0.9302648945837507,
+    "bandwidth_multiplier": 0.9767024961812624,
+    "delay_over_T": 0.006966066103594002,
+    "fidelity": 0.9167305406005714,
+    "norm": 1.0000000000004008,
+    "edge": 2.9364364195715807e-25
+  },
+  {
+    "index": 25,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9302648945837507,
+    "bandwidth_multiplier": 0.9767024961812624,
+    "delay_over_T": 0.006966066103594002,
+    "fidelity": 0.9106479725902961,
+    "norm": 1.0000000000004063,
+    "edge": 2.938156075566509e-25
+  },
+  {
+    "index": 25,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9302648945837507,
+    "bandwidth_multiplier": 0.9767024961812624,
+    "delay_over_T": 0.006966066103594002,
+    "fidelity": 0.991755331172445,
+    "norm": 1.0000000000003852,
+    "edge": 2.922551713430873e-25
+  },
+  {
+    "index": 26,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.925382566948525,
+    "bandwidth_multiplier": 0.7952179824453575,
+    "delay_over_T": 0.0014685202212996395,
+    "fidelity": 0.9599259379880835,
+    "norm": 1.0000000000003952,
+    "edge": 1.6751230363461692e-25
+  },
+  {
+    "index": 26,
+    "strategy": "sta",
+    "frequency_ratio": 0.925382566948525,
+    "bandwidth_multiplier": 0.7952179824453575,
+    "delay_over_T": 0.0014685202212996395,
+    "fidelity": 0.9175701986208812,
+    "norm": 1.0000000000003992,
+    "edge": 1.6766535391310517e-25
+  },
+  {
+    "index": 26,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.925382566948525,
+    "bandwidth_multiplier": 0.7952179824453575,
+    "delay_over_T": 0.0014685202212996395,
+    "fidelity": 0.9145213894966395,
+    "norm": 1.0000000000003997,
+    "edge": 1.6745084515643353e-25
+  },
+  {
+    "index": 26,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.925382566948525,
+    "bandwidth_multiplier": 0.7952179824453575,
+    "delay_over_T": 0.0014685202212996395,
+    "fidelity": 0.9953698980021706,
+    "norm": 1.0000000000003795,
+    "edge": 1.683578614524697e-25
+  },
+  {
+    "index": 27,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.018305880861312,
+    "bandwidth_multiplier": 0.9662920785701303,
+    "delay_over_T": 0.0015837880681158116,
+    "fidelity": 0.9648019117040946,
+    "norm": 1.0000000000003733,
+    "edge": 5.886619510780318e-25
+  },
+  {
+    "index": 27,
+    "strategy": "sta",
+    "frequency_ratio": 1.018305880861312,
+    "bandwidth_multiplier": 0.9662920785701303,
+    "delay_over_T": 0.0015837880681158116,
+    "fidelity": 0.9985885974612468,
+    "norm": 1.0000000000003846,
+    "edge": 5.913364202699937e-25
+  },
+  {
+    "index": 27,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.018305880861312,
+    "bandwidth_multiplier": 0.9662920785701303,
+    "delay_over_T": 0.0015837880681158116,
+    "fidelity": 0.9959556259182103,
+    "norm": 1.000000000000383,
+    "edge": 5.851769918405638e-25
+  },
+  {
+    "index": 27,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.018305880861312,
+    "bandwidth_multiplier": 0.9662920785701303,
+    "delay_over_T": 0.0015837880681158116,
+    "fidelity": 0.9996653851713231,
+    "norm": 1.0000000000003793,
+    "edge": 6.031395868719904e-25
+  },
+  {
+    "index": 28,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9315472838295156,
+    "bandwidth_multiplier": 1.0358463668247957,
+    "delay_over_T": 0.012551111860859769,
+    "fidelity": 0.9641333015023024,
+    "norm": 1.0000000000003972,
+    "edge": 3.7016574730921445e-25
+  },
+  {
+    "index": 28,
+    "strategy": "sta",
+    "frequency_ratio": 0.9315472838295156,
+    "bandwidth_multiplier": 1.0358463668247957,
+    "delay_over_T": 0.012551111860859769,
+    "fidelity": 0.9183478213162413,
+    "norm": 1.000000000000398,
+    "edge": 3.7151869878912075e-25
+  },
+  {
+    "index": 28,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9315472838295156,
+    "bandwidth_multiplier": 1.0358463668247957,
+    "delay_over_T": 0.012551111860859769,
+    "fidelity": 0.9121160708427801,
+    "norm": 1.0000000000003986,
+    "edge": 3.6854651331676397e-25
+  },
+  {
+    "index": 28,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9315472838295156,
+    "bandwidth_multiplier": 1.0358463668247957,
+    "delay_over_T": 0.012551111860859769,
+    "fidelity": 0.9919702564264338,
+    "norm": 1.000000000000383,
+    "edge": 3.7869753771978137e-25
+  },
+  {
+    "index": 29,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0785661880774084,
+    "bandwidth_multiplier": 0.8644425044376378,
+    "delay_over_T": 0.0007530222811718262,
+    "fidelity": 0.8980982781907682,
+    "norm": 1.0000000000003753,
+    "edge": 1.533904566905758e-25
+  },
+  {
+    "index": 29,
+    "strategy": "sta",
+    "frequency_ratio": 1.0785661880774084,
+    "bandwidth_multiplier": 0.8644425044376378,
+    "delay_over_T": 0.0007530222811718262,
+    "fidelity": 0.9799895544890764,
+    "norm": 1.00000000000038,
+    "edge": 1.5231410530281153e-25
+  },
+  {
+    "index": 29,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0785661880774084,
+    "bandwidth_multiplier": 0.8644425044376378,
+    "delay_over_T": 0.0007530222811718262,
+    "fidelity": 0.9578857762419213,
+    "norm": 1.0000000000003855,
+    "edge": 1.545935846583105e-25
+  },
+  {
+    "index": 29,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0785661880774084,
+    "bandwidth_multiplier": 0.8644425044376378,
+    "delay_over_T": 0.0007530222811718262,
+    "fidelity": 0.9956773076811011,
+    "norm": 1.0000000000003793,
+    "edge": 1.4997142330816908e-25
+  },
+  {
+    "index": 30,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.969240525873152,
+    "bandwidth_multiplier": 1.125708230986182,
+    "delay_over_T": 0.0020721222284318342,
+    "fidelity": 0.9998120283601127,
+    "norm": 1.000000000000385,
+    "edge": 9.390821507806911e-26
+  },
+  {
+    "index": 30,
+    "strategy": "sta",
+    "frequency_ratio": 0.969240525873152,
+    "bandwidth_multiplier": 1.125708230986182,
+    "delay_over_T": 0.0020721222284318342,
+    "fidelity": 0.9815694230802431,
+    "norm": 1.0000000000003912,
+    "edge": 9.388045333832111e-26
+  },
+  {
+    "index": 30,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.969240525873152,
+    "bandwidth_multiplier": 1.125708230986182,
+    "delay_over_T": 0.0020721222284318342,
+    "fidelity": 0.9827144036199262,
+    "norm": 1.0000000000003915,
+    "edge": 9.357370370996878e-26
+  },
+  {
+    "index": 30,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.969240525873152,
+    "bandwidth_multiplier": 1.125708230986182,
+    "delay_over_T": 0.0020721222284318342,
+    "fidelity": 0.9977724600064143,
+    "norm": 1.0000000000003797,
+    "edge": 9.457858213291712e-26
+  },
+  {
+    "index": 31,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.955859405678481,
+    "bandwidth_multiplier": 1.2432663683046583,
+    "delay_over_T": 0.01356836620232117,
+    "fidelity": 0.9948152645233362,
+    "norm": 1.0000000000003908,
+    "edge": 1.2473073596086238e-25
+  },
+  {
+    "index": 31,
+    "strategy": "sta",
+    "frequency_ratio": 0.955859405678481,
+    "bandwidth_multiplier": 1.2432663683046583,
+    "delay_over_T": 0.01356836620232117,
+    "fidelity": 0.9633885838454763,
+    "norm": 1.0000000000004015,
+    "edge": 1.2503959958508663e-25
+  },
+  {
+    "index": 31,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.955859405678481,
+    "bandwidth_multiplier": 1.2432663683046583,
+    "delay_over_T": 0.01356836620232117,
+    "fidelity": 0.9621923711957489,
+    "norm": 1.0000000000004,
+    "edge": 1.2458086348790327e-25
+  },
+  {
+    "index": 31,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.955859405678481,
+    "bandwidth_multiplier": 1.2432663683046583,
+    "delay_over_T": 0.01356836620232117,
+    "fidelity": 0.9957240531484571,
+    "norm": 1.0000000000003904,
+    "edge": 1.2651034003333158e-25
+  },
+  {
+    "index": 32,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0251068915363248,
+    "bandwidth_multiplier": 1.0704705124247909,
+    "delay_over_T": 0.002807509879690018,
+    "fidelity": 0.9556006753619376,
+    "norm": 1.0000000000003797,
+    "edge": 5.685387177104427e-25
+  },
+  {
+    "index": 32,
+    "strategy": "sta",
+    "frequency_ratio": 1.0251068915363248,
+    "bandwidth_multiplier": 1.0704705124247909,
+    "delay_over_T": 0.002807509879690018,
+    "fidelity": 0.9975618735452579,
+    "norm": 1.0000000000003841,
+    "edge": 5.6706465272551695e-25
+  },
+  {
+    "index": 32,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0251068915363248,
+    "bandwidth_multiplier": 1.0704705124247909,
+    "delay_over_T": 0.002807509879690018,
+    "fidelity": 0.9934151109116012,
+    "norm": 1.000000000000386,
+    "edge": 5.684277180656807e-25
+  },
+  {
+    "index": 32,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0251068915363248,
+    "bandwidth_multiplier": 1.0704705124247909,
+    "delay_over_T": 0.002807509879690018,
+    "fidelity": 0.9999122722580083,
+    "norm": 1.0000000000003773,
+    "edge": 5.70997921709236e-25
+  },
+  {
+    "index": 33,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0667459569667932,
+    "bandwidth_multiplier": 0.9358159057613665,
+    "delay_over_T": 0.003957183570395005,
+    "fidelity": 0.9060503978700701,
+    "norm": 1.0000000000003726,
+    "edge": 2.617041042990269e-25
+  },
+  {
+    "index": 33,
+    "strategy": "sta",
+    "frequency_ratio": 1.0667459569667932,
+    "bandwidth_multiplier": 0.9358159057613665,
+    "delay_over_T": 0.003957183570395005,
+    "fidelity": 0.9831300075879684,
+    "norm": 1.000000000000382,
+    "edge": 2.6176454162701835e-25
+  },
+  {
+    "index": 33,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0667459569667932,
+    "bandwidth_multiplier": 0.9358159057613665,
+    "delay_over_T": 0.003957183570395005,
+    "fidelity": 0.9651076180885705,
+    "norm": 1.0000000000003884,
+    "edge": 2.615702511093398e-25
+  },
+  {
+    "index": 33,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0667459569667932,
+    "bandwidth_multiplier": 0.9358159057613665,
+    "delay_over_T": 0.003957183570395005,
+    "fidelity": 0.9975839049741388,
+    "norm": 1.0000000000003784,
+    "edge": 2.6314725912629436e-25
+  },
+  {
+    "index": 34,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.000816974055158,
+    "bandwidth_multiplier": 1.107875093890521,
+    "delay_over_T": 0.005696883971106613,
+    "fidelity": 0.9832442822779613,
+    "norm": 1.0000000000003793,
+    "edge": 8.582803120558753e-25
+  },
+  {
+    "index": 34,
+    "strategy": "sta",
+    "frequency_ratio": 1.000816974055158,
+    "bandwidth_multiplier": 1.107875093890521,
+    "delay_over_T": 0.005696883971106613,
+    "fidelity": 0.9992878427706469,
+    "norm": 1.00000000000039,
+    "edge": 8.582871210971817e-25
+  },
+  {
+    "index": 34,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.000816974055158,
+    "bandwidth_multiplier": 1.107875093890521,
+    "delay_over_T": 0.005696883971106613,
+    "fidelity": 0.9999646609233656,
+    "norm": 1.00000000000039,
+    "edge": 8.572066167332067e-25
+  },
+  {
+    "index": 34,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.000816974055158,
+    "bandwidth_multiplier": 1.107875093890521,
+    "delay_over_T": 0.005696883971106613,
+    "fidelity": 0.9999021760498888,
+    "norm": 1.0000000000003764,
+    "edge": 8.596862702165972e-25
+  },
+  {
+    "index": 35,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0588194454240665,
+    "bandwidth_multiplier": 1.140238693374082,
+    "delay_over_T": 0.007338524648431405,
+    "fidelity": 0.9088387723642173,
+    "norm": 1.0000000000003741,
+    "edge": 2.7796590029763237e-25
+  },
+  {
+    "index": 35,
+    "strategy": "sta",
+    "frequency_ratio": 1.0588194454240665,
+    "bandwidth_multiplier": 1.140238693374082,
+    "delay_over_T": 0.007338524648431405,
+    "fidelity": 0.9854545525284569,
+    "norm": 1.000000000000378,
+    "edge": 2.79072156137487e-25
+  },
+  {
+    "index": 35,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0588194454240665,
+    "bandwidth_multiplier": 1.140238693374082,
+    "delay_over_T": 0.007338524648431405,
+    "fidelity": 0.9706703629002885,
+    "norm": 1.0000000000003797,
+    "edge": 2.763239682773764e-25
+  },
+  {
+    "index": 35,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0588194454240665,
+    "bandwidth_multiplier": 1.140238693374082,
+    "delay_over_T": 0.007338524648431405,
+    "fidelity": 0.9995996136722939,
+    "norm": 1.0000000000003795,
+    "edge": 2.8342554763745387e-25
+  },
+  {
+    "index": 36,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9874644708750887,
+    "bandwidth_multiplier": 1.0512394175468538,
+    "delay_over_T": 0.001887991704227686,
+    "fidelity": 0.9941024858918377,
+    "norm": 1.0000000000003872,
+    "edge": 1.3291055252795855e-24
+  },
+  {
+    "index": 36,
+    "strategy": "sta",
+    "frequency_ratio": 0.9874644708750887,
+    "bandwidth_multiplier": 1.0512394175468538,
+    "delay_over_T": 0.001887991704227686,
+    "fidelity": 0.995477304934542,
+    "norm": 1.0000000000003937,
+    "edge": 1.3298675427708799e-24
+  },
+  {
+    "index": 36,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9874644708750887,
+    "bandwidth_multiplier": 1.0512394175468538,
+    "delay_over_T": 0.001887991704227686,
+    "fidelity": 0.9974436929350246,
+    "norm": 1.0000000000003921,
+    "edge": 1.3271260245404837e-24
+  },
+  {
+    "index": 36,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9874644708750887,
+    "bandwidth_multiplier": 1.0512394175468538,
+    "delay_over_T": 0.001887991704227686,
+    "fidelity": 0.9996839479061878,
+    "norm": 1.0000000000003855,
+    "edge": 1.3366619745642139e-24
+  },
+  {
+    "index": 37,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.955009042415498,
+    "bandwidth_multiplier": 0.8450874885963873,
+    "delay_over_T": 0.001510672611776349,
+    "fidelity": 0.9959901013869574,
+    "norm": 1.0000000000003904,
+    "edge": 1.6772880403517323e-25
+  },
+  {
+    "index": 37,
+    "strategy": "sta",
+    "frequency_ratio": 0.955009042415498,
+    "bandwidth_multiplier": 0.8450874885963873,
+    "delay_over_T": 0.001510672611776349,
+    "fidelity": 0.9704281980467315,
+    "norm": 1.000000000000393,
+    "edge": 1.6890734337549855e-25
+  },
+  {
+    "index": 37,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.955009042415498,
+    "bandwidth_multiplier": 0.8450874885963873,
+    "delay_over_T": 0.001510672611776349,
+    "fidelity": 0.9728812004010464,
+    "norm": 1.000000000000396,
+    "edge": 1.6692305634278196e-25
+  },
+  {
+    "index": 37,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.955009042415498,
+    "bandwidth_multiplier": 0.8450874885963873,
+    "delay_over_T": 0.001510672611776349,
+    "fidelity": 0.9994254448555128,
+    "norm": 1.0000000000003864,
+    "edge": 1.7192302525739245e-25
+  },
+  {
+    "index": 38,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0272741490094248,
+    "bandwidth_multiplier": 1.1259110187711245,
+    "delay_over_T": 0.0010948390134506414,
+    "fidelity": 0.9524641664504635,
+    "norm": 1.0000000000003761,
+    "edge": 7.799434086204973e-25
+  },
+  {
+    "index": 38,
+    "strategy": "sta",
+    "frequency_ratio": 1.0272741490094248,
+    "bandwidth_multiplier": 1.1259110187711245,
+    "delay_over_T": 0.0010948390134506414,
+    "fidelity": 0.9972013678204761,
+    "norm": 1.00000000000038,
+    "edge": 7.815455443102642e-25
+  },
+  {
+    "index": 38,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0272741490094248,
+    "bandwidth_multiplier": 1.1259110187711245,
+    "delay_over_T": 0.0010948390134506414,
+    "fidelity": 0.9926465682414759,
+    "norm": 1.0000000000003837,
+    "edge": 7.776867535010642e-25
+  },
+  {
+    "index": 38,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0272741490094248,
+    "bandwidth_multiplier": 1.1259110187711245,
+    "delay_over_T": 0.0010948390134506414,
+    "fidelity": 0.999978691116451,
+    "norm": 1.0000000000003786,
+    "edge": 7.84152694092801e-25
+  },
+  {
+    "index": 39,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.015191477913179,
+    "bandwidth_multiplier": 1.219186315661051,
+    "delay_over_T": 0.0017086892410392172,
+    "fidelity": 0.9673686554919425,
+    "norm": 1.0000000000003766,
+    "edge": 8.16852034313491e-25
+  },
+  {
+    "index": 39,
+    "strategy": "sta",
+    "frequency_ratio": 1.015191477913179,
+    "bandwidth_multiplier": 1.219186315661051,
+    "delay_over_T": 0.0017086892410392172,
+    "fidelity": 0.9995493306098953,
+    "norm": 1.0000000000003868,
+    "edge": 8.1727873365793435e-25
+  },
+  {
+    "index": 39,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.015191477913179,
+    "bandwidth_multiplier": 1.219186315661051,
+    "delay_over_T": 0.0017086892410392172,
+    "fidelity": 0.9978537895785566,
+    "norm": 1.0000000000003881,
+    "edge": 8.15598562406645e-25
+  },
+  {
+    "index": 39,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.015191477913179,
+    "bandwidth_multiplier": 1.219186315661051,
+    "delay_over_T": 0.0017086892410392172,
+    "fidelity": 0.9997815937040665,
+    "norm": 1.0000000000003766,
+    "edge": 8.18357778163173e-25
+  },
+  {
+    "index": 40,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9634494332547355,
+    "bandwidth_multiplier": 1.2358178014648025,
+    "delay_over_T": 0.004924455027991236,
+    "fidelity": 0.9986311578722896,
+    "norm": 1.0000000000003912,
+    "edge": 8.400635189151731e-26
+  },
+  {
+    "index": 40,
+    "strategy": "sta",
+    "frequency_ratio": 0.9634494332547355,
+    "bandwidth_multiplier": 1.2358178014648025,
+    "delay_over_T": 0.004924455027991236,
+    "fidelity": 0.9737109987465822,
+    "norm": 1.0000000000003937,
+    "edge": 8.353640291851901e-26
+  },
+  {
+    "index": 40,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9634494332547355,
+    "bandwidth_multiplier": 1.2358178014648025,
+    "delay_over_T": 0.004924455027991236,
+    "fidelity": 0.9736163275023751,
+    "norm": 1.0000000000003926,
+    "edge": 8.450251078449145e-26
+  },
+  {
+    "index": 40,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9634494332547355,
+    "bandwidth_multiplier": 1.2358178014648025,
+    "delay_over_T": 0.004924455027991236,
+    "fidelity": 0.996111039563396,
+    "norm": 1.0000000000003824,
+    "edge": 8.151943628637775e-26
+  },
+  {
+    "index": 41,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0293343726662605,
+    "bandwidth_multiplier": 0.9581767478663048,
+    "delay_over_T": 0.013248880527090931,
+    "fidelity": 0.9491660027032923,
+    "norm": 1.000000000000377,
+    "edge": 5.352029848611296e-25
+  },
+  {
+    "index": 41,
+    "strategy": "sta",
+    "frequency_ratio": 1.0293343726662605,
+    "bandwidth_multiplier": 0.9581767478663048,
+    "delay_over_T": 0.013248880527090931,
+    "fidelity": 0.9951425312601928,
+    "norm": 1.0000000000003846,
+    "edge": 5.355894817973695e-25
+  },
+  {
+    "index": 41,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0293343726662605,
+    "bandwidth_multiplier": 0.9581767478663048,
+    "delay_over_T": 0.013248880527090931,
+    "fidelity": 0.988688108587541,
+    "norm": 1.0000000000003832,
+    "edge": 5.3445825974485725e-25
+  },
+  {
+    "index": 41,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0293343726662605,
+    "bandwidth_multiplier": 0.9581767478663048,
+    "delay_over_T": 0.013248880527090931,
+    "fidelity": 0.9978419030062229,
+    "norm": 1.0000000000003777,
+    "edge": 5.386301256571186e-25
+  },
+  {
+    "index": 42,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.989432755741404,
+    "bandwidth_multiplier": 1.2146881789942925,
+    "delay_over_T": 0.003187606458633767,
+    "fidelity": 0.9930615728551717,
+    "norm": 1.0000000000003846,
+    "edge": 1.3267679949046868e-24
+  },
+  {
+    "index": 42,
+    "strategy": "sta",
+    "frequency_ratio": 0.989432755741404,
+    "bandwidth_multiplier": 1.2146881789942925,
+    "delay_over_T": 0.003187606458633767,
+    "fidelity": 0.9959334869895173,
+    "norm": 1.0000000000003906,
+    "edge": 1.3267108530132302e-24
+  },
+  {
+    "index": 42,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.989432755741404,
+    "bandwidth_multiplier": 1.2146881789942925,
+    "delay_over_T": 0.003187606458633767,
+    "fidelity": 0.9974548210456039,
+    "norm": 1.000000000000392,
+    "edge": 1.3270248788096067e-24
+  },
+  {
+    "index": 42,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.989432755741404,
+    "bandwidth_multiplier": 1.2146881789942925,
+    "delay_over_T": 0.003187606458633767,
+    "fidelity": 0.9990142408147191,
+    "norm": 1.0000000000003841,
+    "edge": 1.3272257226619489e-24
+  },
+  {
+    "index": 43,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.932980954766838,
+    "bandwidth_multiplier": 0.9974669309125046,
+    "delay_over_T": 0.01151615119918334,
+    "fidelity": 0.9679528071593446,
+    "norm": 1.0000000000003986,
+    "edge": 2.879847250426888e-25
+  },
+  {
+    "index": 43,
+    "strategy": "sta",
+    "frequency_ratio": 0.932980954766838,
+    "bandwidth_multiplier": 0.9974669309125046,
+    "delay_over_T": 0.01151615119918334,
+    "fidelity": 0.9238454525287058,
+    "norm": 1.000000000000405,
+    "edge": 2.8809957263757436e-25
+  },
+  {
+    "index": 43,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.932980954766838,
+    "bandwidth_multiplier": 0.9974669309125046,
+    "delay_over_T": 0.01151615119918334,
+    "fidelity": 0.9187388610073072,
+    "norm": 1.0000000000003988,
+    "edge": 2.8801278293261032e-25
+  },
+  {
+    "index": 43,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.932980954766838,
+    "bandwidth_multiplier": 0.9974669309125046,
+    "delay_over_T": 0.01151615119918334,
+    "fidelity": 0.9933560165806594,
+    "norm": 1.000000000000381,
+    "edge": 2.8906281214254443e-25
+  },
+  {
+    "index": 44,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.941616123640284,
+    "bandwidth_multiplier": 1.078157795355344,
+    "delay_over_T": 0.008887459617404081,
+    "fidelity": 0.9803694827685207,
+    "norm": 1.000000000000394,
+    "edge": 1.371070832490751e-25
+  },
+  {
+    "index": 44,
+    "strategy": "sta",
+    "frequency_ratio": 0.941616123640284,
+    "bandwidth_multiplier": 1.078157795355344,
+    "delay_over_T": 0.008887459617404081,
+    "fidelity": 0.9395785071943996,
+    "norm": 1.0000000000003988,
+    "edge": 1.3733603029970756e-25
+  },
+  {
+    "index": 44,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.941616123640284,
+    "bandwidth_multiplier": 1.078157795355344,
+    "delay_over_T": 0.008887459617404081,
+    "fidelity": 0.9358029790409139,
+    "norm": 1.0000000000004015,
+    "edge": 1.3659581521531643e-25
+  },
+  {
+    "index": 44,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.941616123640284,
+    "bandwidth_multiplier": 1.078157795355344,
+    "delay_over_T": 0.008887459617404081,
+    "fidelity": 0.9936911043439103,
+    "norm": 1.0000000000003801,
+    "edge": 1.3946512663768137e-25
+  },
+  {
+    "index": 45,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9987179300629889,
+    "bandwidth_multiplier": 0.7512173959709583,
+    "delay_over_T": 0.002434471581327318,
+    "fidelity": 0.9827547654507833,
+    "norm": 1.000000000000382,
+    "edge": 7.760531044610878e-25
+  },
+  {
+    "index": 45,
+    "strategy": "sta",
+    "frequency_ratio": 0.9987179300629889,
+    "bandwidth_multiplier": 0.7512173959709583,
+    "delay_over_T": 0.002434471581327318,
+    "fidelity": 0.9974553833593119,
+    "norm": 1.000000000000387,
+    "edge": 7.762406227206134e-25
+  },
+  {
+    "index": 45,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9987179300629889,
+    "bandwidth_multiplier": 0.7512173959709583,
+    "delay_over_T": 0.002434471581327318,
+    "fidelity": 0.998522066018987,
+    "norm": 1.000000000000391,
+    "edge": 7.755633675819926e-25
+  },
+  {
+    "index": 45,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9987179300629889,
+    "bandwidth_multiplier": 0.7512173959709583,
+    "delay_over_T": 0.002434471581327318,
+    "fidelity": 0.9961583900039357,
+    "norm": 1.000000000000381,
+    "edge": 7.760077670469758e-25
+  },
+  {
+    "index": 46,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.025397745606217,
+    "bandwidth_multiplier": 0.9777386626124809,
+    "delay_over_T": 0.007009200888216344,
+    "fidelity": 0.9553100292851827,
+    "norm": 1.0000000000003797,
+    "edge": 8.920619629435076e-25
+  },
+  {
+    "index": 46,
+    "strategy": "sta",
+    "frequency_ratio": 1.025397745606217,
+    "bandwidth_multiplier": 0.9777386626124809,
+    "delay_over_T": 0.007009200888216344,
+    "fidelity": 0.9969035437129734,
+    "norm": 1.0000000000003846,
+    "edge": 8.927101716957386e-25
+  },
+  {
+    "index": 46,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.025397745606217,
+    "bandwidth_multiplier": 0.9777386626124809,
+    "delay_over_T": 0.007009200888216344,
+    "fidelity": 0.9921949110345857,
+    "norm": 1.000000000000382,
+    "edge": 8.906203636672919e-25
+  },
+  {
+    "index": 46,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.025397745606217,
+    "bandwidth_multiplier": 0.9777386626124809,
+    "delay_over_T": 0.007009200888216344,
+    "fidelity": 0.999158694902992,
+    "norm": 1.0000000000003801,
+    "edge": 8.932207615299529e-25
+  },
+  {
+    "index": 47,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0492035290849056,
+    "bandwidth_multiplier": 1.1394034248737106,
+    "delay_over_T": 0.007016299942387941,
+    "fidelity": 0.9218482633741159,
+    "norm": 1.0000000000003737,
+    "edge": 2.864300232508105e-25
+  },
+  {
+    "index": 47,
+    "strategy": "sta",
+    "frequency_ratio": 1.0492035290849056,
+    "bandwidth_multiplier": 1.1394034248737106,
+    "delay_over_T": 0.007016299942387941,
+    "fidelity": 0.9894308444570441,
+    "norm": 1.000000000000386,
+    "edge": 2.862373254106633e-25
+  },
+  {
+    "index": 47,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0492035290849056,
+    "bandwidth_multiplier": 1.1394034248737106,
+    "delay_over_T": 0.007016299942387941,
+    "fidelity": 0.9779741174487846,
+    "norm": 1.0000000000003804,
+    "edge": 2.872185595919417e-25
+  },
+  {
+    "index": 47,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0492035290849056,
+    "bandwidth_multiplier": 1.1394034248737106,
+    "delay_over_T": 0.007016299942387941,
+    "fidelity": 0.9997345168247547,
+    "norm": 1.000000000000382,
+    "edge": 2.8812353974357798e-25
+  },
+  {
+    "index": 48,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0703166471507248,
+    "bandwidth_multiplier": 1.09464246772869,
+    "delay_over_T": 0.0064926063050768455,
+    "fidelity": 0.8955392956081035,
+    "norm": 1.000000000000377,
+    "edge": 2.841378108257515e-25
+  },
+  {
+    "index": 48,
+    "strategy": "sta",
+    "frequency_ratio": 1.0703166471507248,
+    "bandwidth_multiplier": 1.09464246772869,
+    "delay_over_T": 0.0064926063050768455,
+    "fidelity": 0.9809156980992746,
+    "norm": 1.0000000000003813,
+    "edge": 2.8434780766583125e-25
+  },
+  {
+    "index": 48,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0703166471507248,
+    "bandwidth_multiplier": 1.09464246772869,
+    "delay_over_T": 0.0064926063050768455,
+    "fidelity": 0.9620025438071887,
+    "norm": 1.0000000000003841,
+    "edge": 2.8364056221319117e-25
+  },
+  {
+    "index": 48,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0703166471507248,
+    "bandwidth_multiplier": 1.09464246772869,
+    "delay_over_T": 0.0064926063050768455,
+    "fidelity": 0.999155270826816,
+    "norm": 1.000000000000381,
+    "edge": 2.836126040583661e-25
+  },
+  {
+    "index": 49,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0377349397922704,
+    "bandwidth_multiplier": 1.194022761820415,
+    "delay_over_T": 0.0123622223256868,
+    "fidelity": 0.9362908231548392,
+    "norm": 1.000000000000379,
+    "edge": 4.416462923755601e-25
+  },
+  {
+    "index": 49,
+    "strategy": "sta",
+    "frequency_ratio": 1.0377349397922704,
+    "bandwidth_multiplier": 1.194022761820415,
+    "delay_over_T": 0.0123622223256868,
+    "fidelity": 0.9935143757003875,
+    "norm": 1.0000000000003784,
+    "edge": 4.430262211866376e-25
+  },
+  {
+    "index": 49,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0377349397922704,
+    "bandwidth_multiplier": 1.194022761820415,
+    "delay_over_T": 0.0123622223256868,
+    "fidelity": 0.9855257129413617,
+    "norm": 1.000000000000386,
+    "edge": 4.3948626457884375e-25
+  },
+  {
+    "index": 49,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0377349397922704,
+    "bandwidth_multiplier": 1.194022761820415,
+    "delay_over_T": 0.0123622223256868,
+    "fidelity": 0.9997624028442543,
+    "norm": 1.0000000000003784,
+    "edge": 4.502016462131172e-25
+  },
+  {
+    "index": 50,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.935807149283886,
+    "bandwidth_multiplier": 1.133410579684007,
+    "delay_over_T": 0.0067135046843546774,
+    "fidelity": 0.9694534270167013,
+    "norm": 1.0000000000003955,
+    "edge": 2.7716252049519314e-25
+  },
+  {
+    "index": 50,
+    "strategy": "sta",
+    "frequency_ratio": 0.935807149283886,
+    "bandwidth_multiplier": 1.133410579684007,
+    "delay_over_T": 0.0067135046843546774,
+    "fidelity": 0.923479781300464,
+    "norm": 1.0000000000003983,
+    "edge": 2.777798931761716e-25
+  },
+  {
+    "index": 50,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.935807149283886,
+    "bandwidth_multiplier": 1.133410579684007,
+    "delay_over_T": 0.0067135046843546774,
+    "fidelity": 0.9169122444598444,
+    "norm": 1.0000000000004001,
+    "edge": 2.768796450702639e-25
+  },
+  {
+    "index": 50,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.935807149283886,
+    "bandwidth_multiplier": 1.133410579684007,
+    "delay_over_T": 0.0067135046843546774,
+    "fidelity": 0.9898168749143861,
+    "norm": 1.0000000000003841,
+    "edge": 2.8009688724496968e-25
+  },
+  {
+    "index": 51,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9955412245269892,
+    "bandwidth_multiplier": 0.89932378402881,
+    "delay_over_T": 0.0032123119046849704,
+    "fidelity": 0.9874115469945133,
+    "norm": 1.0000000000003741,
+    "edge": 1.1795616335032856e-24
+  },
+  {
+    "index": 51,
+    "strategy": "sta",
+    "frequency_ratio": 0.9955412245269892,
+    "bandwidth_multiplier": 0.89932378402881,
+    "delay_over_T": 0.0032123119046849704,
+    "fidelity": 0.9982393617747806,
+    "norm": 1.00000000000039,
+    "edge": 1.1760052952438391e-24
+  },
+  {
+    "index": 51,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9955412245269892,
+    "bandwidth_multiplier": 0.89932378402881,
+    "delay_over_T": 0.0032123119046849704,
+    "fidelity": 0.9998598101757089,
+    "norm": 1.0000000000003881,
+    "edge": 1.1826304300659328e-24
+  },
+  {
+    "index": 51,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9955412245269892,
+    "bandwidth_multiplier": 0.89932378402881,
+    "delay_over_T": 0.0032123119046849704,
+    "fidelity": 0.9996900541875188,
+    "norm": 1.0000000000003777,
+    "edge": 1.1841840656619148e-24
+  },
+  {
+    "index": 52,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0720365738923805,
+    "bandwidth_multiplier": 1.1163851917293592,
+    "delay_over_T": 0.010976579644525494,
+    "fidelity": 0.8921212826320939,
+    "norm": 1.0000000000003726,
+    "edge": 2.520596402553347e-25
+  },
+  {
+    "index": 52,
+    "strategy": "sta",
+    "frequency_ratio": 1.0720365738923805,
+    "bandwidth_multiplier": 1.1163851917293592,
+    "delay_over_T": 0.010976579644525494,
+    "fidelity": 0.9797229222054804,
+    "norm": 1.0000000000003828,
+    "edge": 2.5129764327301337e-25
+  },
+  {
+    "index": 52,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0720365738923805,
+    "bandwidth_multiplier": 1.1163851917293592,
+    "delay_over_T": 0.010976579644525494,
+    "fidelity": 0.9597134274421684,
+    "norm": 1.0000000000003841,
+    "edge": 2.5222076936862053e-25
+  },
+  {
+    "index": 52,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0720365738923805,
+    "bandwidth_multiplier": 1.1163851917293592,
+    "delay_over_T": 0.010976579644525494,
+    "fidelity": 0.9989052573322788,
+    "norm": 1.0000000000003828,
+    "edge": 2.4738068516457916e-25
+  },
+  {
+    "index": 53,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0637450190525717,
+    "bandwidth_multiplier": 0.8403397834427601,
+    "delay_over_T": 0.013005559970477356,
+    "fidelity": 0.9102393225042782,
+    "norm": 1.0000000000003726,
+    "edge": 2.0613250406250722e-25
+  },
+  {
+    "index": 53,
+    "strategy": "sta",
+    "frequency_ratio": 1.0637450190525717,
+    "bandwidth_multiplier": 0.8403397834427601,
+    "delay_over_T": 0.013005559970477356,
+    "fidelity": 0.982057853074178,
+    "norm": 1.0000000000003855,
+    "edge": 2.0641792243489753e-25
+  },
+  {
+    "index": 53,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0637450190525717,
+    "bandwidth_multiplier": 0.8403397834427601,
+    "delay_over_T": 0.013005559970477356,
+    "fidelity": 0.9622238321881772,
+    "norm": 1.0000000000003824,
+    "edge": 2.0558333587420955e-25
+  },
+  {
+    "index": 53,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0637450190525717,
+    "bandwidth_multiplier": 0.8403397834427601,
+    "delay_over_T": 0.013005559970477356,
+    "fidelity": 0.9919459940603881,
+    "norm": 1.0000000000003832,
+    "edge": 2.0671802137244449e-25
+  },
+  {
+    "index": 54,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0330584062813735,
+    "bandwidth_multiplier": 1.1080165033262273,
+    "delay_over_T": 0.012619528539158983,
+    "fidelity": 0.9434653385991429,
+    "norm": 1.000000000000381,
+    "edge": 5.181984227019532e-25
+  },
+  {
+    "index": 54,
+    "strategy": "sta",
+    "frequency_ratio": 1.0330584062813735,
+    "bandwidth_multiplier": 1.1080165033262273,
+    "delay_over_T": 0.012619528539158983,
+    "fidelity": 0.9948848712659383,
+    "norm": 1.0000000000003832,
+    "edge": 5.199372639163165e-25
+  },
+  {
+    "index": 54,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0330584062813735,
+    "bandwidth_multiplier": 1.1080165033262273,
+    "delay_over_T": 0.012619528539158983,
+    "fidelity": 0.9880680337137193,
+    "norm": 1.0000000000003861,
+    "edge": 5.157281513543606e-25
+  },
+  {
+    "index": 54,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0330584062813735,
+    "bandwidth_multiplier": 1.1080165033262273,
+    "delay_over_T": 0.012619528539158983,
+    "fidelity": 0.9994624064530658,
+    "norm": 1.0000000000003832,
+    "edge": 5.301009401088961e-25
+  },
+  {
+    "index": 55,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0333772161810522,
+    "bandwidth_multiplier": 1.0437588744374509,
+    "delay_over_T": 0.006352719021215155,
+    "fidelity": 0.9446532931230277,
+    "norm": 1.0000000000003753,
+    "edge": 4.858372409784295e-25
+  },
+  {
+    "index": 55,
+    "strategy": "sta",
+    "frequency_ratio": 1.0333772161810522,
+    "bandwidth_multiplier": 1.0437588744374509,
+    "delay_over_T": 0.006352719021215155,
+    "fidelity": 0.9950294932039915,
+    "norm": 1.000000000000382,
+    "edge": 4.879897461397256e-25
+  },
+  {
+    "index": 55,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0333772161810522,
+    "bandwidth_multiplier": 1.0437588744374509,
+    "delay_over_T": 0.006352719021215155,
+    "fidelity": 0.988334847563425,
+    "norm": 1.0000000000003746,
+    "edge": 4.836373090544755e-25
+  },
+  {
+    "index": 55,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0333772161810522,
+    "bandwidth_multiplier": 1.0437588744374509,
+    "delay_over_T": 0.006352719021215155,
+    "fidelity": 0.9995473944330467,
+    "norm": 1.0000000000003828,
+    "edge": 4.9503680427736e-25
+  },
+  {
+    "index": 56,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0283561888820192,
+    "bandwidth_multiplier": 1.172714493484406,
+    "delay_over_T": 0.00960232008002201,
+    "fidelity": 0.9497481789456612,
+    "norm": 1.0000000000003815,
+    "edge": 7.51777043089596e-25
+  },
+  {
+    "index": 56,
+    "strategy": "sta",
+    "frequency_ratio": 1.0283561888820192,
+    "bandwidth_multiplier": 1.172714493484406,
+    "delay_over_T": 0.00960232008002201,
+    "fidelity": 0.9966433936566214,
+    "norm": 1.000000000000386,
+    "edge": 7.545217730519653e-25
+  },
+  {
+    "index": 56,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0283561888820192,
+    "bandwidth_multiplier": 1.172714493484406,
+    "delay_over_T": 0.00960232008002201,
+    "fidelity": 0.9915167764659116,
+    "norm": 1.0000000000003888,
+    "edge": 7.484229563451443e-25
+  },
+  {
+    "index": 56,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0283561888820192,
+    "bandwidth_multiplier": 1.172714493484406,
+    "delay_over_T": 0.00960232008002201,
+    "fidelity": 0.9998820083787419,
+    "norm": 1.0000000000003837,
+    "edge": 7.654388887510332e-25
+  },
+  {
+    "index": 57,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9344958594996445,
+    "bandwidth_multiplier": 0.8850030049880666,
+    "delay_over_T": 0.012114375008919306,
+    "fidelity": 0.9747167455056532,
+    "norm": 1.0000000000003966,
+    "edge": 2.3512343351566884e-25
+  },
+  {
+    "index": 57,
+    "strategy": "sta",
+    "frequency_ratio": 0.9344958594996445,
+    "bandwidth_multiplier": 0.8850030049880666,
+    "delay_over_T": 0.012114375008919306,
+    "fidelity": 0.9352190605641127,
+    "norm": 1.0000000000003995,
+    "edge": 2.3498097474783114e-25
+  },
+  {
+    "index": 57,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9344958594996445,
+    "bandwidth_multiplier": 0.8850030049880666,
+    "delay_over_T": 0.012114375008919306,
+    "fidelity": 0.9332535589617283,
+    "norm": 1.000000000000398,
+    "edge": 2.352474439630247e-25
+  },
+  {
+    "index": 57,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9344958594996445,
+    "bandwidth_multiplier": 0.8850030049880666,
+    "delay_over_T": 0.012114375008919306,
+    "fidelity": 0.9971839997043062,
+    "norm": 1.0000000000003855,
+    "edge": 2.34799865172546e-25
+  },
+  {
+    "index": 58,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9864815653214483,
+    "bandwidth_multiplier": 1.0536885405370193,
+    "delay_over_T": 0.003374023529664873,
+    "fidelity": 0.9946258403109322,
+    "norm": 1.0000000000003821,
+    "edge": 1.146870438453363e-24
+  },
+  {
+    "index": 58,
+    "strategy": "sta",
+    "frequency_ratio": 0.9864815653214483,
+    "bandwidth_multiplier": 1.0536885405370193,
+    "delay_over_T": 0.003374023529664873,
+    "fidelity": 0.9950811725021718,
+    "norm": 1.0000000000003884,
+    "edge": 1.1503887837459012e-24
+  },
+  {
+    "index": 58,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9864815653214483,
+    "bandwidth_multiplier": 1.0536885405370193,
+    "delay_over_T": 0.003374023529664873,
+    "fidelity": 0.9971109024716935,
+    "norm": 1.0000000000003906,
+    "edge": 1.1437502051339042e-24
+  },
+  {
+    "index": 58,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9864815653214483,
+    "bandwidth_multiplier": 1.0536885405370193,
+    "delay_over_T": 0.003374023529664873,
+    "fidelity": 0.9997031754374693,
+    "norm": 1.0000000000003841,
+    "edge": 1.169835514213859e-24
+  },
+  {
+    "index": 59,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9989473385132815,
+    "bandwidth_multiplier": 0.9248934642240739,
+    "delay_over_T": 0.012685739773074241,
+    "fidelity": 0.98328317749183,
+    "norm": 1.0000000000003841,
+    "edge": 8.0994968074915135e-25
+  },
+  {
+    "index": 59,
+    "strategy": "sta",
+    "frequency_ratio": 0.9989473385132815,
+    "bandwidth_multiplier": 0.9248934642240739,
+    "delay_over_T": 0.012685739773074241,
+    "fidelity": 0.9988242878131681,
+    "norm": 1.0000000000003861,
+    "edge": 8.096386987850302e-25
+  },
+  {
+    "index": 59,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9989473385132815,
+    "bandwidth_multiplier": 0.9248934642240739,
+    "delay_over_T": 0.012685739773074241,
+    "fidelity": 0.9997645010086331,
+    "norm": 1.0000000000003861,
+    "edge": 8.093193222989503e-25
+  },
+  {
+    "index": 59,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9989473385132815,
+    "bandwidth_multiplier": 0.9248934642240739,
+    "delay_over_T": 0.012685739773074241,
+    "fidelity": 0.9989077300273606,
+    "norm": 1.0000000000003815,
+    "edge": 8.083864907914312e-25
+  },
+  {
+    "index": 60,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.000065616430039,
+    "bandwidth_multiplier": 0.9961818457651981,
+    "delay_over_T": 0.01061503220023779,
+    "fidelity": 0.9831191155922058,
+    "norm": 1.000000000000378,
+    "edge": 1.2744917381598764e-24
+  },
+  {
+    "index": 60,
+    "strategy": "sta",
+    "frequency_ratio": 1.000065616430039,
+    "bandwidth_multiplier": 0.9961818457651981,
+    "delay_over_T": 0.01061503220023779,
+    "fidelity": 0.9991238047942833,
+    "norm": 1.0000000000003944,
+    "edge": 1.2727006516104098e-24
+  },
+  {
+    "index": 60,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.000065616430039,
+    "bandwidth_multiplier": 0.9961818457651981,
+    "delay_over_T": 0.01061503220023779,
+    "fidelity": 0.9999217292766555,
+    "norm": 1.0000000000003901,
+    "edge": 1.2760340102935958e-24
+  },
+  {
+    "index": 60,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.000065616430039,
+    "bandwidth_multiplier": 0.9961818457651981,
+    "delay_over_T": 0.01061503220023779,
+    "fidelity": 0.9997196554888444,
+    "norm": 1.0000000000003857,
+    "edge": 1.2588985010474724e-24
+  },
+  {
+    "index": 61,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.074559539855749,
+    "bandwidth_multiplier": 0.9895441086813881,
+    "delay_over_T": 0.00643579557216621,
+    "fidelity": 0.8945337377386205,
+    "norm": 1.0000000000003775,
+    "edge": 1.2514787593927918e-25
+  },
+  {
+    "index": 61,
+    "strategy": "sta",
+    "frequency_ratio": 1.074559539855749,
+    "bandwidth_multiplier": 0.9895441086813881,
+    "delay_over_T": 0.00643579557216621,
+    "fidelity": 0.9797808653599315,
+    "norm": 1.0000000000003806,
+    "edge": 1.2504779330234363e-25
+  },
+  {
+    "index": 61,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.074559539855749,
+    "bandwidth_multiplier": 0.9895441086813881,
+    "delay_over_T": 0.00643579557216621,
+    "fidelity": 0.9589509515555843,
+    "norm": 1.0000000000003841,
+    "edge": 1.2515387014511119e-25
+  },
+  {
+    "index": 61,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.074559539855749,
+    "bandwidth_multiplier": 0.9895441086813881,
+    "delay_over_T": 0.00643579557216621,
+    "fidelity": 0.997845956121935,
+    "norm": 1.000000000000381,
+    "edge": 1.2567800387763214e-25
+  },
+  {
+    "index": 62,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9979208794561425,
+    "bandwidth_multiplier": 1.0272279665852317,
+    "delay_over_T": 0.008594365911833771,
+    "fidelity": 0.9854847881954635,
+    "norm": 1.000000000000381,
+    "edge": 8.38240581289786e-25
+  },
+  {
+    "index": 62,
+    "strategy": "sta",
+    "frequency_ratio": 0.9979208794561425,
+    "bandwidth_multiplier": 1.0272279665852317,
+    "delay_over_T": 0.008594365911833771,
+    "fidelity": 0.9988486404333465,
+    "norm": 1.0000000000003835,
+    "edge": 8.368737197863185e-25
+  },
+  {
+    "index": 62,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9979208794561425,
+    "bandwidth_multiplier": 1.0272279665852317,
+    "delay_over_T": 0.008594365911833771,
+    "fidelity": 0.9999603986251773,
+    "norm": 1.0000000000003901,
+    "edge": 8.40052171492703e-25
+  },
+  {
+    "index": 62,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9979208794561425,
+    "bandwidth_multiplier": 1.0272279665852317,
+    "delay_over_T": 0.008594365911833771,
+    "fidelity": 0.9999358450935885,
+    "norm": 1.0000000000003841,
+    "edge": 8.426415613885122e-25
+  },
+  {
+    "index": 63,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9552975591549124,
+    "bandwidth_multiplier": 1.0820313057556765,
+    "delay_over_T": 0.0028708436256409168,
+    "fidelity": 0.9947034141729945,
+    "norm": 1.0000000000003881,
+    "edge": 1.058777225777574e-25
+  },
+  {
+    "index": 63,
+    "strategy": "sta",
+    "frequency_ratio": 0.9552975591549124,
+    "bandwidth_multiplier": 1.0820313057556765,
+    "delay_over_T": 0.0028708436256409168,
+    "fidelity": 0.964035806014617,
+    "norm": 1.0000000000003932,
+    "edge": 1.062949005709021e-25
+  },
+  {
+    "index": 63,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9552975591549124,
+    "bandwidth_multiplier": 1.0820313057556765,
+    "delay_over_T": 0.0028708436256409168,
+    "fidelity": 0.9633472268342336,
+    "norm": 1.0000000000003968,
+    "edge": 1.049517969390988e-25
+  },
+  {
+    "index": 63,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9552975591549124,
+    "bandwidth_multiplier": 1.0820313057556765,
+    "delay_over_T": 0.0028708436256409168,
+    "fidelity": 0.9961039840693835,
+    "norm": 1.0000000000003806,
+    "edge": 1.0828654703989622e-25
+  },
+  {
+    "index": 64,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9612974912621162,
+    "bandwidth_multiplier": 1.1604378151892873,
+    "delay_over_T": 0.013323455534593787,
+    "fidelity": 0.9981228635649039,
+    "norm": 1.0000000000003921,
+    "edge": 8.611103587372095e-26
+  },
+  {
+    "index": 64,
+    "strategy": "sta",
+    "frequency_ratio": 0.9612974912621162,
+    "bandwidth_multiplier": 1.1604378151892873,
+    "delay_over_T": 0.013323455534593787,
+    "fidelity": 0.97280556729385,
+    "norm": 1.0000000000003908,
+    "edge": 8.594462060400496e-26
+  },
+  {
+    "index": 64,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9612974912621162,
+    "bandwidth_multiplier": 1.1604378151892873,
+    "delay_over_T": 0.013323455534593787,
+    "fidelity": 0.9731936294488432,
+    "norm": 1.0000000000003957,
+    "edge": 8.535995558392267e-26
+  },
+  {
+    "index": 64,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9612974912621162,
+    "bandwidth_multiplier": 1.1604378151892873,
+    "delay_over_T": 0.013323455534593787,
+    "fidelity": 0.9976257683675976,
+    "norm": 1.0000000000003828,
+    "edge": 8.634504355065725e-26
+  },
+  {
+    "index": 65,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0457744750531721,
+    "bandwidth_multiplier": 0.75318753026042,
+    "delay_over_T": 0.001412751962638994,
+    "fidelity": 0.9361147263380392,
+    "norm": 1.000000000000374,
+    "edge": 3.23636405320427e-25
+  },
+  {
+    "index": 65,
+    "strategy": "sta",
+    "frequency_ratio": 1.0457744750531721,
+    "bandwidth_multiplier": 0.75318753026042,
+    "delay_over_T": 0.001412751962638994,
+    "fidelity": 0.9892935200934536,
+    "norm": 1.0000000000003828,
+    "edge": 3.259144139783187e-25
+  },
+  {
+    "index": 65,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0457744750531721,
+    "bandwidth_multiplier": 0.75318753026042,
+    "delay_over_T": 0.001412751962638994,
+    "fidelity": 0.976676091443032,
+    "norm": 1.0000000000003797,
+    "edge": 3.21351631613867e-25
+  },
+  {
+    "index": 65,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0457744750531721,
+    "bandwidth_multiplier": 0.75318753026042,
+    "delay_over_T": 0.001412751962638994,
+    "fidelity": 0.992469648075843,
+    "norm": 1.0000000000003721,
+    "edge": 3.332375049432937e-25
+  },
+  {
+    "index": 66,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9866502127009128,
+    "bandwidth_multiplier": 0.9440972737338044,
+    "delay_over_T": 0.009048101853133572,
+    "fidelity": 0.9935261784845486,
+    "norm": 1.0000000000003852,
+    "edge": 1.0962365058787344e-24
+  },
+  {
+    "index": 66,
+    "strategy": "sta",
+    "frequency_ratio": 0.9866502127009128,
+    "bandwidth_multiplier": 0.9440972737338044,
+    "delay_over_T": 0.009048101853133572,
+    "fidelity": 0.9958785298093561,
+    "norm": 1.0000000000003877,
+    "edge": 1.0970305920388814e-24
+  },
+  {
+    "index": 66,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9866502127009128,
+    "bandwidth_multiplier": 0.9440972737338044,
+    "delay_over_T": 0.009048101853133572,
+    "fidelity": 0.998388195461341,
+    "norm": 1.0000000000003884,
+    "edge": 1.095426343412048e-24
+  },
+  {
+    "index": 66,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9866502127009128,
+    "bandwidth_multiplier": 0.9440972737338044,
+    "delay_over_T": 0.009048101853133572,
+    "fidelity": 0.9998857196088728,
+    "norm": 1.0000000000003755,
+    "edge": 1.1005430910411198e-24
+  },
+  {
+    "index": 67,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9898948276752486,
+    "bandwidth_multiplier": 1.1747202793206766,
+    "delay_over_T": 0.0026874662288136164,
+    "fidelity": 0.9927133093797925,
+    "norm": 1.0000000000003784,
+    "edge": 1.4990244835839955e-24
+  },
+  {
+    "index": 67,
+    "strategy": "sta",
+    "frequency_ratio": 0.9898948276752486,
+    "bandwidth_multiplier": 1.1747202793206766,
+    "delay_over_T": 0.0026874662288136164,
+    "fidelity": 0.9962080578326871,
+    "norm": 1.0000000000003921,
+    "edge": 1.5010657138635988e-24
+  },
+  {
+    "index": 67,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9898948276752486,
+    "bandwidth_multiplier": 1.1747202793206766,
+    "delay_over_T": 0.0026874662288136164,
+    "fidelity": 0.9977747469424493,
+    "norm": 1.000000000000387,
+    "edge": 1.4986517469163028e-24
+  },
+  {
+    "index": 67,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9898948276752486,
+    "bandwidth_multiplier": 1.1747202793206766,
+    "delay_over_T": 0.0026874662288136164,
+    "fidelity": 0.9992146255222001,
+    "norm": 1.000000000000377,
+    "edge": 1.5120188249069997e-24
+  },
+  {
+    "index": 68,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9886171885109356,
+    "bandwidth_multiplier": 0.9611873940739049,
+    "delay_over_T": 0.006574577641583435,
+    "fidelity": 0.9926241293317503,
+    "norm": 1.0000000000003875,
+    "edge": 6.438952888173553e-25
+  },
+  {
+    "index": 68,
+    "strategy": "sta",
+    "frequency_ratio": 0.9886171885109356,
+    "bandwidth_multiplier": 0.9611873940739049,
+    "delay_over_T": 0.006574577641583435,
+    "fidelity": 0.996432951648988,
+    "norm": 1.000000000000389,
+    "edge": 6.459874815549706e-25
+  },
+  {
+    "index": 68,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9886171885109356,
+    "bandwidth_multiplier": 0.9611873940739049,
+    "delay_over_T": 0.006574577641583435,
+    "fidelity": 0.9986876060389009,
+    "norm": 1.0000000000003937,
+    "edge": 6.426236345702564e-25
+  },
+  {
+    "index": 68,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9886171885109356,
+    "bandwidth_multiplier": 0.9611873940739049,
+    "delay_over_T": 0.006574577641583435,
+    "fidelity": 0.9999705124414143,
+    "norm": 1.0000000000003824,
+    "edge": 6.596447633763063e-25
+  },
+  {
+    "index": 69,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0440681928014885,
+    "bandwidth_multiplier": 0.9521860462592568,
+    "delay_over_T": 0.008936764015628033,
+    "fidelity": 0.9317095821228728,
+    "norm": 1.0000000000003737,
+    "edge": 3.4680779885928034e-25
+  },
+  {
+    "index": 69,
+    "strategy": "sta",
+    "frequency_ratio": 1.0440681928014885,
+    "bandwidth_multiplier": 0.9521860462592568,
+    "delay_over_T": 0.008936764015628033,
+    "fidelity": 0.9907993799687717,
+    "norm": 1.0000000000003801,
+    "edge": 3.4850405720262016e-25
+  },
+  {
+    "index": 69,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0440681928014885,
+    "bandwidth_multiplier": 0.9521860462592568,
+    "delay_over_T": 0.008936764015628033,
+    "fidelity": 0.980033749599839,
+    "norm": 1.0000000000003837,
+    "edge": 3.4534436901706185e-25
+  },
+  {
+    "index": 69,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0440681928014885,
+    "bandwidth_multiplier": 0.9521860462592568,
+    "delay_over_T": 0.008936764015628033,
+    "fidelity": 0.9979414957481885,
+    "norm": 1.0000000000003806,
+    "edge": 3.6004847746359184e-25
+  },
+  {
+    "index": 70,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0112674207394197,
+    "bandwidth_multiplier": 1.0047062795394466,
+    "delay_over_T": 0.010480429915202786,
+    "fidelity": 0.9715032272046888,
+    "norm": 1.0000000000003781,
+    "edge": 1.1224281229749381e-24
+  },
+  {
+    "index": 70,
+    "strategy": "sta",
+    "frequency_ratio": 1.0112674207394197,
+    "bandwidth_multiplier": 1.0047062795394466,
+    "delay_over_T": 0.010480429915202786,
+    "fidelity": 0.9992387698192228,
+    "norm": 1.000000000000387,
+    "edge": 1.1242212801101037e-24
+  },
+  {
+    "index": 70,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0112674207394197,
+    "bandwidth_multiplier": 1.0047062795394466,
+    "delay_over_T": 0.010480429915202786,
+    "fidelity": 0.9979378260999617,
+    "norm": 1.0000000000003855,
+    "edge": 1.11955023346849e-24
+  },
+  {
+    "index": 70,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0112674207394197,
+    "bandwidth_multiplier": 1.0047062795394466,
+    "delay_over_T": 0.010480429915202786,
+    "fidelity": 0.9994740567487155,
+    "norm": 1.0000000000003773,
+    "edge": 1.130131493372586e-24
+  },
+  {
+    "index": 71,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9986832624422558,
+    "bandwidth_multiplier": 0.8664594346641964,
+    "delay_over_T": 0.013083944697031108,
+    "fidelity": 0.982664911772146,
+    "norm": 1.000000000000381,
+    "edge": 7.296370598429874e-25
+  },
+  {
+    "index": 71,
+    "strategy": "sta",
+    "frequency_ratio": 0.9986832624422558,
+    "bandwidth_multiplier": 0.8664594346641964,
+    "delay_over_T": 0.013083944697031108,
+    "fidelity": 0.998490400183913,
+    "norm": 1.0000000000003855,
+    "edge": 7.294372991470559e-25
+  },
+  {
+    "index": 71,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9986832624422558,
+    "bandwidth_multiplier": 0.8664594346641964,
+    "delay_over_T": 0.013083944697031108,
+    "fidelity": 0.9994145879116731,
+    "norm": 1.000000000000387,
+    "edge": 7.289818367766306e-25
+  },
+  {
+    "index": 71,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9986832624422558,
+    "bandwidth_multiplier": 0.8664594346641964,
+    "delay_over_T": 0.013083944697031108,
+    "fidelity": 0.9977083993431134,
+    "norm": 1.0000000000003793,
+    "edge": 7.278479270886319e-25
+  },
+  {
+    "index": 72,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9290709026291526,
+    "bandwidth_multiplier": 1.132112657705275,
+    "delay_over_T": 0.0037582642476049846,
+    "fidelity": 0.9548797252588023,
+    "norm": 1.0000000000004021,
+    "edge": 3.3223466031049824e-25
+  },
+  {
+    "index": 72,
+    "strategy": "sta",
+    "frequency_ratio": 0.9290709026291526,
+    "bandwidth_multiplier": 1.132112657705275,
+    "delay_over_T": 0.0037582642476049846,
+    "fidelity": 0.9047527290252285,
+    "norm": 1.0000000000004037,
+    "edge": 3.328381858872783e-25
+  },
+  {
+    "index": 72,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9290709026291526,
+    "bandwidth_multiplier": 1.132112657705275,
+    "delay_over_T": 0.0037582642476049846,
+    "fidelity": 0.8954076228834553,
+    "norm": 1.0000000000004043,
+    "edge": 3.317958096635794e-25
+  },
+  {
+    "index": 72,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9290709026291526,
+    "bandwidth_multiplier": 1.132112657705275,
+    "delay_over_T": 0.0037582642476049846,
+    "fidelity": 0.9858111069459071,
+    "norm": 1.0000000000003868,
+    "edge": 3.36028758435239e-25
+  },
+  {
+    "index": 73,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9995306994866715,
+    "bandwidth_multiplier": 1.1011743374416474,
+    "delay_over_T": 0.0058903955211287076,
+    "fidelity": 0.9844494852397107,
+    "norm": 1.0000000000003773,
+    "edge": 8.836856069050198e-25
+  },
+  {
+    "index": 73,
+    "strategy": "sta",
+    "frequency_ratio": 0.9995306994866715,
+    "bandwidth_multiplier": 1.1011743374416474,
+    "delay_over_T": 0.0058903955211287076,
+    "fidelity": 0.9990978896170934,
+    "norm": 1.0000000000003872,
+    "edge": 8.85985169950276e-25
+  },
+  {
+    "index": 73,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9995306994866715,
+    "bandwidth_multiplier": 1.1011743374416474,
+    "delay_over_T": 0.0058903955211287076,
+    "fidelity": 0.9999462514727314,
+    "norm": 1.0000000000003861,
+    "edge": 8.823901913185148e-25
+  },
+  {
+    "index": 73,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9995306994866715,
+    "bandwidth_multiplier": 1.1011743374416474,
+    "delay_over_T": 0.0058903955211287076,
+    "fidelity": 0.9999035999407286,
+    "norm": 1.0000000000003784,
+    "edge": 8.933444530801006e-25
+  },
+  {
+    "index": 74,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0435803070478906,
+    "bandwidth_multiplier": 0.9997377670783313,
+    "delay_over_T": 0.005280012944265906,
+    "fidelity": 0.9321953739812531,
+    "norm": 1.000000000000378,
+    "edge": 3.5125372075821006e-25
+  },
+  {
+    "index": 74,
+    "strategy": "sta",
+    "frequency_ratio": 1.0435803070478906,
+    "bandwidth_multiplier": 0.9997377670783313,
+    "delay_over_T": 0.005280012944265906,
+    "fidelity": 0.9915615836793343,
+    "norm": 1.0000000000003806,
+    "edge": 3.487900567748409e-25
+  },
+  {
+    "index": 74,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0435803070478906,
+    "bandwidth_multiplier": 0.9997377670783313,
+    "delay_over_T": 0.005280012944265906,
+    "fidelity": 0.9816182827191982,
+    "norm": 1.0000000000003815,
+    "edge": 3.5291570047933326e-25
+  },
+  {
+    "index": 74,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0435803070478906,
+    "bandwidth_multiplier": 0.9997377670783313,
+    "delay_over_T": 0.005280012944265906,
+    "fidelity": 0.9990846005369236,
+    "norm": 1.0000000000003766,
+    "edge": 3.4533947877201933e-25
+  },
+  {
+    "index": 75,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9630282340158548,
+    "bandwidth_multiplier": 1.020373473012204,
+    "delay_over_T": 0.005910422930025364,
+    "fidelity": 0.9988317899318757,
+    "norm": 1.00000000000039,
+    "edge": 9.031888325043111e-26
+  },
+  {
+    "index": 75,
+    "strategy": "sta",
+    "frequency_ratio": 0.9630282340158548,
+    "bandwidth_multiplier": 1.020373473012204,
+    "delay_over_T": 0.005910422930025364,
+    "fidelity": 0.9764893522127998,
+    "norm": 1.000000000000393,
+    "edge": 9.038176265613445e-26
+  },
+  {
+    "index": 75,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9630282340158548,
+    "bandwidth_multiplier": 1.020373473012204,
+    "delay_over_T": 0.005910422930025364,
+    "fidelity": 0.9778568638148883,
+    "norm": 1.0000000000003932,
+    "edge": 9.036867192291529e-26
+  },
+  {
+    "index": 75,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9630282340158548,
+    "bandwidth_multiplier": 1.020373473012204,
+    "delay_over_T": 0.005910422930025364,
+    "fidelity": 0.9985564637407608,
+    "norm": 1.0000000000003781,
+    "edge": 9.052069861252111e-26
+  },
+  {
+    "index": 76,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0062553399074607,
+    "bandwidth_multiplier": 0.7832710969831118,
+    "delay_over_T": 0.000973125566426789,
+    "fidelity": 0.9771112050105165,
+    "norm": 1.0000000000003801,
+    "edge": 8.472587140982777e-25
+  },
+  {
+    "index": 76,
+    "strategy": "sta",
+    "frequency_ratio": 1.0062553399074607,
+    "bandwidth_multiplier": 0.7832710969831118,
+    "delay_over_T": 0.000973125566426789,
+    "fidelity": 0.9981058425617496,
+    "norm": 1.0000000000003846,
+    "edge": 8.4698995157526e-25
+  },
+  {
+    "index": 76,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0062553399074607,
+    "bandwidth_multiplier": 0.7832710969831118,
+    "delay_over_T": 0.000973125566426789,
+    "fidelity": 0.9976826405457774,
+    "norm": 1.0000000000003832,
+    "edge": 8.467756311557436e-25
+  },
+  {
+    "index": 76,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0062553399074607,
+    "bandwidth_multiplier": 0.7832710969831118,
+    "delay_over_T": 0.000973125566426789,
+    "fidelity": 0.9971562709160448,
+    "norm": 1.0000000000003757,
+    "edge": 8.419286429150057e-25
+  },
+  {
+    "index": 77,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9808377374451789,
+    "bandwidth_multiplier": 1.209806631258727,
+    "delay_over_T": 0.009856557001785407,
+    "fidelity": 0.9976130520137279,
+    "norm": 1.0000000000003848,
+    "edge": 1.2521352484878541e-24
+  },
+  {
+    "index": 77,
+    "strategy": "sta",
+    "frequency_ratio": 0.9808377374451789,
+    "bandwidth_multiplier": 1.209806631258727,
+    "delay_over_T": 0.009856557001785407,
+    "fidelity": 0.9914711220808686,
+    "norm": 1.0000000000003917,
+    "edge": 1.253528653249819e-24
+  },
+  {
+    "index": 77,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9808377374451789,
+    "bandwidth_multiplier": 1.209806631258727,
+    "delay_over_T": 0.009856557001785407,
+    "fidelity": 0.993235046561356,
+    "norm": 1.0000000000003944,
+    "edge": 1.248842731062427e-24
+  },
+  {
+    "index": 77,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9808377374451789,
+    "bandwidth_multiplier": 1.209806631258727,
+    "delay_over_T": 0.009856557001785407,
+    "fidelity": 0.9989381731640364,
+    "norm": 1.0000000000003815,
+    "edge": 1.2628119299713789e-24
+  },
+  {
+    "index": 78,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0781981222567116,
+    "bandwidth_multiplier": 1.1918703344672812,
+    "delay_over_T": 0.006524665901832166,
+    "fidelity": 0.8828689253138892,
+    "norm": 1.0000000000003761,
+    "edge": 2.394364369781153e-25
+  },
+  {
+    "index": 78,
+    "strategy": "sta",
+    "frequency_ratio": 1.0781981222567116,
+    "bandwidth_multiplier": 1.1918703344672812,
+    "delay_over_T": 0.006524665901832166,
+    "fidelity": 0.977237457914313,
+    "norm": 1.0000000000003841,
+    "edge": 2.3909912563303667e-25
+  },
+  {
+    "index": 78,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0781981222567116,
+    "bandwidth_multiplier": 1.1918703344672812,
+    "delay_over_T": 0.006524665901832166,
+    "fidelity": 0.9556270356268639,
+    "norm": 1.0000000000003841,
+    "edge": 2.3886462839580363e-25
+  },
+  {
+    "index": 78,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0781981222567116,
+    "bandwidth_multiplier": 1.1918703344672812,
+    "delay_over_T": 0.006524665901832166,
+    "fidelity": 0.9994740799681644,
+    "norm": 1.000000000000377,
+    "edge": 2.4084689009239133e-25
+  },
+  {
+    "index": 79,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9821200737999537,
+    "bandwidth_multiplier": 1.0360599975832807,
+    "delay_over_T": 0.014964388693980486,
+    "fidelity": 0.9962152985906573,
+    "norm": 1.0000000000003877,
+    "edge": 7.022274771660088e-25
+  },
+  {
+    "index": 79,
+    "strategy": "sta",
+    "frequency_ratio": 0.9821200737999537,
+    "bandwidth_multiplier": 1.0360599975832807,
+    "delay_over_T": 0.014964388693980486,
+    "fidelity": 0.9936787210401191,
+    "norm": 1.0000000000003906,
+    "edge": 7.025374913206248e-25
+  },
+  {
+    "index": 79,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9821200737999537,
+    "bandwidth_multiplier": 1.0360599975832807,
+    "delay_over_T": 0.014964388693980486,
+    "fidelity": 0.9961803272069594,
+    "norm": 1.0000000000003992,
+    "edge": 7.012729781297031e-25
+  },
+  {
+    "index": 79,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9821200737999537,
+    "bandwidth_multiplier": 1.0360599975832807,
+    "delay_over_T": 0.014964388693980486,
+    "fidelity": 0.9999199481691038,
+    "norm": 1.0000000000003808,
+    "edge": 7.00149338617037e-25
+  },
+  {
+    "index": 80,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9727400781289715,
+    "bandwidth_multiplier": 1.0189256874025852,
+    "delay_over_T": 0.005822388361246818,
+    "fidelity": 0.9995240807091942,
+    "norm": 1.0000000000003868,
+    "edge": 9.114005334466592e-25
+  },
+  {
+    "index": 80,
+    "strategy": "sta",
+    "frequency_ratio": 0.9727400781289715,
+    "bandwidth_multiplier": 1.0189256874025852,
+    "delay_over_T": 0.005822388361246818,
+    "fidelity": 0.986488512155832,
+    "norm": 1.0000000000003912,
+    "edge": 9.120400398218604e-25
+  },
+  {
+    "index": 80,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9727400781289715,
+    "bandwidth_multiplier": 1.0189256874025852,
+    "delay_over_T": 0.005822388361246818,
+    "fidelity": 0.9887205254849118,
+    "norm": 1.0000000000003915,
+    "edge": 9.098739852417932e-25
+  },
+  {
+    "index": 80,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9727400781289715,
+    "bandwidth_multiplier": 1.0189256874025852,
+    "delay_over_T": 0.005822388361246818,
+    "fidelity": 0.9993998756871174,
+    "norm": 1.0000000000003808,
+    "edge": 9.18724766112025e-25
+  },
+  {
+    "index": 81,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.014894631719956,
+    "bandwidth_multiplier": 1.2045027408126971,
+    "delay_over_T": 0.009766247234028738,
+    "fidelity": 0.9671448616362612,
+    "norm": 1.0000000000003784,
+    "edge": 7.085720865988652e-25
+  },
+  {
+    "index": 81,
+    "strategy": "sta",
+    "frequency_ratio": 1.014894631719956,
+    "bandwidth_multiplier": 1.2045027408126971,
+    "delay_over_T": 0.009766247234028738,
+    "fidelity": 0.9994254943787028,
+    "norm": 1.0000000000003828,
+    "edge": 7.110516710572164e-25
+  },
+  {
+    "index": 81,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.014894631719956,
+    "bandwidth_multiplier": 1.2045027408126971,
+    "delay_over_T": 0.009766247234028738,
+    "fidelity": 0.9976243224844514,
+    "norm": 1.000000000000387,
+    "edge": 7.057124399276344e-25
+  },
+  {
+    "index": 81,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.014894631719956,
+    "bandwidth_multiplier": 1.2045027408126971,
+    "delay_over_T": 0.009766247234028738,
+    "fidelity": 0.9999074317526804,
+    "norm": 1.0000000000003848,
+    "edge": 7.192648124638011e-25
+  },
+  {
+    "index": 82,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0453407270807635,
+    "bandwidth_multiplier": 1.1457221111181133,
+    "delay_over_T": 0.0052267222362236306,
+    "fidelity": 0.9272385664163133,
+    "norm": 1.000000000000378,
+    "edge": 5.018462150447207e-25
+  },
+  {
+    "index": 82,
+    "strategy": "sta",
+    "frequency_ratio": 1.0453407270807635,
+    "bandwidth_multiplier": 1.1457221111181133,
+    "delay_over_T": 0.0052267222362236306,
+    "fidelity": 0.9910648723569664,
+    "norm": 1.000000000000389,
+    "edge": 5.013388449511819e-25
+  },
+  {
+    "index": 82,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0453407270807635,
+    "bandwidth_multiplier": 1.1457221111181133,
+    "delay_over_T": 0.0052267222362236306,
+    "fidelity": 0.9810198494335084,
+    "norm": 1.0000000000003841,
+    "edge": 5.0039625382422035e-25
+  },
+  {
+    "index": 82,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0453407270807635,
+    "bandwidth_multiplier": 1.1457221111181133,
+    "delay_over_T": 0.0052267222362236306,
+    "fidelity": 0.9998561364756514,
+    "norm": 1.000000000000379,
+    "edge": 4.988724064376392e-25
+  },
+  {
+    "index": 83,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0322427158926335,
+    "bandwidth_multiplier": 1.1760726846022267,
+    "delay_over_T": 0.0018882879618944348,
+    "fidelity": 0.9452016008759995,
+    "norm": 1.0000000000003755,
+    "edge": 5.501758300297476e-25
+  },
+  {
+    "index": 83,
+    "strategy": "sta",
+    "frequency_ratio": 1.0322427158926335,
+    "bandwidth_multiplier": 1.1760726846022267,
+    "delay_over_T": 0.0018882879618944348,
+    "fidelity": 0.9958298804713015,
+    "norm": 1.000000000000385,
+    "edge": 5.505849955884206e-25
+  },
+  {
+    "index": 83,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0322427158926335,
+    "bandwidth_multiplier": 1.1760726846022267,
+    "delay_over_T": 0.0018882879618944348,
+    "fidelity": 0.9899656547893345,
+    "norm": 1.0000000000003846,
+    "edge": 5.500566428427738e-25
+  },
+  {
+    "index": 83,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0322427158926335,
+    "bandwidth_multiplier": 1.1760726846022267,
+    "delay_over_T": 0.0018882879618944348,
+    "fidelity": 0.9999761548538699,
+    "norm": 1.0000000000003817,
+    "edge": 5.558848120356778e-25
+  },
+  {
+    "index": 84,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9968643869602425,
+    "bandwidth_multiplier": 0.9872339878865499,
+    "delay_over_T": 0.0045385621467181215,
+    "fidelity": 0.9866715502387814,
+    "norm": 1.0000000000003815,
+    "edge": 1.0867799086269834e-24
+  },
+  {
+    "index": 84,
+    "strategy": "sta",
+    "frequency_ratio": 0.9968643869602425,
+    "bandwidth_multiplier": 0.9872339878865499,
+    "delay_over_T": 0.0045385621467181215,
+    "fidelity": 0.9985959000033235,
+    "norm": 1.0000000000003815,
+    "edge": 1.0869651133613939e-24
+  },
+  {
+    "index": 84,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9968643869602425,
+    "bandwidth_multiplier": 0.9872339878865499,
+    "delay_over_T": 0.0045385621467181215,
+    "fidelity": 0.9999051393715158,
+    "norm": 1.0000000000003908,
+    "edge": 1.0863943407236908e-24
+  },
+  {
+    "index": 84,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9968643869602425,
+    "bandwidth_multiplier": 0.9872339878865499,
+    "delay_over_T": 0.0045385621467181215,
+    "fidelity": 0.9999704913643145,
+    "norm": 1.0000000000003826,
+    "edge": 1.0878287993461899e-24
+  },
+  {
+    "index": 85,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9985315666691869,
+    "bandwidth_multiplier": 0.9713566462154468,
+    "delay_over_T": 0.012645139404482945,
+    "fidelity": 0.9840961941938267,
+    "norm": 1.0000000000003786,
+    "edge": 8.4058503598372e-25
+  },
+  {
+    "index": 85,
+    "strategy": "sta",
+    "frequency_ratio": 0.9985315666691869,
+    "bandwidth_multiplier": 0.9713566462154468,
+    "delay_over_T": 0.012645139404482945,
+    "fidelity": 0.9989105738677161,
+    "norm": 1.0000000000003872,
+    "edge": 8.412653627470731e-25
+  },
+  {
+    "index": 85,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9985315666691869,
+    "bandwidth_multiplier": 0.9713566462154468,
+    "delay_over_T": 0.012645139404482945,
+    "fidelity": 0.9999252140845517,
+    "norm": 1.0000000000003877,
+    "edge": 8.40995597322896e-25
+  },
+  {
+    "index": 85,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9985315666691869,
+    "bandwidth_multiplier": 0.9713566462154468,
+    "delay_over_T": 0.012645139404482945,
+    "fidelity": 0.9994479498465206,
+    "norm": 1.0000000000003797,
+    "edge": 8.423567154161509e-25
+  },
+  {
+    "index": 86,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.047444739966113,
+    "bandwidth_multiplier": 0.9019999599900567,
+    "delay_over_T": 0.008211003805545057,
+    "fidelity": 0.9287126608594549,
+    "norm": 1.0000000000003777,
+    "edge": 4.173409371568464e-25
+  },
+  {
+    "index": 86,
+    "strategy": "sta",
+    "frequency_ratio": 1.047444739966113,
+    "bandwidth_multiplier": 0.9019999599900567,
+    "delay_over_T": 0.008211003805545057,
+    "fidelity": 0.9893819479159133,
+    "norm": 1.0000000000003857,
+    "edge": 4.169794001751798e-25
+  },
+  {
+    "index": 86,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.047444739966113,
+    "bandwidth_multiplier": 0.9019999599900567,
+    "delay_over_T": 0.008211003805545057,
+    "fidelity": 0.9771443848176685,
+    "norm": 1.000000000000385,
+    "edge": 4.161936448756533e-25
+  },
+  {
+    "index": 86,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.047444739966113,
+    "bandwidth_multiplier": 0.9019999599900567,
+    "delay_over_T": 0.008211003805545057,
+    "fidelity": 0.9968352249771987,
+    "norm": 1.0000000000003753,
+    "edge": 4.164444527494355e-25
+  },
+  {
+    "index": 87,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9493408874986539,
+    "bandwidth_multiplier": 0.8499713910076987,
+    "delay_over_T": 0.002088482608812991,
+    "fidelity": 0.9921415316039736,
+    "norm": 1.0000000000003904,
+    "edge": 1.36257196155304e-25
+  },
+  {
+    "index": 87,
+    "strategy": "sta",
+    "frequency_ratio": 0.9493408874986539,
+    "bandwidth_multiplier": 0.8499713910076987,
+    "delay_over_T": 0.002088482608812991,
+    "fidelity": 0.9621658216721896,
+    "norm": 1.0000000000003997,
+    "edge": 1.3605395500371344e-25
+  },
+  {
+    "index": 87,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9493408874986539,
+    "bandwidth_multiplier": 0.8499713910076987,
+    "delay_over_T": 0.002088482608812991,
+    "fidelity": 0.9636767335291891,
+    "norm": 1.000000000000397,
+    "edge": 1.3651068808663292e-25
+  },
+  {
+    "index": 87,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9493408874986539,
+    "bandwidth_multiplier": 0.8499713910076987,
+    "delay_over_T": 0.002088482608812991,
+    "fidelity": 0.9988766824322023,
+    "norm": 1.0000000000003846,
+    "edge": 1.3388019345099254e-25
+  },
+  {
+    "index": 88,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9782905022313995,
+    "bandwidth_multiplier": 0.7675524927440929,
+    "delay_over_T": 0.009899600954980388,
+    "fidelity": 0.995184742451286,
+    "norm": 1.0000000000003846,
+    "edge": 9.757681394682847e-25
+  },
+  {
+    "index": 88,
+    "strategy": "sta",
+    "frequency_ratio": 0.9782905022313995,
+    "bandwidth_multiplier": 0.7675524927440929,
+    "delay_over_T": 0.009899600954980388,
+    "fidelity": 0.9934114281441296,
+    "norm": 1.000000000000389,
+    "edge": 9.752435268616788e-25
+  },
+  {
+    "index": 88,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9782905022313995,
+    "bandwidth_multiplier": 0.7675524927440929,
+    "delay_over_T": 0.009899600954980388,
+    "fidelity": 0.9977361150097932,
+    "norm": 1.0000000000003904,
+    "edge": 9.757261635453542e-25
+  },
+  {
+    "index": 88,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9782905022313995,
+    "bandwidth_multiplier": 0.7675524927440929,
+    "delay_over_T": 0.009899600954980388,
+    "fidelity": 0.9973095865066948,
+    "norm": 1.0000000000003784,
+    "edge": 9.876562591057813e-25
+  },
+  {
+    "index": 89,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9820014276843917,
+    "bandwidth_multiplier": 0.794305848920403,
+    "delay_over_T": 0.005402261196539242,
+    "fidelity": 0.9946231374201195,
+    "norm": 1.0000000000003832,
+    "edge": 1.2606776709082958e-24
+  },
+  {
+    "index": 89,
+    "strategy": "sta",
+    "frequency_ratio": 0.9820014276843917,
+    "bandwidth_multiplier": 0.794305848920403,
+    "delay_over_T": 0.005402261196539242,
+    "fidelity": 0.9943971959392423,
+    "norm": 1.0000000000003912,
+    "edge": 1.2623616625255082e-24
+  },
+  {
+    "index": 89,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9820014276843917,
+    "bandwidth_multiplier": 0.794305848920403,
+    "delay_over_T": 0.005402261196539242,
+    "fidelity": 0.9980673228993059,
+    "norm": 1.0000000000003881,
+    "edge": 1.2602167846246333e-24
+  },
+  {
+    "index": 89,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9820014276843917,
+    "bandwidth_multiplier": 0.794305848920403,
+    "delay_over_T": 0.005402261196539242,
+    "fidelity": 0.9986429661044743,
+    "norm": 1.0000000000003815,
+    "edge": 1.2718654633540167e-24
+  },
+  {
+    "index": 90,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0589996632194991,
+    "bandwidth_multiplier": 1.0622023565654208,
+    "delay_over_T": 0.002834219388097753,
+    "fidelity": 0.9111788924127742,
+    "norm": 1.000000000000374,
+    "edge": 2.1730203547596633e-25
+  },
+  {
+    "index": 90,
+    "strategy": "sta",
+    "frequency_ratio": 1.0589996632194991,
+    "bandwidth_multiplier": 1.0622023565654208,
+    "delay_over_T": 0.002834219388097753,
+    "fidelity": 0.9858793158564095,
+    "norm": 1.000000000000382,
+    "edge": 2.189563289849639e-25
+  },
+  {
+    "index": 90,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0589996632194991,
+    "bandwidth_multiplier": 1.0622023565654208,
+    "delay_over_T": 0.002834219388097753,
+    "fidelity": 0.9712456275031166,
+    "norm": 1.0000000000003857,
+    "edge": 2.1544409655329344e-25
+  },
+  {
+    "index": 90,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0589996632194991,
+    "bandwidth_multiplier": 1.0622023565654208,
+    "delay_over_T": 0.002834219388097753,
+    "fidelity": 0.9994396887561373,
+    "norm": 1.0000000000003726,
+    "edge": 2.2387371425662854e-25
+  },
+  {
+    "index": 91,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9626855716851176,
+    "bandwidth_multiplier": 1.2350659243984619,
+    "delay_over_T": 0.004239756977728632,
+    "fidelity": 0.9983425595622155,
+    "norm": 1.0000000000003895,
+    "edge": 1.3044774800554788e-25
+  },
+  {
+    "index": 91,
+    "strategy": "sta",
+    "frequency_ratio": 0.9626855716851176,
+    "bandwidth_multiplier": 1.2350659243984619,
+    "delay_over_T": 0.004239756977728632,
+    "fidelity": 0.9726322164724323,
+    "norm": 1.0000000000003981,
+    "edge": 1.303343664169685e-25
+  },
+  {
+    "index": 91,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9626855716851176,
+    "bandwidth_multiplier": 1.2350659243984619,
+    "delay_over_T": 0.004239756977728632,
+    "fidelity": 0.9723824989035574,
+    "norm": 1.0000000000003912,
+    "edge": 1.3022217231058398e-25
+  },
+  {
+    "index": 91,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9626855716851176,
+    "bandwidth_multiplier": 1.2350659243984619,
+    "delay_over_T": 0.004239756977728632,
+    "fidelity": 0.9958888188412022,
+    "norm": 1.0000000000003892,
+    "edge": 1.3033585215030312e-25
+  },
+  {
+    "index": 92,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0226075163560486,
+    "bandwidth_multiplier": 1.0148094399560554,
+    "delay_over_T": 0.01021524885894622,
+    "fidelity": 0.958026860151399,
+    "norm": 1.0000000000003801,
+    "edge": 7.4078245461658655e-25
+  },
+  {
+    "index": 92,
+    "strategy": "sta",
+    "frequency_ratio": 1.0226075163560486,
+    "bandwidth_multiplier": 1.0148094399560554,
+    "delay_over_T": 0.01021524885894622,
+    "fidelity": 0.9975295087354258,
+    "norm": 1.0000000000003866,
+    "edge": 7.432909713058097e-25
+  },
+  {
+    "index": 92,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0226075163560486,
+    "bandwidth_multiplier": 1.0148094399560554,
+    "delay_over_T": 0.01021524885894622,
+    "fidelity": 0.9935157720553627,
+    "norm": 1.0000000000003846,
+    "edge": 7.384999019894976e-25
+  },
+  {
+    "index": 92,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0226075163560486,
+    "bandwidth_multiplier": 1.0148094399560554,
+    "delay_over_T": 0.01021524885894622,
+    "fidelity": 0.9992594367021713,
+    "norm": 1.0000000000003821,
+    "edge": 7.568183324846269e-25
+  },
+  {
+    "index": 93,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0156264579105099,
+    "bandwidth_multiplier": 1.0083534131020306,
+    "delay_over_T": 0.004035215428411516,
+    "fidelity": 0.9674402267315301,
+    "norm": 1.0000000000003766,
+    "edge": 4.246903126828247e-25
+  },
+  {
+    "index": 93,
+    "strategy": "sta",
+    "frequency_ratio": 1.0156264579105099,
+    "bandwidth_multiplier": 1.0083534131020306,
+    "delay_over_T": 0.004035215428411516,
+    "fidelity": 0.9990380881455115,
+    "norm": 1.000000000000387,
+    "edge": 4.253879074987316e-25
+  },
+  {
+    "index": 93,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0156264579105099,
+    "bandwidth_multiplier": 1.0083534131020306,
+    "delay_over_T": 0.004035215428411516,
+    "fidelity": 0.9970160301646448,
+    "norm": 1.0000000000003846,
+    "edge": 4.240670707219632e-25
+  },
+  {
+    "index": 93,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0156264579105099,
+    "bandwidth_multiplier": 1.0083534131020306,
+    "delay_over_T": 0.004035215428411516,
+    "fidelity": 0.9998012879766282,
+    "norm": 1.0000000000003832,
+    "edge": 4.294751366319938e-25
+  },
+  {
+    "index": 94,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0117993380913926,
+    "bandwidth_multiplier": 1.0627771614977755,
+    "delay_over_T": 0.011748625069885924,
+    "fidelity": 0.9707778876463324,
+    "norm": 1.000000000000376,
+    "edge": 6.098276888968108e-25
+  },
+  {
+    "index": 94,
+    "strategy": "sta",
+    "frequency_ratio": 1.0117993380913926,
+    "bandwidth_multiplier": 1.0627771614977755,
+    "delay_over_T": 0.011748625069885924,
+    "fidelity": 0.9993681690173696,
+    "norm": 1.0000000000003832,
+    "edge": 6.114722095009095e-25
+  },
+  {
+    "index": 94,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0117993380913926,
+    "bandwidth_multiplier": 1.0627771614977755,
+    "delay_over_T": 0.011748625069885924,
+    "fidelity": 0.9980085577096244,
+    "norm": 1.0000000000003892,
+    "edge": 6.079886574806738e-25
+  },
+  {
+    "index": 94,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0117993380913926,
+    "bandwidth_multiplier": 1.0627771614977755,
+    "delay_over_T": 0.011748625069885924,
+    "fidelity": 0.9996936424492893,
+    "norm": 1.0000000000003786,
+    "edge": 6.170107480372948e-25
+  },
+  {
+    "index": 95,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9206537335147217,
+    "bandwidth_multiplier": 1.0512294338085575,
+    "delay_over_T": 0.007470053395346556,
+    "fidelity": 0.9361810924447633,
+    "norm": 1.000000000000401,
+    "edge": 4.678392516807369e-25
+  },
+  {
+    "index": 95,
+    "strategy": "sta",
+    "frequency_ratio": 0.9206537335147217,
+    "bandwidth_multiplier": 1.0512294338085575,
+    "delay_over_T": 0.007470053395346556,
+    "fidelity": 0.8841897689936393,
+    "norm": 1.0000000000004103,
+    "edge": 4.680205560910692e-25
+  },
+  {
+    "index": 95,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9206537335147217,
+    "bandwidth_multiplier": 1.0512294338085575,
+    "delay_over_T": 0.007470053395346556,
+    "fidelity": 0.8728468731399797,
+    "norm": 1.0000000000004052,
+    "edge": 4.676808678890339e-25
+  },
+  {
+    "index": 95,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9206537335147217,
+    "bandwidth_multiplier": 1.0512294338085575,
+    "delay_over_T": 0.007470053395346556,
+    "fidelity": 0.9843412080062025,
+    "norm": 1.0000000000003904,
+    "edge": 4.669629285106425e-25
+  },
+  {
+    "index": 96,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9495802990549904,
+    "bandwidth_multiplier": 0.8206440817189137,
+    "delay_over_T": 0.004614674810907007,
+    "fidelity": 0.9930093165625037,
+    "norm": 1.0000000000003897,
+    "edge": 8.326642668062441e-25
+  },
+  {
+    "index": 96,
+    "strategy": "sta",
+    "frequency_ratio": 0.9495802990549904,
+    "bandwidth_multiplier": 0.8206440817189137,
+    "delay_over_T": 0.004614674810907007,
+    "fidelity": 0.9647192485905944,
+    "norm": 1.0000000000003961,
+    "edge": 8.323316233708583e-25
+  },
+  {
+    "index": 96,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9495802990549904,
+    "bandwidth_multiplier": 0.8206440817189137,
+    "delay_over_T": 0.004614674810907007,
+    "fidelity": 0.967188717925378,
+    "norm": 1.0000000000003926,
+    "edge": 8.329644516723451e-25
+  },
+  {
+    "index": 96,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9495802990549904,
+    "bandwidth_multiplier": 0.8206440817189137,
+    "delay_over_T": 0.004614674810907007,
+    "fidelity": 0.9995699760155476,
+    "norm": 1.0000000000003793,
+    "edge": 8.292059475934502e-25
+  },
+  {
+    "index": 97,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9962858954610133,
+    "bandwidth_multiplier": 1.0781648185494108,
+    "delay_over_T": 0.005997164516465584,
+    "fidelity": 0.9873273558568096,
+    "norm": 1.0000000000003846,
+    "edge": 1.1076994231140068e-24
+  },
+  {
+    "index": 97,
+    "strategy": "sta",
+    "frequency_ratio": 0.9962858954610133,
+    "bandwidth_multiplier": 1.0781648185494108,
+    "delay_over_T": 0.005997164516465584,
+    "fidelity": 0.9984795451277633,
+    "norm": 1.0000000000003877,
+    "edge": 1.108998619931193e-24
+  },
+  {
+    "index": 97,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9962858954610133,
+    "bandwidth_multiplier": 1.0781648185494108,
+    "delay_over_T": 0.005997164516465584,
+    "fidelity": 0.9997350654007012,
+    "norm": 1.0000000000003921,
+    "edge": 1.1061112252013738e-24
+  },
+  {
+    "index": 97,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9962858954610133,
+    "bandwidth_multiplier": 1.0781648185494108,
+    "delay_over_T": 0.005997164516465584,
+    "fidelity": 0.9999136747282994,
+    "norm": 1.000000000000383,
+    "edge": 1.114697250782891e-24
+  },
+  {
+    "index": 98,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0713040428180554,
+    "bandwidth_multiplier": 1.134549662466294,
+    "delay_over_T": 0.011288713681950373,
+    "fidelity": 0.8924345889522358,
+    "norm": 1.0000000000003795,
+    "edge": 1.657519317028065e-25
+  },
+  {
+    "index": 98,
+    "strategy": "sta",
+    "frequency_ratio": 1.0713040428180554,
+    "bandwidth_multiplier": 1.134549662466294,
+    "delay_over_T": 0.011288713681950373,
+    "fidelity": 0.979930309484453,
+    "norm": 1.0000000000003801,
+    "edge": 1.659127733047132e-25
+  },
+  {
+    "index": 98,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0713040428180554,
+    "bandwidth_multiplier": 1.134549662466294,
+    "delay_over_T": 0.011288713681950373,
+    "fidelity": 0.9602104701200456,
+    "norm": 1.0000000000003761,
+    "edge": 1.6575144743151254e-25
+  },
+  {
+    "index": 98,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0713040428180554,
+    "bandwidth_multiplier": 1.134549662466294,
+    "delay_over_T": 0.011288713681950373,
+    "fidelity": 0.9990400774927026,
+    "norm": 1.000000000000377,
+    "edge": 1.663553503585336e-25
+  },
+  {
+    "index": 99,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9388387410685461,
+    "bandwidth_multiplier": 1.0406497797299517,
+    "delay_over_T": 0.0104610279216931,
+    "fidelity": 0.9769716003642639,
+    "norm": 1.0000000000003955,
+    "edge": 1.4417271873249809e-25
+  },
+  {
+    "index": 99,
+    "strategy": "sta",
+    "frequency_ratio": 0.9388387410685461,
+    "bandwidth_multiplier": 1.0406497797299517,
+    "delay_over_T": 0.0104610279216931,
+    "fidelity": 0.935285406631409,
+    "norm": 1.0000000000003961,
+    "edge": 1.4409642936250715e-25
+  },
+  {
+    "index": 99,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9388387410685461,
+    "bandwidth_multiplier": 1.0406497797299517,
+    "delay_over_T": 0.0104610279216931,
+    "fidelity": 0.9312955122257031,
+    "norm": 1.0000000000004006,
+    "edge": 1.438555595396024e-25
+  },
+  {
+    "index": 99,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9388387410685461,
+    "bandwidth_multiplier": 1.0406497797299517,
+    "delay_over_T": 0.0104610279216931,
+    "fidelity": 0.993981933424714,
+    "norm": 1.0000000000003846,
+    "edge": 1.4308531402846318e-25
+  },
+  {
+    "index": 100,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.033866389707312,
+    "bandwidth_multiplier": 1.1399448881245247,
+    "delay_over_T": 0.009276445851857272,
+    "fidelity": 0.9425721000690863,
+    "norm": 1.000000000000378,
+    "edge": 2.966036554224832e-25
+  },
+  {
+    "index": 100,
+    "strategy": "sta",
+    "frequency_ratio": 1.033866389707312,
+    "bandwidth_multiplier": 1.1399448881245247,
+    "delay_over_T": 0.009276445851857272,
+    "fidelity": 0.9949278220444959,
+    "norm": 1.0000000000003824,
+    "edge": 2.972502445335483e-25
+  },
+  {
+    "index": 100,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.033866389707312,
+    "bandwidth_multiplier": 1.1399448881245247,
+    "delay_over_T": 0.009276445851857272,
+    "fidelity": 0.988176012619555,
+    "norm": 1.0000000000003886,
+    "edge": 2.9563741115867133e-25
+  },
+  {
+    "index": 100,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.033866389707312,
+    "bandwidth_multiplier": 1.1399448881245247,
+    "delay_over_T": 0.009276445851857272,
+    "fidelity": 0.9997849157978812,
+    "norm": 1.0000000000003828,
+    "edge": 3.0162659395850965e-25
+  },
+  {
+    "index": 101,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9372746280118379,
+    "bandwidth_multiplier": 0.972096927286989,
+    "delay_over_T": 0.010329494154237817,
+    "fidelity": 0.9760527938293657,
+    "norm": 1.0000000000003975,
+    "edge": 1.671506771576278e-25
+  },
+  {
+    "index": 101,
+    "strategy": "sta",
+    "frequency_ratio": 0.9372746280118379,
+    "bandwidth_multiplier": 0.972096927286989,
+    "delay_over_T": 0.010329494154237817,
+    "fidelity": 0.9351010722514763,
+    "norm": 1.000000000000402,
+    "edge": 1.669914235506639e-25
+  },
+  {
+    "index": 101,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9372746280118379,
+    "bandwidth_multiplier": 0.972096927286989,
+    "delay_over_T": 0.010329494154237817,
+    "fidelity": 0.9317968581670127,
+    "norm": 1.0000000000004001,
+    "edge": 1.671072444265841e-25
+  },
+  {
+    "index": 101,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9372746280118379,
+    "bandwidth_multiplier": 0.972096927286989,
+    "delay_over_T": 0.010329494154237817,
+    "fidelity": 0.9951797700903937,
+    "norm": 1.0000000000003904,
+    "edge": 1.6698239079653693e-25
+  },
+  {
+    "index": 102,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0368750128796407,
+    "bandwidth_multiplier": 1.0033277636706728,
+    "delay_over_T": 0.011002515660592252,
+    "fidelity": 0.9397146272983382,
+    "norm": 1.0000000000003788,
+    "edge": 6.741376861949041e-25
+  },
+  {
+    "index": 102,
+    "strategy": "sta",
+    "frequency_ratio": 1.0368750128796407,
+    "bandwidth_multiplier": 1.0033277636706728,
+    "delay_over_T": 0.011002515660592252,
+    "fidelity": 0.9933363641934979,
+    "norm": 1.000000000000381,
+    "edge": 6.740964769362907e-25
+  },
+  {
+    "index": 102,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0368750128796407,
+    "bandwidth_multiplier": 1.0033277636706728,
+    "delay_over_T": 0.011002515660592252,
+    "fidelity": 0.9850228283870621,
+    "norm": 1.0000000000003832,
+    "edge": 6.714651356997424e-25
+  },
+  {
+    "index": 102,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0368750128796407,
+    "bandwidth_multiplier": 1.0033277636706728,
+    "delay_over_T": 0.011002515660592252,
+    "fidelity": 0.9986387662611887,
+    "norm": 1.0000000000003766,
+    "edge": 6.743914509390329e-25
+  },
+  {
+    "index": 103,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9666673524031177,
+    "bandwidth_multiplier": 0.8954707062173209,
+    "delay_over_T": 0.003939190411694414,
+    "fidelity": 0.9994380311999274,
+    "norm": 1.0000000000003806,
+    "edge": 1.1980974958558114e-25
+  },
+  {
+    "index": 103,
+    "strategy": "sta",
+    "frequency_ratio": 0.9666673524031177,
+    "bandwidth_multiplier": 0.8954707062173209,
+    "delay_over_T": 0.003939190411694414,
+    "fidelity": 0.9827140067664276,
+    "norm": 1.0000000000003932,
+    "edge": 1.200769991401302e-25
+  },
+  {
+    "index": 103,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9666673524031177,
+    "bandwidth_multiplier": 0.8954707062173209,
+    "delay_over_T": 0.003939190411694414,
+    "fidelity": 0.9856610440346697,
+    "norm": 1.0000000000003937,
+    "edge": 1.1895355897986247e-25
+  },
+  {
+    "index": 103,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9666673524031177,
+    "bandwidth_multiplier": 0.8954707062173209,
+    "delay_over_T": 0.003939190411694414,
+    "fidelity": 0.9998227946338563,
+    "norm": 1.000000000000381,
+    "edge": 1.2115377423265113e-25
+  },
+  {
+    "index": 104,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9204134051710866,
+    "bandwidth_multiplier": 0.9633546916097588,
+    "delay_over_T": 0.0008372182302857234,
+    "fidelity": 0.9380789121114378,
+    "norm": 1.0000000000004017,
+    "edge": 2.9332367337849937e-25
+  },
+  {
+    "index": 104,
+    "strategy": "sta",
+    "frequency_ratio": 0.9204134051710866,
+    "bandwidth_multiplier": 0.9633546916097588,
+    "delay_over_T": 0.0008372182302857234,
+    "fidelity": 0.8874799516443945,
+    "norm": 1.0000000000004063,
+    "edge": 2.936489130486126e-25
+  },
+  {
+    "index": 104,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9204134051710866,
+    "bandwidth_multiplier": 0.9633546916097588,
+    "delay_over_T": 0.0008372182302857234,
+    "fidelity": 0.8772382755769439,
+    "norm": 1.0000000000004048,
+    "edge": 2.931000617752085e-25
+  },
+  {
+    "index": 104,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9204134051710866,
+    "bandwidth_multiplier": 0.9633546916097588,
+    "delay_over_T": 0.0008372182302857234,
+    "fidelity": 0.9854826474897529,
+    "norm": 1.0000000000003857,
+    "edge": 2.9501372515710755e-25
+  },
+  {
+    "index": 105,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.017134974364345,
+    "bandwidth_multiplier": 1.213611391836607,
+    "delay_over_T": 0.0025200219772084386,
+    "fidelity": 0.9649069817211352,
+    "norm": 1.0000000000003744,
+    "edge": 1.1290085212852372e-24
+  },
+  {
+    "index": 105,
+    "strategy": "sta",
+    "frequency_ratio": 1.017134974364345,
+    "bandwidth_multiplier": 1.213611391836607,
+    "delay_over_T": 0.0025200219772084386,
+    "fidelity": 0.9992974012612101,
+    "norm": 1.000000000000387,
+    "edge": 1.1321293542547508e-24
+  },
+  {
+    "index": 105,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.017134974364345,
+    "bandwidth_multiplier": 1.213611391836607,
+    "delay_over_T": 0.0025200219772084386,
+    "fidelity": 0.9971838839077397,
+    "norm": 1.000000000000382,
+    "edge": 1.1252399103182316e-24
+  },
+  {
+    "index": 105,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.017134974364345,
+    "bandwidth_multiplier": 1.213611391836607,
+    "delay_over_T": 0.0025200219772084386,
+    "fidelity": 0.9998384626050278,
+    "norm": 1.0000000000003737,
+    "edge": 1.1451907760796958e-24
+  },
+  {
+    "index": 106,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.009701723676643,
+    "bandwidth_multiplier": 1.1914656023309627,
+    "delay_over_T": 0.00893582081948008,
+    "fidelity": 0.9734770077472901,
+    "norm": 1.000000000000382,
+    "edge": 7.370869111384651e-25
+  },
+  {
+    "index": 106,
+    "strategy": "sta",
+    "frequency_ratio": 1.009701723676643,
+    "bandwidth_multiplier": 1.1914656023309627,
+    "delay_over_T": 0.00893582081948008,
+    "fidelity": 0.999796902405469,
+    "norm": 1.0000000000003832,
+    "edge": 7.368454232548352e-25
+  },
+  {
+    "index": 106,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.009701723676643,
+    "bandwidth_multiplier": 1.1914656023309627,
+    "delay_over_T": 0.00893582081948008,
+    "fidelity": 0.9990277848993725,
+    "norm": 1.0000000000003888,
+    "edge": 7.375065127020426e-25
+  },
+  {
+    "index": 106,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.009701723676643,
+    "bandwidth_multiplier": 1.1914656023309627,
+    "delay_over_T": 0.00893582081948008,
+    "fidelity": 0.9998882945532515,
+    "norm": 1.0000000000003806,
+    "edge": 7.302569369349101e-25
+  },
+  {
+    "index": 107,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9741180431389629,
+    "bandwidth_multiplier": 1.0933346277048135,
+    "delay_over_T": 0.009546619037568939,
+    "fidelity": 0.9994007001447998,
+    "norm": 1.0000000000003868,
+    "edge": 1.2382709949509384e-24
+  },
+  {
+    "index": 107,
+    "strategy": "sta",
+    "frequency_ratio": 0.9741180431389629,
+    "bandwidth_multiplier": 1.0933346277048135,
+    "delay_over_T": 0.009546619037568939,
+    "fidelity": 0.9872017855921911,
+    "norm": 1.0000000000003928,
+    "edge": 1.2278788060986087e-24
+  },
+  {
+    "index": 107,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9741180431389629,
+    "bandwidth_multiplier": 1.0933346277048135,
+    "delay_over_T": 0.009546619037568939,
+    "fidelity": 0.989196913933894,
+    "norm": 1.0000000000003952,
+    "edge": 1.2261551706783718e-24
+  },
+  {
+    "index": 107,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9741180431389629,
+    "bandwidth_multiplier": 1.0933346277048135,
+    "delay_over_T": 0.009546619037568939,
+    "fidelity": 0.999211169735769,
+    "norm": 1.0000000000003848,
+    "edge": 1.1757720141812688e-24
+  },
+  {
+    "index": 108,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9791410343256937,
+    "bandwidth_multiplier": 0.9623148018951211,
+    "delay_over_T": 0.00037888267838203423,
+    "fidelity": 0.9979169278688463,
+    "norm": 1.0000000000003815,
+    "edge": 1.4872367846221532e-24
+  },
+  {
+    "index": 108,
+    "strategy": "sta",
+    "frequency_ratio": 0.9791410343256937,
+    "bandwidth_multiplier": 0.9623148018951211,
+    "delay_over_T": 0.00037888267838203423,
+    "fidelity": 0.9913679630685905,
+    "norm": 1.0000000000003928,
+    "edge": 1.4921719826427723e-24
+  },
+  {
+    "index": 108,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9791410343256937,
+    "bandwidth_multiplier": 0.9623148018951211,
+    "delay_over_T": 0.00037888267838203423,
+    "fidelity": 0.9939067688041835,
+    "norm": 1.0000000000003901,
+    "edge": 1.4827781574087676e-24
+  },
+  {
+    "index": 108,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9791410343256937,
+    "bandwidth_multiplier": 0.9623148018951211,
+    "delay_over_T": 0.00037888267838203423,
+    "fidelity": 0.9997570716380787,
+    "norm": 1.0000000000003797,
+    "edge": 1.5133989852810773e-24
+  },
+  {
+    "index": 109,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9475877804303474,
+    "bandwidth_multiplier": 1.0542662686824618,
+    "delay_over_T": 0.01382132286235608,
+    "fidelity": 0.9887919805357173,
+    "norm": 1.0000000000003926,
+    "edge": 2.0115781704971932e-25
+  },
+  {
+    "index": 109,
+    "strategy": "sta",
+    "frequency_ratio": 0.9475877804303474,
+    "bandwidth_multiplier": 1.0542662686824618,
+    "delay_over_T": 0.01382132286235608,
+    "fidelity": 0.9535823435331513,
+    "norm": 1.000000000000396,
+    "edge": 2.0181852893194304e-25
+  },
+  {
+    "index": 109,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9475877804303474,
+    "bandwidth_multiplier": 1.0542662686824618,
+    "delay_over_T": 0.01382132286235608,
+    "fidelity": 0.9521688709021042,
+    "norm": 1.000000000000397,
+    "edge": 2.0047547188889003e-25
+  },
+  {
+    "index": 109,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9475877804303474,
+    "bandwidth_multiplier": 1.0542662686824618,
+    "delay_over_T": 0.01382132286235608,
+    "fidelity": 0.9967021842907836,
+    "norm": 1.000000000000382,
+    "edge": 2.0547338992136535e-25
+  },
+  {
+    "index": 110,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0038779977087737,
+    "bandwidth_multiplier": 1.0575961800972575,
+    "delay_over_T": 0.009269640614291986,
+    "fidelity": 0.9797627370773102,
+    "norm": 1.000000000000381,
+    "edge": 8.73126926782479e-25
+  },
+  {
+    "index": 110,
+    "strategy": "sta",
+    "frequency_ratio": 1.0038779977087737,
+    "bandwidth_multiplier": 1.0575961800972575,
+    "delay_over_T": 0.009269640614291986,
+    "fidelity": 0.9995373402879694,
+    "norm": 1.0000000000003924,
+    "edge": 8.716651176793604e-25
+  },
+  {
+    "index": 110,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0038779977087737,
+    "bandwidth_multiplier": 1.0575961800972575,
+    "delay_over_T": 0.009269640614291986,
+    "fidelity": 0.9997384044093075,
+    "norm": 1.0000000000003844,
+    "edge": 8.73970094230634e-25
+  },
+  {
+    "index": 110,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0038779977087737,
+    "bandwidth_multiplier": 1.0575961800972575,
+    "delay_over_T": 0.009269640614291986,
+    "fidelity": 0.9999058409609921,
+    "norm": 1.0000000000003813,
+    "edge": 8.649047578793473e-25
+  },
+  {
+    "index": 111,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0045736116599777,
+    "bandwidth_multiplier": 1.1893455490142832,
+    "delay_over_T": 0.001188899139957551,
+    "fidelity": 0.9797288317804839,
+    "norm": 1.0000000000003804,
+    "edge": 6.19835936801514e-25
+  },
+  {
+    "index": 111,
+    "strategy": "sta",
+    "frequency_ratio": 1.0045736116599777,
+    "bandwidth_multiplier": 1.1893455490142832,
+    "delay_over_T": 0.001188899139957551,
+    "fidelity": 0.9997062517309268,
+    "norm": 1.0000000000003881,
+    "edge": 6.189047021895128e-25
+  },
+  {
+    "index": 111,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0045736116599777,
+    "bandwidth_multiplier": 1.1893455490142832,
+    "delay_over_T": 0.001188899139957551,
+    "fidelity": 0.9998442983717984,
+    "norm": 1.0000000000003868,
+    "edge": 6.20856589023841e-25
+  },
+  {
+    "index": 111,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0045736116599777,
+    "bandwidth_multiplier": 1.1893455490142832,
+    "delay_over_T": 0.001188899139957551,
+    "fidelity": 0.9996313327697305,
+    "norm": 1.0000000000003781,
+    "edge": 6.140441564028886e-25
+  },
+  {
+    "index": 112,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0487714411209437,
+    "bandwidth_multiplier": 0.8441911253492496,
+    "delay_over_T": 0.006635571277024441,
+    "fidelity": 0.9289146361032085,
+    "norm": 1.0000000000003766,
+    "edge": 3.0450930415444678e-25
+  },
+  {
+    "index": 112,
+    "strategy": "sta",
+    "frequency_ratio": 1.0487714411209437,
+    "bandwidth_multiplier": 0.8441911253492496,
+    "delay_over_T": 0.006635571277024441,
+    "fidelity": 0.9886711655019722,
+    "norm": 1.0000000000003775,
+    "edge": 3.0605342662439576e-25
+  },
+  {
+    "index": 112,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0487714411209437,
+    "bandwidth_multiplier": 0.8441911253492496,
+    "delay_over_T": 0.006635571277024441,
+    "fidelity": 0.9755625385395541,
+    "norm": 1.000000000000381,
+    "edge": 3.025679644088312e-25
+  },
+  {
+    "index": 112,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0487714411209437,
+    "bandwidth_multiplier": 0.8441911253492496,
+    "delay_over_T": 0.006635571277024441,
+    "fidelity": 0.995279612547419,
+    "norm": 1.0000000000003775,
+    "edge": 3.1114015694800405e-25
+  },
+  {
+    "index": 113,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9257718668872622,
+    "bandwidth_multiplier": 1.1303552244388497,
+    "delay_over_T": 0.0050453867951959575,
+    "fidelity": 0.946989019163907,
+    "norm": 1.0000000000004006,
+    "edge": 2.269661563324211e-25
+  },
+  {
+    "index": 113,
+    "strategy": "sta",
+    "frequency_ratio": 0.9257718668872622,
+    "bandwidth_multiplier": 1.1303552244388497,
+    "delay_over_T": 0.0050453867951959575,
+    "fidelity": 0.8953545900286952,
+    "norm": 1.0000000000004037,
+    "edge": 2.2656770205296144e-25
+  },
+  {
+    "index": 113,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9257718668872622,
+    "bandwidth_multiplier": 1.1303552244388497,
+    "delay_over_T": 0.0050453867951959575,
+    "fidelity": 0.8847678407889473,
+    "norm": 1.000000000000406,
+    "edge": 2.2688602738292028e-25
+  },
+  {
+    "index": 113,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9257718668872622,
+    "bandwidth_multiplier": 1.1303552244388497,
+    "delay_over_T": 0.0050453867951959575,
+    "fidelity": 0.98429657898619,
+    "norm": 1.0000000000003828,
+    "edge": 2.2500981451579446e-25
+  },
+  {
+    "index": 114,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.982095732600343,
+    "bandwidth_multiplier": 1.1797167354392224,
+    "delay_over_T": 0.008389254888328182,
+    "fidelity": 0.9970508777609101,
+    "norm": 1.000000000000387,
+    "edge": 1.1098301981396653e-24
+  },
+  {
+    "index": 114,
+    "strategy": "sta",
+    "frequency_ratio": 0.982095732600343,
+    "bandwidth_multiplier": 1.1797167354392224,
+    "delay_over_T": 0.008389254888328182,
+    "fidelity": 0.992361003925244,
+    "norm": 1.0000000000003952,
+    "edge": 1.1134867480613925e-24
+  },
+  {
+    "index": 114,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.982095732600343,
+    "bandwidth_multiplier": 1.1797167354392224,
+    "delay_over_T": 0.008389254888328182,
+    "fidelity": 0.994190539422733,
+    "norm": 1.0000000000003921,
+    "edge": 1.1064833110192401e-24
+  },
+  {
+    "index": 114,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.982095732600343,
+    "bandwidth_multiplier": 1.1797167354392224,
+    "delay_over_T": 0.008389254888328182,
+    "fidelity": 0.9990971016262139,
+    "norm": 1.0000000000003844,
+    "edge": 1.1342205869677725e-24
+  },
+  {
+    "index": 115,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9700439692973944,
+    "bandwidth_multiplier": 1.0138205855136286,
+    "delay_over_T": 0.008953715366248113,
+    "fidelity": 0.9996921674919657,
+    "norm": 1.000000000000389,
+    "edge": 1.2949255625179193e-24
+  },
+  {
+    "index": 115,
+    "strategy": "sta",
+    "frequency_ratio": 0.9700439692973944,
+    "bandwidth_multiplier": 1.0138205855136286,
+    "delay_over_T": 0.008953715366248113,
+    "fidelity": 0.9844911156399203,
+    "norm": 1.0000000000003917,
+    "edge": 1.2982852718839994e-24
+  },
+  {
+    "index": 115,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9700439692973944,
+    "bandwidth_multiplier": 1.0138205855136286,
+    "delay_over_T": 0.008953715366248113,
+    "fidelity": 0.9867436608437881,
+    "norm": 1.000000000000393,
+    "edge": 1.2932008592962217e-24
+  },
+  {
+    "index": 115,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9700439692973944,
+    "bandwidth_multiplier": 1.0138205855136286,
+    "delay_over_T": 0.008953715366248113,
+    "fidelity": 0.9994844068172777,
+    "norm": 1.0000000000003797,
+    "edge": 1.3119756585476625e-24
+  },
+  {
+    "index": 116,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9228372537989831,
+    "bandwidth_multiplier": 0.7535830167365176,
+    "delay_over_T": 0.004355974620919937,
+    "fidelity": 0.9587487119099007,
+    "norm": 1.0000000000003935,
+    "edge": 3.1105724841151364e-25
+  },
+  {
+    "index": 116,
+    "strategy": "sta",
+    "frequency_ratio": 0.9228372537989831,
+    "bandwidth_multiplier": 0.7535830167365176,
+    "delay_over_T": 0.004355974620919937,
+    "fidelity": 0.9178886015689773,
+    "norm": 1.0000000000004063,
+    "edge": 3.1090323164416734e-25
+  },
+  {
+    "index": 116,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9228372537989831,
+    "bandwidth_multiplier": 0.7535830167365176,
+    "delay_over_T": 0.004355974620919937,
+    "fidelity": 0.9162211539939144,
+    "norm": 1.0000000000003968,
+    "edge": 3.1118189512261046e-25
+  },
+  {
+    "index": 116,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9228372537989831,
+    "bandwidth_multiplier": 0.7535830167365176,
+    "delay_over_T": 0.004355974620919937,
+    "fidelity": 0.9971101410963169,
+    "norm": 1.0000000000003801,
+    "edge": 3.109642946391717e-25
+  },
+  {
+    "index": 117,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0349956585014874,
+    "bandwidth_multiplier": 0.8740215118856884,
+    "delay_over_T": 0.013355184076715163,
+    "fidelity": 0.9424723904695929,
+    "norm": 1.0000000000003761,
+    "edge": 3.41717493398444e-25
+  },
+  {
+    "index": 117,
+    "strategy": "sta",
+    "frequency_ratio": 1.0349956585014874,
+    "bandwidth_multiplier": 0.8740215118856884,
+    "delay_over_T": 0.013355184076715163,
+    "fidelity": 0.9924072633336385,
+    "norm": 1.0000000000003813,
+    "edge": 3.4291954555826636e-25
+  },
+  {
+    "index": 117,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0349956585014874,
+    "bandwidth_multiplier": 0.8740215118856884,
+    "delay_over_T": 0.013355184076715163,
+    "fidelity": 0.983361668372948,
+    "norm": 1.000000000000382,
+    "edge": 3.4031201235680634e-25
+  },
+  {
+    "index": 117,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0349956585014874,
+    "bandwidth_multiplier": 0.8740215118856884,
+    "delay_over_T": 0.013355184076715163,
+    "fidelity": 0.9952266112009303,
+    "norm": 1.0000000000003753,
+    "edge": 3.489879593618394e-25
+  },
+  {
+    "index": 118,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9517678391951105,
+    "bandwidth_multiplier": 0.7947813383726924,
+    "delay_over_T": 0.014146454962938898,
+    "fidelity": 0.9957015390550789,
+    "norm": 1.0000000000003912,
+    "edge": 1.2323004809761895e-25
+  },
+  {
+    "index": 118,
+    "strategy": "sta",
+    "frequency_ratio": 0.9517678391951105,
+    "bandwidth_multiplier": 0.7947813383726924,
+    "delay_over_T": 0.014146454962938898,
+    "fidelity": 0.9721692054109992,
+    "norm": 1.0000000000003904,
+    "edge": 1.2264652795856863e-25
+  },
+  {
+    "index": 118,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9517678391951105,
+    "bandwidth_multiplier": 0.7947813383726924,
+    "delay_over_T": 0.014146454962938898,
+    "fidelity": 0.9763851282531901,
+    "norm": 1.0000000000003926,
+    "edge": 1.2405086933877842e-25
+  },
+  {
+    "index": 118,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9517678391951105,
+    "bandwidth_multiplier": 0.7947813383726924,
+    "delay_over_T": 0.014146454962938898,
+    "fidelity": 0.9998312735838261,
+    "norm": 1.0000000000003835,
+    "edge": 1.192501859076714e-25
+  },
+  {
+    "index": 119,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9236502196356878,
+    "bandwidth_multiplier": 0.8934579320653461,
+    "delay_over_T": 0.01419927872712799,
+    "fidelity": 0.953417776788979,
+    "norm": 1.0000000000004037,
+    "edge": 1.400126787994139e-25
+  },
+  {
+    "index": 119,
+    "strategy": "sta",
+    "frequency_ratio": 0.9236502196356878,
+    "bandwidth_multiplier": 0.8934579320653461,
+    "delay_over_T": 0.01419927872712799,
+    "fidelity": 0.9083190360353534,
+    "norm": 1.0000000000004037,
+    "edge": 1.4015741211356737e-25
+  },
+  {
+    "index": 119,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9236502196356878,
+    "bandwidth_multiplier": 0.8934579320653461,
+    "delay_over_T": 0.01419927872712799,
+    "fidelity": 0.9026320714209969,
+    "norm": 1.0000000000003997,
+    "edge": 1.4004381492514688e-25
+  },
+  {
+    "index": 119,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9236502196356878,
+    "bandwidth_multiplier": 0.8934579320653461,
+    "delay_over_T": 0.01419927872712799,
+    "fidelity": 0.9941362040993326,
+    "norm": 1.0000000000003852,
+    "edge": 1.4095043109623146e-25
+  },
+  {
+    "index": 120,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.038675417837091,
+    "bandwidth_multiplier": 0.7753734743317315,
+    "delay_over_T": 0.0035755640629690053,
+    "fidelity": 0.9424220839489583,
+    "norm": 1.0000000000003804,
+    "edge": 4.33545809285016e-25
+  },
+  {
+    "index": 120,
+    "strategy": "sta",
+    "frequency_ratio": 1.038675417837091,
+    "bandwidth_multiplier": 0.7753734743317315,
+    "delay_over_T": 0.0035755640629690053,
+    "fidelity": 0.9913646469487465,
+    "norm": 1.0000000000003808,
+    "edge": 4.332844390445501e-25
+  },
+  {
+    "index": 120,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.038675417837091,
+    "bandwidth_multiplier": 0.7753734743317315,
+    "delay_over_T": 0.0035755640629690053,
+    "fidelity": 0.9811663807963029,
+    "norm": 1.0000000000003795,
+    "edge": 4.334593409596278e-25
+  },
+  {
+    "index": 120,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.038675417837091,
+    "bandwidth_multiplier": 0.7753734743317315,
+    "delay_over_T": 0.0035755640629690053,
+    "fidelity": 0.99361221153581,
+    "norm": 1.000000000000378,
+    "edge": 4.283507449423379e-25
+  },
+  {
+    "index": 121,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0792862183388523,
+    "bandwidth_multiplier": 1.1552020044712807,
+    "delay_over_T": 0.005660567081414171,
+    "fidelity": 0.8828455867443238,
+    "norm": 1.0000000000003828,
+    "edge": 1.5631588994270234e-25
+  },
+  {
+    "index": 121,
+    "strategy": "sta",
+    "frequency_ratio": 1.0792862183388523,
+    "bandwidth_multiplier": 1.1552020044712807,
+    "delay_over_T": 0.005660567081414171,
+    "fidelity": 0.9770757125118698,
+    "norm": 1.0000000000003828,
+    "edge": 1.5655187294044864e-25
+  },
+  {
+    "index": 121,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0792862183388523,
+    "bandwidth_multiplier": 1.1552020044712807,
+    "delay_over_T": 0.005660567081414171,
+    "fidelity": 0.9551191808126621,
+    "norm": 1.000000000000379,
+    "edge": 1.5642303724795863e-25
+  },
+  {
+    "index": 121,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0792862183388523,
+    "bandwidth_multiplier": 1.1552020044712807,
+    "delay_over_T": 0.005660567081414171,
+    "fidelity": 0.9993192392568185,
+    "norm": 1.0000000000003793,
+    "edge": 1.5646314280605863e-25
+  },
+  {
+    "index": 122,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0179002570336233,
+    "bandwidth_multiplier": 0.8823878461442849,
+    "delay_over_T": 0.00851117246971476,
+    "fidelity": 0.9640521343358962,
+    "norm": 1.0000000000003753,
+    "edge": 7.006832549053298e-25
+  },
+  {
+    "index": 122,
+    "strategy": "sta",
+    "frequency_ratio": 1.0179002570336233,
+    "bandwidth_multiplier": 0.8823878461442849,
+    "delay_over_T": 0.00851117246971476,
+    "fidelity": 0.9975821927864407,
+    "norm": 1.0000000000003832,
+    "edge": 6.994010065820144e-25
+  },
+  {
+    "index": 122,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0179002570336233,
+    "bandwidth_multiplier": 0.8823878461442849,
+    "delay_over_T": 0.00851117246971476,
+    "fidelity": 0.9943260936668274,
+    "norm": 1.000000000000386,
+    "edge": 7.014839055643231e-25
+  },
+  {
+    "index": 122,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0179002570336233,
+    "bandwidth_multiplier": 0.8823878461442849,
+    "delay_over_T": 0.00851117246971476,
+    "fidelity": 0.9977352856973274,
+    "norm": 1.0000000000003766,
+    "edge": 6.885318170550099e-25
+  },
+  {
+    "index": 123,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0494561588723017,
+    "bandwidth_multiplier": 1.0851644217872711,
+    "delay_over_T": 0.012055612512840775,
+    "fidelity": 0.9217207288961279,
+    "norm": 1.0000000000003764,
+    "edge": 3.783724976637412e-25
+  },
+  {
+    "index": 123,
+    "strategy": "sta",
+    "frequency_ratio": 1.0494561588723017,
+    "bandwidth_multiplier": 1.0851644217872711,
+    "delay_over_T": 0.012055612512840775,
+    "fidelity": 0.9888678946738295,
+    "norm": 1.0000000000003848,
+    "edge": 3.7961083340827393e-25
+  },
+  {
+    "index": 123,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0494561588723017,
+    "bandwidth_multiplier": 1.0851644217872711,
+    "delay_over_T": 0.012055612512840775,
+    "fidelity": 0.9766943005964708,
+    "norm": 1.000000000000378,
+    "edge": 3.7636496524375403e-25
+  },
+  {
+    "index": 123,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0494561588723017,
+    "bandwidth_multiplier": 1.0851644217872711,
+    "delay_over_T": 0.012055612512840775,
+    "fidelity": 0.9990540786368521,
+    "norm": 1.000000000000381,
+    "edge": 3.849960645822261e-25
+  },
+  {
+    "index": 124,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.018350084554434,
+    "bandwidth_multiplier": 1.0455089402006073,
+    "delay_over_T": 0.004022693486187177,
+    "fidelity": 0.9640574346734074,
+    "norm": 1.000000000000378,
+    "edge": 5.280712670013996e-25
+  },
+  {
+    "index": 124,
+    "strategy": "sta",
+    "frequency_ratio": 1.018350084554434,
+    "bandwidth_multiplier": 1.0455089402006073,
+    "delay_over_T": 0.004022693486187177,
+    "fidelity": 0.9987762388473886,
+    "norm": 1.0000000000003868,
+    "edge": 5.22208875069493e-25
+  },
+  {
+    "index": 124,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.018350084554434,
+    "bandwidth_multiplier": 1.0455089402006073,
+    "delay_over_T": 0.004022693486187177,
+    "fidelity": 0.9961951596622223,
+    "norm": 1.0000000000003848,
+    "edge": 5.341318961604263e-25
+  },
+  {
+    "index": 124,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.018350084554434,
+    "bandwidth_multiplier": 1.0455089402006073,
+    "delay_over_T": 0.004022693486187177,
+    "fidelity": 0.999884212114411,
+    "norm": 1.0000000000003815,
+    "edge": 5.180053259421433e-25
+  },
+  {
+    "index": 125,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.9245398895875243,
+    "bandwidth_multiplier": 1.2459583892531612,
+    "delay_over_T": 0.001185167064328802,
+    "fidelity": 0.9406432665865335,
+    "norm": 1.0000000000004028,
+    "edge": 7.142902743700154e-26
+  },
+  {
+    "index": 125,
+    "strategy": "sta",
+    "frequency_ratio": 0.9245398895875243,
+    "bandwidth_multiplier": 1.2459583892531612,
+    "delay_over_T": 0.001185167064328802,
+    "fidelity": 0.8863449835229573,
+    "norm": 1.0000000000004083,
+    "edge": 7.138243485803452e-26
+  },
+  {
+    "index": 125,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.9245398895875243,
+    "bandwidth_multiplier": 1.2459583892531612,
+    "delay_over_T": 0.001185167064328802,
+    "fidelity": 0.8736857958883503,
+    "norm": 1.0000000000004037,
+    "edge": 7.182915035119e-26
+  },
+  {
+    "index": 125,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.9245398895875243,
+    "bandwidth_multiplier": 1.2459583892531612,
+    "delay_over_T": 0.001185167064328802,
+    "fidelity": 0.9796997369158406,
+    "norm": 1.0000000000003877,
+    "edge": 7.041392760743308e-26
+  },
+  {
+    "index": 126,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 1.0079878910709983,
+    "bandwidth_multiplier": 1.1066313009319704,
+    "delay_over_T": 0.00908160673536387,
+    "fidelity": 0.9754524461961991,
+    "norm": 1.0000000000003793,
+    "edge": 7.137684249998496e-25
+  },
+  {
+    "index": 126,
+    "strategy": "sta",
+    "frequency_ratio": 1.0079878910709983,
+    "bandwidth_multiplier": 1.1066313009319704,
+    "delay_over_T": 0.00908160673536387,
+    "fidelity": 0.9997123164935217,
+    "norm": 1.0000000000003877,
+    "edge": 7.134289830221975e-25
+  },
+  {
+    "index": 126,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 1.0079878910709983,
+    "bandwidth_multiplier": 1.1066313009319704,
+    "delay_over_T": 0.00908160673536387,
+    "fidelity": 0.9992180011326277,
+    "norm": 1.0000000000003924,
+    "edge": 7.140395380520868e-25
+  },
+  {
+    "index": 126,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 1.0079878910709983,
+    "bandwidth_multiplier": 1.1066313009319704,
+    "delay_over_T": 0.00908160673536387,
+    "fidelity": 0.9999292298365791,
+    "norm": 1.000000000000384,
+    "edge": 7.0711801952393865e-25
+  },
+  {
+    "index": 127,
+    "strategy": "minimum_jerk",
+    "frequency_ratio": 0.925467385848568,
+    "bandwidth_multiplier": 0.9517959461782952,
+    "delay_over_T": 0.010735561771385528,
+    "fidelity": 0.9535968047946923,
+    "norm": 1.0000000000003944,
+    "edge": 1.6623918187507343e-25
+  },
+  {
+    "index": 127,
+    "strategy": "sta",
+    "frequency_ratio": 0.925467385848568,
+    "bandwidth_multiplier": 0.9517959461782952,
+    "delay_over_T": 0.010735561771385528,
+    "fidelity": 0.9067582430695823,
+    "norm": 1.0000000000004003,
+    "edge": 1.6603740082185451e-25
+  },
+  {
+    "index": 127,
+    "strategy": "nominal_gaussian",
+    "frequency_ratio": 0.925467385848568,
+    "bandwidth_multiplier": 0.9517959461782952,
+    "delay_over_T": 0.010735561771385528,
+    "fidelity": 0.8998075330439332,
+    "norm": 1.000000000000399,
+    "edge": 1.6636268996617714e-25
+  },
+  {
+    "index": 127,
+    "strategy": "robust_gaussian",
+    "frequency_ratio": 0.925467385848568,
+    "bandwidth_multiplier": 0.9517959461782952,
+    "delay_over_T": 0.010735561771385528,
+    "fidelity": 0.9916312772136362,
+    "norm": 1.0000000000003832,
+    "edge": 1.6629081397151922e-25
+  }
+]

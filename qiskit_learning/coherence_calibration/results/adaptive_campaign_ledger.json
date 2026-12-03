@@ -1,0 +1,1011 @@
+[
+  {
+    "cycle": 0,
+    "run_id": "synthetic-rabi-23-000",
+    "true_frequency_mhz": 0.082,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "b6601593b420ea9bf93ded55812523155cd4a868cb15960e875001434a75e6f5",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.0818821005466309,
+          "std": 0.00018948640673045123
+        },
+        "contrast": {
+          "value": 0.8804218435745644,
+          "std": 0.017303172825998102
+        },
+        "offset": {
+          "value": 0.06093775183315121,
+          "std": 0.010558149761679755
+        }
+      },
+      "reduced_chi2": 0.3690316652989092,
+      "next_measurement": {
+        "time_us": 39.75,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "4f268f3ca791a31cca1273539d1f51ab9fcfe15c75134b705a0a0d9780eaac52",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.0818307467653052,
+          "std": 0.00015007976370325985
+        },
+        "contrast": {
+          "value": 0.8806270788019745,
+          "std": 0.017302591590868503
+        },
+        "offset": {
+          "value": 0.060570509013688434,
+          "std": 0.010522452152209014
+        }
+      },
+      "reduced_chi2": 0.35896328061056704,
+      "next_measurement": {
+        "time_us": 33.75,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.75,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.75,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "9009790debd599bed67e7874a7e5bdd8e5e8b6e3d1978e1ee266ebf56a5d305b"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 1,
+    "run_id": "synthetic-rabi-23-001",
+    "true_frequency_mhz": 0.082328,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "7a0752db7f3f00d0f927132c6b93b611cd9ffd2c39c83be3d47571ef1d23143b",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08252553924773072,
+          "std": 0.0001913950479815952
+        },
+        "contrast": {
+          "value": 0.8805989670675566,
+          "std": 0.017228941767655482
+        },
+        "offset": {
+          "value": 0.051642232978583016,
+          "std": 0.010586879972390582
+        }
+      },
+      "reduced_chi2": 0.4529048247162433,
+      "next_measurement": {
+        "time_us": 39.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "b609c013ecb726df2cc8d62262e4cbed64aa64b0591f2e3b8ecb2da9e62cc840",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08235893720699934,
+          "std": 0.00015108021761180693
+        },
+        "contrast": {
+          "value": 0.8810442400392321,
+          "std": 0.017241793187472723
+        },
+        "offset": {
+          "value": 0.05054151851362167,
+          "std": 0.01054719139851275
+        }
+      },
+      "reduced_chi2": 0.5457723184893075,
+      "next_measurement": {
+        "time_us": 33.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.5,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.5,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "b265cf134f9e8c025c58aed750c213c339e9ddeb7f8a78b82458c72976d2985f"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 2,
+    "run_id": "synthetic-rabi-23-002",
+    "true_frequency_mhz": 0.08265600000000001,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "cf78fe88d8a9cf38671f81546fa4b68c28931ff6cecd2cfd5a15535c2e4a863a",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08253661083405928,
+          "std": 0.0001916007504107789
+        },
+        "contrast": {
+          "value": 0.8797878871113933,
+          "std": 0.017227787058619812
+        },
+        "offset": {
+          "value": 0.06011464939687646,
+          "std": 0.010587402329311454
+        }
+      },
+      "reduced_chi2": 0.4315700113199305,
+      "next_measurement": {
+        "time_us": 39.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "188807c489a2b8adb3cfcedb7819beccf0cf27e5de1930928a83dbbe6ac7f8c5",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08258922519493683,
+          "std": 0.00015180505646120702
+        },
+        "contrast": {
+          "value": 0.8797120412202148,
+          "std": 0.017221923255049995
+        },
+        "offset": {
+          "value": 0.060414835389961535,
+          "std": 0.010567639198255025
+        }
+      },
+      "reduced_chi2": 0.41743117591393014,
+      "next_measurement": {
+        "time_us": 33.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.5,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.5,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "b265cf134f9e8c025c58aed750c213c339e9ddeb7f8a78b82458c72976d2985f"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 3,
+    "run_id": "synthetic-rabi-23-003",
+    "true_frequency_mhz": 0.082984,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "6c942d74dc4b3d036d1cb3bc372aa9b6d002ad1ae57c01ef674a6071894d54f9",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08282694973394633,
+          "std": 0.00019131933699869736
+        },
+        "contrast": {
+          "value": 0.8843414961495296,
+          "std": 0.017199255621076142
+        },
+        "offset": {
+          "value": 0.06393998521984774,
+          "std": 0.010601455388811293
+        }
+      },
+      "reduced_chi2": 0.2495983352917906,
+      "next_measurement": {
+        "time_us": 39.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "38d651a8b4468fa2aa32928bad3d6106514520390f8c432330fe445ac9ce3043",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08291204467790864,
+          "std": 0.0001514676779500827
+        },
+        "contrast": {
+          "value": 0.8840873362706888,
+          "std": 0.017189036294889118
+        },
+        "offset": {
+          "value": 0.06453374313374924,
+          "std": 0.010576428937983717
+        }
+      },
+      "reduced_chi2": 0.2661574558378956,
+      "next_measurement": {
+        "time_us": 33.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.25,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.25,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "d2853c9cac98a4a688ad1b6b15a57f392cef74295455592ae5f006174e830197"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 4,
+    "run_id": "synthetic-rabi-23-004",
+    "true_frequency_mhz": 0.08331200000000001,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "6c9e4cde6eb44375984d3c69959df340fa7a88fcfc304d4f47837f582b55a1cf",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08319244627566806,
+          "std": 0.0001928090303004048
+        },
+        "contrast": {
+          "value": 0.8808004170733325,
+          "std": 0.017168595393246226
+        },
+        "offset": {
+          "value": 0.050707654649015825,
+          "std": 0.010620128104987808
+        }
+      },
+      "reduced_chi2": 1.0424991267825965,
+      "next_measurement": {
+        "time_us": 39.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "e22624ce1e2869f812fd789507bbf96673fdd3dfd96d966679c45129e114d131",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08319833569665061,
+          "std": 0.00015255454930856912
+        },
+        "contrast": {
+          "value": 0.8808038218910901,
+          "std": 0.017167969730088245
+        },
+        "offset": {
+          "value": 0.0507378739030442,
+          "std": 0.010602355400703478
+        }
+      },
+      "reduced_chi2": 0.9813184606175978,
+      "next_measurement": {
+        "time_us": 33.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.25,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.25,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "d2853c9cac98a4a688ad1b6b15a57f392cef74295455592ae5f006174e830197"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 5,
+    "run_id": "synthetic-rabi-23-005",
+    "true_frequency_mhz": 0.08364,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "a39e8ecd880bc1221b3c72fe2d7fe030644347e3ef9fb8f825c88716cd4c5622",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.0836302981364954,
+          "std": 0.00019410696713619918
+        },
+        "contrast": {
+          "value": 0.8775906856826496,
+          "std": 0.017140542887023755
+        },
+        "offset": {
+          "value": 0.05740306538621485,
+          "std": 0.010643911141787735
+        }
+      },
+      "reduced_chi2": 0.34363559349917444,
+      "next_measurement": {
+        "time_us": 39.0,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "c39b966071b36d786a1b247d782f968f9ab038d46690c34e80674d6a90fba068",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08347156919956018,
+          "std": 0.0001532479441080094
+        },
+        "contrast": {
+          "value": 0.8776576612163047,
+          "std": 0.017148891996134112
+        },
+        "offset": {
+          "value": 0.056484749898593256,
+          "std": 0.010608499396868224
+        }
+      },
+      "reduced_chi2": 0.4255504089681121,
+      "next_measurement": {
+        "time_us": 33.0,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 39.0,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 39.0,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "6b15aa2e2293a1f72be42e68b868b8e04e6ba6aa70ac9588df9f214dc1a38c30"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 6,
+    "run_id": "synthetic-rabi-23-006",
+    "true_frequency_mhz": 0.083968,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "rejected",
+        "failed_fraction": 1.0,
+        "min_shots": 400,
+        "reasons": [
+          "failed_fraction_exceeds_limit"
+        ]
+      },
+      "input_sha256": "3cfbf7277a259fdec00ab58311f152f2c19b96dc890bb051a43210dfe6549967",
+      "hardware_control": "disabled",
+      "recommendation": "data_reacquisition_recommended",
+      "fit": null,
+      "next_measurement": null
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "rejected",
+        "failed_fraction": 1.0,
+        "min_shots": 400,
+        "reasons": [
+          "failed_fraction_exceeds_limit"
+        ]
+      },
+      "input_sha256": "3cfbf7277a259fdec00ab58311f152f2c19b96dc890bb051a43210dfe6549967",
+      "hardware_control": "disabled",
+      "recommendation": "data_reacquisition_recommended",
+      "fit": null,
+      "next_measurement": null
+    },
+    "proposed_sequence": null,
+    "operator_approval": "not_granted"
+  },
+  {
+    "cycle": 7,
+    "run_id": "synthetic-rabi-23-007",
+    "true_frequency_mhz": 0.08429600000000001,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "695bf8b3f8caa4752179a021782cc5e198a1b25cf4c37d8fd7dec739600d0d2b",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08432361285747401,
+          "std": 0.0001979804612540384
+        },
+        "contrast": {
+          "value": 0.8616931530299613,
+          "std": 0.01711748481483532
+        },
+        "offset": {
+          "value": 0.07230853149053339,
+          "std": 0.010684389720943738
+        }
+      },
+      "reduced_chi2": 0.5292558452776486,
+      "next_measurement": {
+        "time_us": 38.75,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "86af5e3ddccb7da9072de57b5d0c35c0786417169c482920e009d5d64f34041b",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.0843122381828521,
+          "std": 0.00015672422240161659
+        },
+        "contrast": {
+          "value": 0.8616579420893358,
+          "std": 0.017113604059159446
+        },
+        "offset": {
+          "value": 0.07225719888152475,
+          "std": 0.010669021163598113
+        }
+      },
+      "reduced_chi2": 0.49863394863060695,
+      "next_measurement": {
+        "time_us": 32.75,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 38.75,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 38.75,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "843e0a28dbf5fbb75fa928083fbfc50f9ae5dae93bec9d1ae3c634cc3538ce8f"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 8,
+    "run_id": "synthetic-rabi-23-008",
+    "true_frequency_mhz": 0.084624,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "05c6c754c469959ac9ee3402004cef72ee3b915ec3eb135712d606807d61a85d",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08472350311776831,
+          "std": 0.00019234047865315657
+        },
+        "contrast": {
+          "value": 0.886028660346933,
+          "std": 0.01711659606515288
+        },
+        "offset": {
+          "value": 0.06277617781394142,
+          "std": 0.010708974260971978
+        }
+      },
+      "reduced_chi2": 0.7293083566235201,
+      "next_measurement": {
+        "time_us": 38.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "7522aaa686d31bb41851114951b0f41a11e67f22cf69ca96a560a7712efe7c27",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08469191993099529,
+          "std": 0.0001523058566530332
+        },
+        "contrast": {
+          "value": 0.8859476666608702,
+          "std": 0.01711404566629255
+        },
+        "offset": {
+          "value": 0.06260557658908436,
+          "std": 0.010687745546066628
+        }
+      },
+      "reduced_chi2": 0.690668697317488,
+      "next_measurement": {
+        "time_us": 32.75,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 38.5,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 38.5,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "56b7f329311a284d12fc93f22c429a5acc1de3052c6dfa60c33b18e536b07d3e"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 9,
+    "run_id": "synthetic-rabi-23-009",
+    "true_frequency_mhz": 0.084952,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "d6df4080e58ee0ed31511aec218880b16ea2ef60fa550afda6ef1d8001adbdf3",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08516992109338427,
+          "std": 0.00019544309712479926
+        },
+        "contrast": {
+          "value": 0.8695489201328297,
+          "std": 0.017126149683352708
+        },
+        "offset": {
+          "value": 0.05888018619957476,
+          "std": 0.010737084740444672
+        }
+      },
+      "reduced_chi2": 0.7556993716365703,
+      "next_measurement": {
+        "time_us": 38.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "0b547b999f277b57b78579da7656795d97e455881308743c306be809c70f4924",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.0850143343369314,
+          "std": 0.0001551620768615559
+        },
+        "contrast": {
+          "value": 0.8692783005488309,
+          "std": 0.01712126464400136
+        },
+        "offset": {
+          "value": 0.05794518612071822,
+          "std": 0.010699930119116336
+        }
+      },
+      "reduced_chi2": 0.8108042413156016,
+      "next_measurement": {
+        "time_us": 32.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 38.25,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 38.25,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "7534eb34695c6f0d8498b10bacb36be58a7b474d354c0be517f574ffb0925279"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 10,
+    "run_id": "synthetic-rabi-23-010",
+    "true_frequency_mhz": 0.08528000000000001,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "b65af445b2de5a4164f1990d2bfc79ddb285f5da362b1530a26c1f56e10c4700",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08519462513498573,
+          "std": 0.00019908429112174534
+        },
+        "contrast": {
+          "value": 0.8534736002221236,
+          "std": 0.017126991748555198
+        },
+        "offset": {
+          "value": 0.07587844899933834,
+          "std": 0.01073865253770528
+        }
+      },
+      "reduced_chi2": 0.509949522683288,
+      "next_measurement": {
+        "time_us": 38.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "9af81d411028f925cb59f8fa1da2cb682bbe86448b3f4679f32e7e9fa423e4e4",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08508930365142921,
+          "std": 0.00015800745916343088
+        },
+        "contrast": {
+          "value": 0.8532355245466049,
+          "std": 0.01712241152488387
+        },
+        "offset": {
+          "value": 0.07526499514009756,
+          "std": 0.010707617660672767
+        }
+      },
+      "reduced_chi2": 0.5251238469129281,
+      "next_measurement": {
+        "time_us": 32.5,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 38.25,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 38.25,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "7534eb34695c6f0d8498b10bacb36be58a7b474d354c0be517f574ffb0925279"
+    },
+    "operator_approval": "simulated_approval_only"
+  },
+  {
+    "cycle": 11,
+    "run_id": "synthetic-rabi-23-011",
+    "true_frequency_mhz": 0.085608,
+    "initial_report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "931a201de0e906f6c5f199510f2a38983d46c95c48096933c54515a6b1e5628f",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08576916503681137,
+          "std": 0.0001893452016949015
+        },
+        "contrast": {
+          "value": 0.8920144811988602,
+          "std": 0.01715519496826407
+        },
+        "offset": {
+          "value": 0.056043412229668556,
+          "std": 0.010775152242395919
+        }
+      },
+      "reduced_chi2": 0.5515414103842808,
+      "next_measurement": {
+        "time_us": 38.0,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "report": {
+      "kind": "rabi",
+      "source": "synthetic_digital_twin",
+      "qc": {
+        "status": "accepted",
+        "failed_fraction": 0.0,
+        "min_shots": 400,
+        "reasons": []
+      },
+      "input_sha256": "1f84f8615e4ef2e8b284c4b9956dccd3f3ccfadcba5573d98a2b92317ee097e1",
+      "hardware_control": "disabled",
+      "recommendation": "continue_calibration",
+      "fit": {
+        "rabi_frequency_mhz": {
+          "value": 0.08569702191905533,
+          "std": 0.00015072100272190312
+        },
+        "contrast": {
+          "value": 0.8917416422070914,
+          "std": 0.017146407571974043
+        },
+        "offset": {
+          "value": 0.055614814713439265,
+          "std": 0.010747941400920748
+        }
+      },
+      "reduced_chi2": 0.5424323835284941,
+      "next_measurement": {
+        "time_us": 32.25,
+        "reason": "maximum local predictive variance",
+        "requires_human_approval": true
+      }
+    },
+    "proposed_sequence": {
+      "kind": "rabi",
+      "evolution_us": 38.0,
+      "pulses": [
+        {
+          "channel": "microwave",
+          "start_us": 0.0,
+          "duration_us": 38.0,
+          "phase_deg": 0.0,
+          "label": "rabi_drive"
+        }
+      ],
+      "execution": "not_authorized",
+      "requires_human_approval": true,
+      "sequence_sha256": "cb28df6e68c8404780479e8edc018974f85200b94cd5faf2ac054a5992379aad"
+    },
+    "operator_approval": "simulated_approval_only"
+  }
+]

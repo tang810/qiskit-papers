@@ -1,0 +1,11 @@
+{
+  "warning": "All values are synthetic planning data, not experimental results.",
+  "budget": 30,
+  "active_slice_rmse": 0.08943672297845573,
+  "random_slice_rmse": 0.14597242547842673,
+  "flux_reversal_constrained_rmse": 0.0894367229784558,
+  "flux_reversal_unconstrained_rmse": 0.7042927617110668,
+  "true_90_percent_onset": 5.666666666666666,
+  "active_90_percent_onset": 4.0,
+  "random_90_percent_onset": 4.333333333333333
+}

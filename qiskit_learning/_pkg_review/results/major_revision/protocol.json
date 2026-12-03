@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-02",
+  "times": [
+    8,
+    12,
+    16
+  ],
+  "bandwidths": [
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "distances_over_waist": [
+    0.5,
+    1,
+    2
+  ],
+  "depth_halfwidths": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.12
+  ],
+  "training": "Nominal or original combined-error three-scenario objective; held fixed during depth-only evaluation",
+  "depth_error_preparation": "Same static multiplicative error in initial eigenstate, dynamics and final eigenstate",
+  "classification_tolerance": "max(5e-7,0.005*min(mean risk)); untested/failed controls never imply impossibility",
+  "policy_scope": "Library of locally optimized fixed policies; not a global boundary between method classes"
+}

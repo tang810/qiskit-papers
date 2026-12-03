@@ -1,0 +1,10 @@
+{
+  "version": "v1.0.3-review",
+  "archive": "D:\\ferrite\\qiskit_learning\\171Yb_transport_v1.0.3-review.zip",
+  "file_count": 229,
+  "archive_sha256": "e115f78eedb6cc89f2be275656dcf97b65114bd48f38e0e56749596d8e6254f9",
+  "isolated_extraction_check": "passed",
+  "post_check_manifest_sha256": "all archived files unchanged",
+  "test_output": "Revision archive audit passed.\nRead-only check passed in a disposable copy; archived files were not rewritten.\n..s...........\n----------------------------------------------------------------------\nRan 14 tests in 1.163s\n\nOK (skipped=1)\n",
+  "note": "Verified in an extracted copy using the existing locked runtime, not a newly provisioned environment; no public upload occurred."
+}

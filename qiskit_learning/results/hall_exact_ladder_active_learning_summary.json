@@ -1,0 +1,11 @@
+{
+  "candidate_controls_before_current_filter": 325,
+  "stable_candidates": 311,
+  "budget": 30,
+  "active_held_out_slice_rmse": 0.607158563858079,
+  "variance_only_held_out_slice_rmse": 0.7831745479434092,
+  "random_held_out_slice_rmse": 0.44462078429424706,
+  "result": "no_plateau_active_advantage",
+  "interpretation": "The plateau-oriented acquisition prior is mismatched to this finite three-rung ED system; do not claim a speed-up from this run.",
+  "warning": "Finite three-rung ED reference only; not a thermodynamic-limit or experimental claim."
+}

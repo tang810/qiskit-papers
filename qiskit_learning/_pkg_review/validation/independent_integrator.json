@@ -1,0 +1,10 @@
+{
+  "reference": "adaptive DOP853 spectral TDSE; continuous ideal MJ",
+  "success": true,
+  "reference_fidelity": 0.9989534996760513,
+  "split_step_fidelity": 0.9989534155275761,
+  "absolute_difference": 8.414847518789514e-08,
+  "rhs_evaluations": 27962,
+  "passed": true,
+  "note": "One Gaussian ideal waveform only; not all optimized noisy cases"
+}
